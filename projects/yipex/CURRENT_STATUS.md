@@ -11,16 +11,25 @@
 
 ### V-1 代码仓库已上传到 GitHub 私有仓库，远端内容已回读校验
 - `github.com/xuejh9-png/yipex-website`（官网）— **PRIVATE** — 远端 144 个文件
-- `github.com/xuejh9-png/yipex-growth`（增长系统）— **PRIVATE** — 远端 159 个文件（目录见 V-2）
+- `github.com/xuejh9-png/yipex-growth`（增长系统）— **PRIVATE** — 远端 **139** 个文件
+  - ⚠️ **更正（2026-10-14，由 ChatGPT 独立审查发现）**：本行原记 **159**，那是**清理 `项目上下文/` 目录之前**的数字；
+    该目录 20 个文件移除后应为 **139**。已按实测更正。原错误值保留在此，不抹去。
 - 校验方式：`gh api repos/<owner>/<repo>/git/trees/main?recursive=1` 拉远端树计数；
   本地 `git rev-parse HEAD` 与 `git ls-remote` 一致。
 - 证据命令：`gh repo view xuejh9-png/yipex-website --json visibility,isPrivate` → `PRIVATE / true`
 
 ### V-2 全历史安全核查：从未提交过凭据
-- 两个仓库**全部历史**（官网 9 个提交、增长系统 5 个提交）执行
-  `git log --all --pretty=format: --name-only --diff-filter=A | sort -u | grep -iE 'lead\.config\.json|(^|/)\.env|credential|\.pem$'`
-- 结果：官网 **零命中**；增长系统仅命中空模板 `.env.example`（内容为空占位）。
-- 真实凭据只存在于未跟踪的 `lead.config.json`（官网）与 `.env`（工厂）。
+- **两级扫描**（2026-10-14，WorkBuddy 实测）：
+  1. **路径级** —— `git log --all --pretty=format: --name-only --diff-filter=A | sort -u | grep -iE 'lead\.config\.json|(^|/)\.env|credential|\.pem$'`
+     → 官网零命中；增长系统仅命中空模板 `.env.example`。
+  2. **内容级**（⚠️ 上一轮只做了路径级，**不足**；本节按独立审查意见补做）——
+     `git grep -I -n -E 'sk-[A-Za-z0-9]{20,}|AKIA[0-9A-Z]{16}|-----BEGIN [A-Z ]*PRIVATE KEY-----|cli_[a-z0-9]{16,}|bascn[A-Za-z0-9]{10,}' $(git rev-list --all)`
+     → 官网：仅 `lead.config.example.json` 的**占位符**（`cli_xxxxxxxxxxxxxxxx` / `bascnxxxxxxxxxxxxxxxxxxxx`）；
+     **增长系统：零命中**。真实 appId 亦未出现于任何提交。
+- 结论：两个仓库**全部历史**中既无凭据文件，**也无凭据内容**。真实凭据只存在于未跟踪的
+  `lead.config.json`（官网）与 `.env`（工厂）。
+- ⚠️ **方法学限制（诚实标注）**：以上为**正则模式**扫描，不是穷尽式熵扫描；
+  不能证明"绝对没有任何可识别秘密"，只能证明**上述已知模式未命中**。
 
 ### V-3 代码仓库内不再有上下文副本
 - 自造的 `项目上下文/` 镜像目录已从 `yipex-growth` 移除并推送；
