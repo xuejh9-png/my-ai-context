@@ -1,0 +1,11 @@
+*.key
+*.pem
+.env
+.env.*
+*.db
+*.sqlite
+*.sqlite3
+.DS_Store
+__pycache__/
+raw-conversations/
+backups/
