@@ -76,3 +76,38 @@
 4. ⚠️ **其他 AI 工具（Codex / ChatGPT）尚未各自验证读权限。**
    按项目规则：**"本机能读" ≠ "另一个 AI 工具能读"**；
    **不得因仓库存在就宣称已同步**。需要时用 `ach source-access` 逐工具记录。
+
+---
+
+## ⬆ 2026-10-15 增补（Issue #9 执行轮）
+
+### VERIFIED（新增）
+
+- **V-5 规则已改并推送**：`ai-context-hub` 的 `AGENTS.md` / `docs/PILOT_RUNBOOK.md` /
+  `templates/HANDOFF_TEMPLATE.md` —— 审查改为**按风险选用**（ROUTINE / MEDIUM / HIGH 三档），
+  新增 `REVIEW_OPTIONAL / REVIEW_REQUIRED / REVIEW_BLOCKED / REVIEWED` 四个任务状态；
+  **CI 未配置＝`NOT VERIFIED` 不是 `PASS`**；失败基线必须**带测试 ID** 记录并按"失败集合"比对。
+  推送提交：`feat/v03-source-onboarding` 分支 `478196d`（**特性分支，未动 main**）。
+  本仓库 `AGENTS.md` 同步改为 2026-10-15 规则版。
+- **V-6 独立自动化测试条件已实测**（干净环境，方法与结果见 `TEST_READINESS_2026-10-15.md`）：
+  - 增长系统：**能跑**，`Ran 417 tests` → `FAILED (failures=12, errors=4)`；
+  - 官网：**开箱跑不起来**（干净克隆缺 `review/` 目录导致构建 ENOENT）；补目录后构建成功
+    （50 页 / 25 路由）；验收脚本可运行但败于一条**懒加载断言**（`loading="lazy"` 且未滚入视口）。
+  - 两个仓库都**没有 CI** ⇒ 状态为 **`NOT VERIFIED (no CI configured)`**。
+- **V-7 双重事实来源已完成只读盘点并产出迁移方案**：
+  `MIGRATION_LOCAL_VS_CLOUD_2026-10-15.md`（状态 **PROPOSED，未执行**）。
+  **本轮未覆盖、未删除、未取消任何本地权威文件。**
+
+### PROPOSED（新增，待用户批准）
+
+- **P-3** 迁移方案 P1（补齐云端，只加不删）＋ P2（云端文件加来源指纹）＋ P3（改本地文件"自称"，
+  ⚠️ 唯一动本地的一步）—— 详见 `MIGRATION_LOCAL_VS_CLOUD_2026-10-15.md` §4。
+- **P-4** 修官网构建（一行：自建输出目录）＋ 验收脚本两处（Playwright 可移植化、卡片断言先滚入视口）。
+- **P-5** 把增长系统失败基线**带测试 ID** 固化（Issue #9 §A.3 的前置要求）。
+
+### 事实更正
+
+- ⚠️ 上一轮引用的基线口径不一致：`CURRENT_TASK.md`（本地）记 **`6 failures + 1 error`**，
+  而工作区 `README.md` §7 记 **`5 failures + 1 error`**（2026-10-13 14:33 同期）。
+  **两处口径矛盾，且都未带测试 ID** ⇒ 无法与本次 `12 failures + 4 errors` 做集合级比较。
+  这正是 Issue #9 §A.3 要修的问题；本条**不裁定哪个数对**，仅如实并记。

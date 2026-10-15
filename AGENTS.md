@@ -1,9 +1,54 @@
 # AI Context Hub — Private Context Instructions
 
-1. 读取项目 PROJECT_CONTEXT.md / DECISIONS.md / CURRENT_STATUS.md，确认远端 HEAD。
-2. 所有状态严格区分 VERIFIED / REPORTED_UNVERIFIED / PROPOSED / BLOCKED。
-3. 完成任务后在 `handoffs/` 新增独立 Markdown，提供真实测试、commit 或证据；不得覆盖别人的日志。
-4. 决策文件更改必须经用户批准、采用新 ID 覆盖旧决策，不要抹去旧记录。
-5. 不在仓库里保存明文凭据、证券账户、CRM 原始数据和未经批准的聊天全文。
-6. ChatGPT、WorkBuddy、Codex 各自需要获得真实访问授权，不能因为仓库存在就宣称已同步。
-7. 不要修改 Investment OS 业务代码仓库，除非用户另行授权。
+> 规则版本：2026-10-15（依 Issue #9 修订）。**本文件是所有 AI 在本仓库的作业规则。**
+
+## 一、读取与版本
+
+1. 开工先读 `projects/<slug>/` 下的 `PROJECT_CONTEXT.md` / `DECISIONS.md` / `CURRENT_STATUS.md`，
+   并**记录你实际读到的本仓库 commit SHA**（写入 handoff 的 `Context revision pinned`）。
+2. 先 `git pull --ff-only`。**拉取失败、或存在已知的未决本地冲突 ⇒ 报 `STALE` / `BLOCKED`，不得报"最新"。**
+3. 所有状态严格区分 **VERIFIED / REPORTED_UNVERIFIED / PROPOSED / BLOCKED**。推断不得写成 VERIFIED。
+4. 每个项目**只用自己的 slug**：YiPex → `projects/yipex/`，Investment OS → `projects/investment-os/`。
+   **不得把某个项目的审查记录写进另一个项目的目录。**
+
+## 二、决策的唯一权威来源（Issue #9 Goal B）
+
+5. **决策只有一处权威：本私有上下文仓库**（＝**已发布、已批准**的版本）。
+   ⚠️ 本地文件（如工作区根目录的 `PROJECT_CONTEXT.md`）**是工作副本或未发布草稿，
+   不得自行取代已发布版本**。
+6. 两者不一致且**无人批准以谁为准**时 ⇒ 报 **`STALE/CONFLICT`**，**不要**把任何一份当作"当前有效"。
+7. 决策文件更改必须经用户批准；**用新 ID 覆盖旧决策，不要抹去旧记录**。
+8. ⚠️ **未经用户明确批准，不得覆盖、删除或取消任何本地权威文件。**
+   迁移方案见 `projects/yipex/MIGRATION_LOCAL_VS_CLOUD_2026-10-15.md`（状态：PROPOSED）。
+
+## 三、交接与证据（Issue #9 Goal A）
+
+9. 完成任务后在 `handoffs/` 新增**独立** Markdown（追加式），提供真实测试、commit 或证据；
+   **不得覆盖或修改别人的日志**。
+10. **测试证据必须是实测**：写清**被测源码 commit SHA** 与**真实命令输出**，
+    不要写"应该通过"。没跑就说没跑。
+11. **CI 未配置 ＝ `NOT VERIFIED`，不是 `PASS`。** 本工作区两个代码仓库目前**都没有 CI**。
+12. **失败基线要带测试 ID 记录，并与本次实际失败集合比对**。判定标准是"**失败集合没有变大**"，
+    不是"失败总数变少了"。**绝不允许**用跳过测试、放宽断言、删除测试的方式制造通过。
+13. 已知红基线**不构成**放过新回归的理由。
+
+## 四、审查按风险选用，不强制某个工具（Issue #9 Goal A）
+
+14. **Codex 或其他任何审查工具都不是每个任务的必经环节。** 按风险选：
+
+| 风险 | 典型改动 | 必需的控制 |
+| --- | --- | --- |
+| **ROUTINE**（可逆） | 文案、文档、小的局部代码改动 | 实施方 + 确定性测试 + 发布证据；人可直接看结果 |
+| **MEDIUM** | 范围可控的功能 / 数据改动 | 确定性测试 **＋** 有可用时由规划/验证类 AI 交叉检查，并**显式记录**本任务是否用独立审查 |
+| **HIGH** | 认证 / 权限 / 密钥处理、数据库迁移、生产线索或资金操作、破坏性 Git 历史操作 | **必须独立审查**；没有审查方或没有授权时，任务**阻塞、不得发布** |
+
+15. 任务状态用：`REVIEW_OPTIONAL` / `REVIEW_REQUIRED` / `REVIEW_BLOCKED` / `REVIEWED`。
+    这些是**说明性状态**，**不需要**再搭一套云端 agent / 队列 / 模型 API。
+16. 🔴 **不得因为审查方额度用尽就悄悄跳过必需的检查。** 记录 `REVIEW_BLOCKED` 并停下 ——
+    **被阻塞的发布是正确结果，不是失败。**
+
+## 五、安全与其他
+
+17. 不在仓库里保存明文凭据、证券账户、CRM 原始数据和未经批准的聊天全文。
+18. 各 AI 工具**各自**需要获得真实读写授权；**不能因为仓库存在就宣称已同步**。
+19. 不要修改任何业务代码仓库（含 Investment OS、YiPex 官网、增长系统），除非用户另行授权。
