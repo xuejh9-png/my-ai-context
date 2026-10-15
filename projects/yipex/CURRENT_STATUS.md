@@ -190,3 +190,14 @@
 - yipex-website：V7.3（未升版）· 源码 `e3ad590` · 验收全绿 @`839461e` · `NOT_DEPLOYED`（线上 SHA `UNKNOWN`）。
 - yipex-growth：V1.6 系列 · 源码 `4ce7a22` · 真机 6F+1E @`4ce7a22` · `NOT_DEPLOYED`。
 - investment-os：desktop/gate1 · 快照 `187249f` · 本轮无代码变更 · `NOT_DEPLOYED`。
+
+---
+
+## 2026-10-15 补充：Y 标志接入打包脚本（负责人确认后）
+
+- **V-17**：负责人确认该图为 **YiPex 正式标志**（黑底绿Y），其他项目不再使用。
+  打包脚本已接入（`yipex-growth` 提交 `94f1e88`）：优先用 `mac/AppIcon-source.png`
+  生成 App 图标（保留程序生成兜底）；本机 App 已重建（版本不变 0.5.0，未启动），
+  512px 图标目检为正式标。原「是否接入打包脚本」决策项＝**已决并执行**。
+- 桌面根目录副本按负责人既有指示**保留未动**；原 3 项待决中仅剩：
+  **`Yipex资源` 目录去向**（补回 or 改配置）。
