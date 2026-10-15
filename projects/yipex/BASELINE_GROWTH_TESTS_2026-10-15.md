@@ -122,3 +122,24 @@ FAILED (failures=10, errors=1)
 1. 新失败 ID 不在上表 11 项内 = **新回归**（先重跑一次确认稳定）。
 2. 真机日常判回归用**真机基线**（7 项集合）；验证"干净环境可复现"用干净基线（11 项集合）。
 3. 两次干净环境运行之间集合不完全稳定（见上节第 2 条），差异集中在 2b 类。
+
+---
+
+# 2026-10-15 傍晚补充：②a 类已解决（字段移除），基线更新
+
+- **授权**：负责人确认「这个没有用了可以删掉」（指 `shared_resources` / `Yipex资源`）。
+- **处理**：按功能移除执行（不是补夹具）——字段在代码、界面、校验、测试中全部移除；
+  见 `handoffs/20261015T064718688450000Z_workbuddy_150bb60fb8.md`（提交 `c419fe3`）。
+- **基线变化**（真机 @`c419fe3`，`python3 -m unittest discover -s tests -t .`）：
+
+| | 改前 @`4ce7a22` | 改后 @`c419fe3` |
+| --- | --- | --- |
+| 结果 | `failures=6, errors=1`（7 项） | **`failures=4`（4 项）** |
+| ②a 三项 | ✗ 失败 | ✅ 全绿（settings×2 保存 200；费用护栏 ERROR 消失） |
+
+- **现役真机失败集合（4 项，2026-10-15 傍晚起）**：
+  1. `tests.test_v2_project.V2ProjectTests.test_settings_validate_prices_budgets_and_model_routing`（过时断言）
+  2. `tests.test_v3_cancel.OrchestratorCancelTests.test_cancel_carries_a_warning_when_the_process_could_not_be_verified`（过时断言）
+  3. `tests.test_web.WorkbenchHttpTests.test_codex_usage_limit_failure_gets_an_actionable_hint`（过时断言）
+  4. `tests.test_codex_runner.CodexRunnerTests.test_recovery_never_kills_a_live_pid_when_ownership_does_not_match`（高风险核心逻辑）
+- **判回归继续以"新失败 ID"为准**；②b 类（仅干净环境）4 项不受本次影响，仍按原节处理。
