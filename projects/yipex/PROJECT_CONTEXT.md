@@ -1,15 +1,19 @@
 # YiPex — Project Context
 
 > **给谁看**：只能读到本仓库（`my-ai-context`）的 AI 工具（ChatGPT / Codex / WorkBuddy 等）。
-> 🔴 **决策的权威正本在工作区根目录 `PROJECT_CONTEXT.md`**（在用户机器上，**不在本仓库**）。
-> 本文件与同目录 `DECISIONS.md` 均**单向发布自**该正本；两者冲突时**以正本为准，并报告冲突**。
-> **不要在本仓库直接改决策** —— 改正本，再发布过来。
+> 🔒 **本文件是已发布的权威项目上下文**（Issue #9 Goal B，2026-10-15 起）。
+> 决策明细见同目录 `DECISIONS.md`；工程约束见同目录 `AGENTS.md`（发布版）。
+> 工作区根目录的对应文件是**工作副本**；未发布的改动不得当作已批准内容。
 >
-> ⚠️ **已知规则冲突（未自行消解，待用户裁定）**：工作区 `PROJECT_CONTEXT.md` §0.5 规定
-> "本文件全项目只此一份，各仓库只放指针"；而 AI Context Hub 要求 `projects/<id>/` 带一份
-> `PROJECT_CONTEXT.md` 供远端 AI 阅读。本文件按"**发布版、非权威**"处理，冲突提交用户决定。
+> 原文说明：工作区 `PROJECT_CONTEXT.md` §0.5 曾规定"全项目只此一份、各仓库只放指针"，
+> 2026-10-15 按 D-060 修订（见 `DECISIONS.md` 变更记录），原句保留在工作副本与备份中。
+>
+> **来源指纹**
+> - 发布来源：工作区 `PROJECT_CONTEXT.md` ＋ `README.md`（§3–§6 运行信息）
+> - 源文件 SHA-256：`a85b8e70…`（PROJECT_CONTEXT）· `c7652a31…`（README，2026-10-15 修订版）
+> - 发布时间（UTC）：2026-10-15T03:05:00Z · 发布者：WorkBuddy
 
-**更新**：2026-10-14 · **发布者**：WorkBuddy · **项目负责人**：产品负责人（用户本人）
+**更新**：2026-10-15 · **发布者**：WorkBuddy · **项目负责人**：产品负责人（用户本人）
 
 ---
 
@@ -87,10 +91,68 @@ YiPex 是面向**新兴市场贸易**的**企业级稳定币支付基础设施**
 
 | 想要什么 | 看哪里 |
 | --- | --- |
-| **已确认决策 / 明确不做 / 红线 / 待确认** | 工作区 `PROJECT_CONTEXT.md`（**正本**）＋本目录 `DECISIONS.md`（发布版） |
-| 工程约束与流程底线 | 工作区 `AGENTS.md` |
-| 工作区总览、架构、运行方式 | 工作区 `README.md` |
-| 当前任务与遗留问题 | 工作区 `CURRENT_TASK.md` ＋本目录 `CURRENT_STATUS.md` |
-| 官网内容 / 双语 / 视觉 / SEO / 素材规则 | 官网仓库 `AGENTS.md` |
+| **已确认决策 / 明确不做 / 红线 / 待确认 / 使用规则 / 变更记录** | 本目录 `DECISIONS.md`（**已发布权威**）＋ 工作副本 `PROJECT_CONTEXT.md` |
+| 工程约束与流程底线 | 本目录 `AGENTS.md`（发布版）＋ 工作副本 `AGENTS.md` |
+| 工作区总览、架构、运行方式 | 本文件「运行与模块速查」＋ 工作副本 `README.md` |
+| 当前任务与遗留问题 | 本目录 `CURRENT_STATUS.md` ＋ 工作副本 `CURRENT_TASK.md` |
+| 官网内容 / 双语 / 视觉 / SEO / 素材规则 | 官网仓库 `AGENTS.md`（`yipex-website`） |
 | 给公司技术同事的说明 | 工作区 `给技术-*.md`、`云端-数据存哪-*.md` |
 | 各版本交付报告 / 路线图 / 数据字典 | 工作区 `YiPex_*.md` |
+| 失败基线（带测试 ID） | 本目录 `BASELINE_GROWTH_TESTS_2026-10-15.md` |
+| 任务完成同步约定 | 仓库根 `SYNC_PROTOCOL.md` |
+
+---
+
+## 运行与模块速查（自工作区 `README.md` §3–§6 发布，2026-10-15 版）
+
+### 主要模块
+
+| 路径 | 职责 |
+| --- | --- |
+| `yipex-v7.3/src/pages.mjs` | 页面渲染入口（所有路由在此组装） |
+| `yipex-v7.3/src/content/` | 长文正文数据（**一字不可改**，被验收脚本指纹钉住） |
+| `yipex-v7.3/scripts/build.mjs` | 构建：清 `dist/` → 生成 25 双语路由 / 50 页 |
+| `yipex-v7.3/scripts/verify-v73.mjs` | **主验收脚本**（内容指纹、路由、内链、响应式、schema） |
+| `yipex-v7.3/scripts/deploy-s3.sh` | 发布到公司 S3（含快照与 `--rollback`） |
+| `yipex-v7.3/scripts/serverless/` | 留资接收、SLA 巡检、飞书中转（Node，无框架） |
+| `yipex-content-factory/yipex_factory/orchestrator.py` | 任务状态机与调度 |
+| `yipex-content-factory/yipex_factory/pipeline_v2.py` | 生产流水线（Planner → Writer → Reviewer → 审批 → SEO） |
+| `yipex-content-factory/yipex_factory/growth/` | 增长数据底座（`contracts` / `store` / `service`） |
+| `yipex-content-factory/tests/` | Python 单元与集成测试（`unittest`，零依赖） |
+
+### 运行命令
+
+```bash
+# 官网（Node ≥ 20，无 npm 依赖）
+cd yipex-v7.3
+node scripts/build.mjs          # 构建到 dist/（每次先清空）
+node scripts/serve.mjs          # 本地预览 :4171
+node scripts/verify-v73.mjs     # 主验收（需先 build；Playwright 解析链见依赖表）
+
+# 内容工厂 / 增长系统（Python ≥ 3.11，纯标准库）
+cd yipex-content-factory
+./yipex web --open              # 本地 :4180（仅本机）
+python3 -m unittest discover -s tests -t .   # 全量测试（当前为红基线，见 BASELINE 文档）
+```
+
+### 依赖表
+
+| 依赖 | 用途 | 说明 |
+| --- | --- | --- |
+| Node.js ≥ 20 | 官网构建 / 验收 / 留资服务 | 无 `node_modules`、无 npm 依赖 |
+| Playwright | 浏览器验收脚本 | 解析链：`PLAYWRIGHT_PATH` 环境变量 → 本机已知缓存路径 → 项目可达安装（2026-10-15 起可移植） |
+| Python ≥ 3.11 | 内容工厂 | `dependencies = []`，纯标准库 |
+| `swiftc`（macOS 出厂） | 编译 `.app` 原生窗口 | `build_mac_app.command` |
+| AWS S3 / CloudFront（公司） | 官网正式托管 | 受限 IAM 用户；密钥只在 `~/.aws/credentials` |
+
+**明确不使用**：前端框架、图表库（手写 SVG）、ORM、Web 框架（`http.server`）、测试框架（`unittest`）。
+
+### 数据存储
+
+| 数据 | 位置 | 备注 |
+| --- | --- | --- |
+| 工厂任务 / 增长数据 | `.factory/factory.db`（SQLite；`jobs`/`agent_runs`/`events` ＋ 8 张 `growth_*` 表） | 线索只存假名化 `sha1(record_id)[:16]` |
+| 文章任务产物 | `content-jobs/<日期>_<题目>/` | 含正文、审核、交付包 |
+| 本机密钥 | `.env` / `lead.config.json` / `~/.aws/credentials` | **全部不入库** |
+| 线索真身 | 飞书多维表格 | 唯一真实线索源 |
+| 官网产物 | `yipex-v7.3/dist/` → 公司 S3 | `dist/` 不入库 |
