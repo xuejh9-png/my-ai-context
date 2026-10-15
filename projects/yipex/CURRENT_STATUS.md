@@ -158,3 +158,35 @@
 - 增长系统：先推进官网上线及稳定验收，再逐阶段联调；当前测试异常不能全部归结为网站未上线（D-064）。
 - 旧交接文件中的回滚备选操作已被纠正，新增纠错交接文件保留历史证据。未进行代码回滚。
 - 云端工程规则旧权威说法已修订；本地工作副本仍待 WorkBuddy 复核同步。
+
+---
+
+## 2026-10-15 Issue #1 执行结果（WorkBuddy，以本节为准）
+
+### VERIFIED（本机实测）
+
+- **V-12 官网 Git 默认目标已切换为 GitHub 并验证**：`branch.main.remote=github` ＋
+  `remote.pushDefault=github`；无参数 `git push` dry-run → `Everything up-to-date`；
+  实测两次真实推送（`839461e..e3ad590`、`aa63a2f..4ce7a22`）均走 GitHub；旧 Codex remote 保留。
+- **V-13 Y 图标归位完成**：`Investment OS/Y标志图标.png` → `yipex-growth` 仓库
+  `mac/AppIcon-source.png`（提交 `aa63a2f`，SHA-256 `e3036d3c…` 一致）；Investment OS 工作区已干净；
+  安全检查（C2PA 元数据、无敏感信息）先于发布执行；未传 Investment OS 仓库。
+- **V-14 规则勘误完成**：工作区＋两仓库＋本仓库发布版共 5 处旧表述按 D-060 修订（历史保留）；
+  官网 `e3ad590`、增长 `4ce7a22`、本仓库发布版指纹 `7cf32126…`。
+- **V-15 回滚方法修订**：旧 handoff 的 `+` 前缀（强制更新）建议作废，新记录见
+  `handoffs/20261015T060712135255000Z_workbuddy_ddebdb8d23.md`；实际无待撤销提交。
+- **V-16 增长失败四类分类完成**（D-064）：新增真机基线（`4ce7a22` → 6F+1E）＋干净基线
+  （`a7f429c` → 10F+1E）；11 项＝夹具 7（含 `shared_resources` 真机缺失的配置漂移发现）＋
+  过时断言 3 ＋ 核心逻辑 1 ＋ 网站联调 0。详见 `BASELINE_GROWTH_TESTS_2026-10-15.md` 下午补充节。
+
+### 待负责人决策（新增）
+
+- `Yipex资源` 目录去向（补回 or 改配置）——影响设置保存与 3 项测试。
+- `mac/AppIcon-source.png` 是否接入打包脚本（现 App 图标为程序生成的绿底白 Y）。
+- 桌面根目录的 `Y标志图标.png` 副本是否保留。
+
+### 版本记录实例（对应 D-063）
+
+- yipex-website：V7.3（未升版）· 源码 `e3ad590` · 验收全绿 @`839461e` · `NOT_DEPLOYED`（线上 SHA `UNKNOWN`）。
+- yipex-growth：V1.6 系列 · 源码 `4ce7a22` · 真机 6F+1E @`4ce7a22` · `NOT_DEPLOYED`。
+- investment-os：desktop/gate1 · 快照 `187249f` · 本轮无代码变更 · `NOT_DEPLOYED`。
