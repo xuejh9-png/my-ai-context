@@ -1,7 +1,43 @@
 # Investment OS — Current Status
 
-更新时间：2026-10-15
-状态：GitHub 私有仓库快照已发布并经 ChatGPT 独立读验证；本地后续开发分支未推送（快照模式，刻意）。
+更新时间：2026-10-19
+状态：Issue #1 的 A（排查）与 B（桌面入口）已完成；C（盘中行情）仅出方案，等待负责人批准。源码本地提交 `b73d0d8`，**未推送**（快照模式约定）。
+
+## ⬆ 2026-10-19 最新（WorkBuddy 实测，优先于下方旧记录）
+
+### VERIFIED（本机）
+
+- **“看不到实时盘面”的根因不是行情源**：2026-10-19 11:36 用项目 Provider 实抓，
+  600519 = 1337.37、159567 = 0.659，与腾讯公开行情一致；腾讯/新浪/东财均可用。
+- **刷新停在 10 天前**：`job_runs` 仅 3 条、全部 2026-10-09；`quotes_daily` 最新日期 2026-10-09；
+  没有定时刷新。10-09 的失败是代理 `RemoteDisconnected`，不是永久故障。
+- **桌面端没有盘中链路**：Provider 只有日线历史；桥接无行情端点；前端无轮询；
+  冻结 Sidecar 不含 akshare/pandas。
+- **桌面入口已恢复**：`~/Desktop/Investment OS — 启动` → `/Applications/Investment OS.app`
+  （符号链接，不是第二份应用）。双击后进程路径确为 `/Applications/...`；
+  二次打开仍 1 个外壳、1 个监听端口；关闭后 0 残留。
+- **账本未被业务性修改**：启动 App 前后 `iterdump()` 59 条语句完全一致
+  （文件哈希变化只是页面布局/WAL）；快照在
+  `~/Desktop/InvestmentOS_backups/20261019-task1-baseline/`。
+- **测试**：Python `32 passed, 1 skipped`；前端 `14 passed`。
+- **已知缺陷复现**：`verified_quotes` 先取最新日期再过滤演示价，在 `/tmp` 副本上可复现
+  “最新日期只有 demo 时整只标的丢失”；正式库当前未触发。
+
+### PROPOSED（等待批准）
+
+- 盘中行情：免费源（腾讯主、新浪/东财备）+ Sidecar stdlib 抓取 + `GET /api/quotes`
+  + 前端「行情」页 + 60 秒轮询；盘中价不写正式账本，与估值严格分离。
+- 重建 2026-10-10 的旧安装包（当前 `/Applications` 那份早于 10-13 的账本迁移）。
+- 主 venv 安装 `requirements-desktop.txt`（fastapi/uvicorn）——属依赖新增，需批准。
+
+### NOT_PUSHED
+
+- 本地 `desktop/gate1` @ `b73d0d8` 比 `origin/main`（`187249f`）多 14 个提交；
+  按现有“远端只收快照、本地历史不传”的约定，未推送。
+
+### 详细交接
+
+见 `handoffs/20261019T034039201627Z_workbuddy_11216fb29c.md`。
 
 ## ⬆ 2026-10-15 最新负责人澄清（优先于下方旧记录）
 
