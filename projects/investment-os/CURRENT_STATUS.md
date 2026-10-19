@@ -1,8 +1,41 @@
 # Investment OS — Current Status
 
 更新时间：2026-10-19
-状态：Issue #1 的 A（排查）、B（桌面入口）、C（盘中行情）均已实现并装入 `/Applications`；
-负责人验收未完成。源码本地提交 `af13eb5`，**未推送**（快照模式约定）。
+状态：Issue #1 A/B/C 已实现；Issue #4 Phase 1（小窗口 / 深色 / 窗口记忆 / 图标 /
+桌面直装）已交付；#2/#3 未开始。源码本地提交 `310822b`，**未推送**（快照模式约定）。
+
+## ⬆ 2026-10-19 13:57 Issue #4 Phase 1（VERIFIED）
+
+### 桌面布局（已实测）
+
+```text
+~/Desktop/Investment OS.app          ← 真实 .app（24.57 MB，新图标，无箭头）
+~/Desktop/Investment OS 源码         ← 源码仓库
+~/Desktop/Investment OS              ← 隐藏兼容链接 → 源码
+/Applications/Investment OS.app      ← 符号链接 → 桌面应用
+~/Desktop/Investment OS — 启动       ← 已删除
+```
+
+- 只有一份真实 `.app`；Dock 固定项改为桌面路径，重复图标已消除。
+- `install-app.sh` 改为装到桌面并维护 `/Applications` 链接；UUID 比较修复幂等问题。
+
+### UI / 窗口 / 图标
+
+- 今日三指数卡：1040/1200/1440 均一行三列；30 个响应式/主题组合 0 问题，最低对比度 5.39:1。
+- 窗口记忆：默认 1120×720；保存/恢复/离屏钳制实测通过；`--quit` 维护命令。
+- 图标：`desktop/brand/app-icon.svg` + 1024 PNG + `.icns`；Dock/Finder 已确认。
+- 交易时段 5 轮：上证 3739.85→3742.51、600519 1336.80→1337.16、ETF 0.660→0.661。
+- 账本 `iterdump()` 59 条语句与基线一致。
+
+### 待办
+
+- Codex 审查 `docs/DESKTOP_04_QUOTES_CODEX_REVIEW.md` Q1–Q9。
+- #3 Stage A（本地只读盘点 + 回测可信度）→ #2 华尔街见闻授权调研。
+- 建议把 WorkBuddy 工作区改到 `~/Desktop/Investment OS 源码`。
+
+### 详细交接
+
+`handoffs/20261019T055753006135Z_workbuddy_8585550517.md`
 
 ## ⬆ 2026-10-19 最新（WorkBuddy 实测，优先于下方旧记录）
 
