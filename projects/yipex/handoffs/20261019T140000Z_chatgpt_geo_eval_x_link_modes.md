@@ -6,19 +6,20 @@
 - 工程仓库：`xuejh9-png/yipex-growth`，默认主分支 `main`。
 - 开工基线 SHA：`33f577fb3a268d3d4512914279cba6223d13ac79`。
 - 功能分支：`feat/geo-manual-eval-x-link-modes-20261019`
-- 最终已提交 SHA：`78a69b9663f0ebf5e17cfecbc9c4b091b54f5fa5`。
+- 最终已提交 SHA：`8aea4d4366a89e9a5389c68e344bb0e8567d0f1b`。
 - 代码 PR：https://github.com/xuejh9-png/yipex-growth/pull/4 （DRAFT，未合并）。
 - 现有功能讨论：https://github.com/xuejh9-png/yipex-growth/issues/3 ；不覆盖其他已开 P0 Issue #1。
 
 ## 做了什么
 1. `yipex_factory/geo_eval.py`：8 条固定问题/6 个平台入口，粘贴回答和来源的结构化校验，未测试 / 未检索 / 有效回答 / 失败严格区分；`yipex.tech` 引用只在用户明确提交 URL 并核对时算有效。
-2. `yipex_factory/web_ui_geo.py`：在同一 Growth 本地服务的 `/geo-eval` 页面实现问题复制、平台打开、回答/来源导入、历史对比；无新增 API、无定时自动搜索。
-3. `web.py`：复用已有 Growth 数据底座，新增 `/api/geo-eval/questions`、`/api/geo-eval/report`、`/api/geo-eval/import`。
-4. X 分发扩展：`inline` 主帖直链或 `first_reply` 首评放原文，后者使用独立 `utm_content`，必须人工确认主帖+首评两个真实 URL；沿用零付费 X API 的 Web Intent。
-5. 新增 GEO 单测与 X 模式单测；`docs/GEO-EVAL-X-LINK-MODES.md` 给出完整操作和回归清单。
+2. `prompts/channel_x.md` 从 v0.4.1 升至 v0.4.2：在保留事实校验的前提下优先生成简短、有具体业务价值的导流短帖，不强迫把全篇机制塞入一帖。
+3. `yipex_factory/web_ui_geo.py`：在同一 Growth 本地服务的 `/geo-eval` 页面实现问题复制、平台打开、回答/来源导入、历史对比；无新增 API、无定时自动搜索。
+4. `web.py`：复用已有 Growth 数据底座，新增 `/api/geo-eval/questions`、`/api/geo-eval/report`、`/api/geo-eval/import`。
+5. X 分发扩展：`inline` 主帖直链或 `first_reply` 首评放原文，后者使用独立 `utm_content`，必须人工确认主帖+首评两个真实 URL；沿用零付费 X API 的 Web Intent。
+6. 新增 GEO 单测与 X 模式单测；`docs/GEO-EVAL-X-LINK-MODES.md` 给出完整操作和回归清单。
 
 ## 验证（严格证据分级）
-- VERIFIED：连接 GitHub 读取指定 feature branch，8 个改动文件都存在；GitHub compare `ahead=16, behind=0`（取得报告时）。
+- VERIFIED：连接 GitHub 读取指定 feature branch，9 个改动文件都存在；GitHub compare `ahead=17, behind=0`（取得报告时）。
 - NOT VERIFIED：Python `unittest` 尚未运行；本会话无法获取用户 Mac 运行环境，不得声称 WKWebView、浏览器点击和真 X 发布已通过。
 - NOT DEPLOYED：`main` 未合并、Mac App 未打包、官网未变更。
 - 建议回归：
