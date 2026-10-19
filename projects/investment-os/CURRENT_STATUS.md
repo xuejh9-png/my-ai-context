@@ -1,7 +1,8 @@
 # Investment OS — Current Status
 
 更新时间：2026-10-19
-状态：Issue #1 的 A（排查）与 B（桌面入口）已完成；C（盘中行情）仅出方案，等待负责人批准。源码本地提交 `b73d0d8`，**未推送**（快照模式约定）。
+状态：Issue #1 的 A（排查）、B（桌面入口）、C（盘中行情）均已实现并装入 `/Applications`；
+负责人验收未完成。源码本地提交 `af13eb5`，**未推送**（快照模式约定）。
 
 ## ⬆ 2026-10-19 最新（WorkBuddy 实测，优先于下方旧记录）
 
@@ -19,25 +20,39 @@
 - **账本未被业务性修改**：启动 App 前后 `iterdump()` 59 条语句完全一致
   （文件哈希变化只是页面布局/WAL）；快照在
   `~/Desktop/InvestmentOS_backups/20261019-task1-baseline/`。
-- **测试**：Python `32 passed, 1 skipped`；前端 `14 passed`。
+- **测试**：Python `49 passed, 2 skipped`；桥接 API `6 passed`；前端 `22 passed`；typecheck 0。
 - **已知缺陷复现**：`verified_quotes` 先取最新日期再过滤演示价，在 `/tmp` 副本上可复现
   “最新日期只有 demo 时整只标的丢失”；正式库当前未触发。
 
-### PROPOSED（等待批准）
+### IMPLEMENTED（2026-10-19 12:08，待验收）
 
-- 盘中行情：免费源（腾讯主、新浪/东财备）+ Sidecar stdlib 抓取 + `GET /api/quotes`
-  + 前端「行情」页 + 60 秒轮询；盘中价不写正式账本，与估值严格分离。
-- 重建 2026-10-10 的旧安装包（当前 `/Applications` 那份早于 10-13 的账本迁移）。
-- 主 venv 安装 `requirements-desktop.txt`（fastapi/uvicorn）——属依赖新增，需批准。
+- **盘中行情**：`investment_os/data/intraday.py`（纯 stdlib）+ `GET /api/quotes`；
+  腾讯主源、新浪/东财备源；55 秒内存缓存；60 秒轮询（休市 5 分钟）；不写账本。
+- **前端**：新增 `#/quotes`「行情」页；今日页顶部新增「盘中参考」条；
+  标题标注「正式估值用日线」；「实时行情覆盖」改为「日线报价覆盖」。
+- **L-23 已修**：历史 success 不再写“全部标的已取到最新行情”，过期时显示
+  “最近一次成功在 2026-10-09（10 天前），当前报价已过期”。
+- **安装包**：`/Applications/Investment OS.app` 2026-10-19 12:08 构建，23.84 MiB；
+  旧包备份 `~/Desktop/InvestmentOS_backups/app-before-install-20261019-120829/`。
+- **验收**：5 轮抓取（午休时段，价格未变动）、断网演练保留 11 行并标「未更新」、
+  账本 59 条语句与基线一致、两次启停无僵尸。
+- **未做**：日线收盘价自动写入 `quotes_daily`（L-18 / Gate 3）；需单独批准。
+- **待办**：Codex 独立审查（`docs/DESKTOP_04_QUOTES_CODEX_REVIEW.md` Q1–Q9）。
+
+### QUEUED（Issue #2 / #3，排在 #1 之后，不并行）
+
+- **#3 Stock_ana v2.0 阶段 A**：Mac 本地只读盘点原工程/报告/权重，复核前视泄漏与指标口径。
+- **#2 华尔街见闻**：官方授权 / 可用性 / 条款调研，不批量抓取、不接生产。
 
 ### NOT_PUSHED
 
-- 本地 `desktop/gate1` @ `b73d0d8` 比 `origin/main`（`187249f`）多 14 个提交；
+- 本地 `desktop/gate1` @ `af13eb5` 比 `origin/main`（`187249f`）多 16 个提交；
   按现有“远端只收快照、本地历史不传”的约定，未推送。
 
 ### 详细交接
 
-见 `handoffs/20261019T034039201627Z_workbuddy_11216fb29c.md`。
+- A/B：`handoffs/20261019T034039201627Z_workbuddy_11216fb29c.md`
+- C：`handoffs/20261019T041133048288Z_workbuddy_032dcab974.md`
 
 ## ⬆ 2026-10-15 最新负责人澄清（优先于下方旧记录）
 
