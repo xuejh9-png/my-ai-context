@@ -1,0 +1,282 @@
+[
+  {
+    "path": "review/issue5/ai-readiness-20261020.json",
+    "bytes": 170168,
+    "sha256": "2b2e719e32553db4ff7d6db198bafa87f3ac153deaa6a64702a59d3ad9ab2b6e"
+  },
+  {
+    "path": "review/issue5/ai-readiness-audit.py",
+    "bytes": 8280,
+    "sha256": "1f3b084fe6dd759a989c92b0824e3e68c7df076f45d05e4c8dba4c55a45ce553"
+  },
+  {
+    "path": "review/issue5/bing-ai-performance-20261020.png",
+    "bytes": 23126,
+    "sha256": "c83ecb404d431b2f9d0e0364ebb85ec791b4241194eb37e3fa7aa5d14d737cbb"
+  },
+  {
+    "path": "review/issue5/bing-ai-performance-20261020.txt",
+    "bytes": 11737,
+    "sha256": "83934446763fdcaddab865cff23a2b8290775a3bce546b3be52a6e44e982e639"
+  },
+  {
+    "path": "review/issue5/bing-en-article-index-20261020.txt",
+    "bytes": 691,
+    "sha256": "3eeed6f58babc15e5d3557cf9da281c54266d53687c27aab12ed40ee3c884af4"
+  },
+  {
+    "path": "review/issue5/bing-en-article-requested-20261020.png",
+    "bytes": 38473,
+    "sha256": "c07dbd11890b4d805124a5ad450123df1b0219baaaafb64633c135b6a58cb69d"
+  },
+  {
+    "path": "review/issue5/bing-home-index-20261020.png",
+    "bytes": 577116,
+    "sha256": "1e6e45455de3036078c3182fedcdb27006f3624525dba4949227bc651fa6fbd8"
+  },
+  {
+    "path": "review/issue5/bing-home-index-20261020.txt",
+    "bytes": 2747,
+    "sha256": "1417fe99c4a5c3294412c1350170894d33e0d30b54e5d16d8405171d977845a1"
+  },
+  {
+    "path": "review/issue5/bing-home-live-error-20261020.png",
+    "bytes": 348060,
+    "sha256": "60cba75b0de6488e8f57e175c7041748374404dc2bc2b9a21c42809e2b970da6"
+  },
+  {
+    "path": "review/issue5/bing-home-live-retry-20261020.png",
+    "bytes": 338235,
+    "sha256": "94fede259feedcd8358209888150c74259572587e9baeb630130c6b54fa28c5a"
+  },
+  {
+    "path": "review/issue5/bing-home-live-retry-20261020.txt",
+    "bytes": 4258,
+    "sha256": "4d5267df3b764abfe34e4335c119c58d1641d82e4c56b5bed7fa0618c410b137"
+  },
+  {
+    "path": "review/issue5/bing-home-submission-unconfirmed-20261020.png",
+    "bytes": 20059,
+    "sha256": "a089842a9c4752fab3c64b94b64342e10cd8eb093168c8881651eb2fd00f1a86"
+  },
+  {
+    "path": "review/issue5/bing-home-urls-submitted-20261020.txt",
+    "bytes": 1486,
+    "sha256": "17addca38de83b2209cf1d0ef08c311b77ad853dcbd6d3a549a7ab13df5b13d1"
+  },
+  {
+    "path": "review/issue5/bing-parameter-index-20261020.txt",
+    "bytes": 1937,
+    "sha256": "a6e699d6b75f7f5db216fa28d02da6cdab0502eec2ac43b8e9b3ca20ab507a05"
+  },
+  {
+    "path": "review/issue5/bing-parameter-indexed-html-20261020.txt",
+    "bytes": 555,
+    "sha256": "120b4b862704ddfad321d9c5c319632fa0ba6bac5f3dfa72e149a3e1f9eb3abc"
+  },
+  {
+    "path": "review/issue5/bing-sitemap-success52-20261020.png",
+    "bytes": 25503,
+    "sha256": "1976b81632600bae6cbd7d1d52c9b8e061fbd43f9b64d11f202b7bccb0a65ebc"
+  },
+  {
+    "path": "review/issue5/bing-submission-history-20261020.png",
+    "bytes": 33055,
+    "sha256": "b5edd69789f337c2be832b3800179dd9bdcc67ff4fcd3f21ba4ac6e64525c991"
+  },
+  {
+    "path": "review/issue5/bing-submission-history-20261020.txt",
+    "bytes": 4745,
+    "sha256": "27bda75d301d951539781e73f92ac4b34f419932b6bd086146b57d1646d9aeff"
+  },
+  {
+    "path": "review/issue5/bing-zh-article-index-20261020.txt",
+    "bytes": 691,
+    "sha256": "3eeed6f58babc15e5d3557cf9da281c54266d53687c27aab12ed40ee3c884af4"
+  },
+  {
+    "path": "review/issue5/bing-zh-article-live-error-20261020.txt",
+    "bytes": 925,
+    "sha256": "4ac95521aa25645e9aaa95bff1184c3ce539df1aeadf55a60b43afabaea51ef4"
+  },
+  {
+    "path": "review/issue5/bing-zh-article-requested-20261020.png",
+    "bytes": 38382,
+    "sha256": "6b43159758b900d8cac2f24c78ced1df9f4afdd40a9911149e6675da3cbae4ee"
+  },
+  {
+    "path": "review/issue5/bing-zh-article-requested-20261020.txt",
+    "bytes": 701,
+    "sha256": "2b720a3fdf5b2d512199143ff45b6b7c107733496e2eb266082479076555881d"
+  },
+  {
+    "path": "review/issue5/bing-zh-index-20261020.txt",
+    "bytes": 415,
+    "sha256": "5b5b251051c5142a1b9592f7607ed90a5781fd4f1e0ac16c17d03580b76eb24e"
+  },
+  {
+    "path": "review/issue5/bing-zh-live-error-20261020.png",
+    "bytes": 29321,
+    "sha256": "abb32e435889b91f4c206a362293687be1187561417cbf600c12e89264f8365c"
+  },
+  {
+    "path": "review/issue5/bing-zh-live-error-20261020.txt",
+    "bytes": 576,
+    "sha256": "d62166fcf66c4b6484fda24f0602ac98533707ad63c5fd3c0afe7783d082f289"
+  },
+  {
+    "path": "review/issue5/browser-audit-20261020T093744Z.json",
+    "bytes": 6007,
+    "sha256": "e8e0e4678e71fb718a45f02020f3c4a4c92be22fabd6999f1568e6d3ba8cc2a1"
+  },
+  {
+    "path": "review/issue5/deploy-20261020T093110Z.log",
+    "bytes": 1778,
+    "sha256": "46121d1b1b08461130db2722bf010a3ca6559f6d3aeff25d159dae7153c7c597"
+  },
+  {
+    "path": "review/issue5/deploy-20261020T093126Z.log",
+    "bytes": 22153,
+    "sha256": "2c855e9ebeffd4ba0c9f02309f322b21d8a24715d777f4761537fe72a8e4e8a0"
+  },
+  {
+    "path": "review/issue5/gsc-en-article-index-20261020.txt",
+    "bytes": 1902,
+    "sha256": "09e2f0fc0e9d46ec6d55c0d1ec3976f44d4e3f625dfa1d70fc4a55887765bf5e"
+  },
+  {
+    "path": "review/issue5/gsc-en-article-live-20261020.txt",
+    "bytes": 637,
+    "sha256": "d6865744223082c7fee3c35c21453373bf42824b74715a0fe8bb95c5d924cc73"
+  },
+  {
+    "path": "review/issue5/gsc-en-article-live-html-20261020.txt",
+    "bytes": 34938,
+    "sha256": "9f19b228f8965f2a3d22cf608245024428604acf503a4e57aca1e3c10f33d451"
+  },
+  {
+    "path": "review/issue5/gsc-en-article-requested-20261020.png",
+    "bytes": 30978,
+    "sha256": "b7fec863235301eecd2da0b21f36a33059f7dbfedf814124fa73954b5da420fa"
+  },
+  {
+    "path": "review/issue5/gsc-home-index-20261020.txt",
+    "bytes": 1711,
+    "sha256": "3d310f9052039645b2f0c489c4940169c2915be604f96781f17e963711818304"
+  },
+  {
+    "path": "review/issue5/gsc-home-live-20261020.png",
+    "bytes": 365911,
+    "sha256": "8761f317de56696bc4ae880f37c1cb33c671d4d0beb7c6134cfcb3840b006a79"
+  },
+  {
+    "path": "review/issue5/gsc-home-live-requested-20261020.txt",
+    "bytes": 8514,
+    "sha256": "de4357a7f8a982720e12237e5205fdfd549c0757b993b64e2413674ce4cb59f0"
+  },
+  {
+    "path": "review/issue5/gsc-home-requested-20261020.png",
+    "bytes": 357809,
+    "sha256": "1abb138624ce3018c0d6396b8395107232f60100574ba3f44d59e1f65a200624"
+  },
+  {
+    "path": "review/issue5/gsc-sitemap-20261020.png",
+    "bytes": 327499,
+    "sha256": "89507f874db33b7fde629bb7f723c6720dd5b544a1aa27c654be1aa4102ece60"
+  },
+  {
+    "path": "review/issue5/gsc-sitemap-resubmitted-20261020.png",
+    "bytes": 27017,
+    "sha256": "6602684656cbfefe6f7385eb60cf41c1b98a4586d0055baa6ca41ab63a2c53fc"
+  },
+  {
+    "path": "review/issue5/gsc-sitemap-success52-20261020.png",
+    "bytes": 26991,
+    "sha256": "354fd183bf582135f4b586183966f8b4c333104cf2e7af6409c65d3de63211d7"
+  },
+  {
+    "path": "review/issue5/gsc-zh-article-index-20261020.txt",
+    "bytes": 1989,
+    "sha256": "b32a2594d412aad25bb57eb38ebfda6889e5fa090d509fbda19afd6b8e3f315d"
+  },
+  {
+    "path": "review/issue5/gsc-zh-article-live-20261020.txt",
+    "bytes": 640,
+    "sha256": "b50e42b9d041c9dc555bcff2cc93fcf00289c801402e024c1f7049b5529eb450"
+  },
+  {
+    "path": "review/issue5/gsc-zh-article-requested-20261020.png",
+    "bytes": 31027,
+    "sha256": "aa22b795928ff1760de66ce25ba6189ef091ca06e538aee846d845b0a6c2921e"
+  },
+  {
+    "path": "review/issue5/gsc-zh-index-20261020.txt",
+    "bytes": 1123,
+    "sha256": "4ee0e08e7b08e2c1f6cda0a10cedd18d9233b65c7755ddcdc2affa2a4ef742ac"
+  },
+  {
+    "path": "review/issue5/gsc-zh-live-20261020.txt",
+    "bytes": 552,
+    "sha256": "91d74b556cb26a2e87c9dff79e1a88763ff16455d8765c83adfdad81779a5b07"
+  },
+  {
+    "path": "review/issue5/gsc-zh-requested-20261020.png",
+    "bytes": 27560,
+    "sha256": "e6c4ff92f9c52dae735ac2defd7a771a69a57124882a529cb45ef49af8eb8c2e"
+  },
+  {
+    "path": "review/issue5/gsc-zh-requested-20261020.txt",
+    "bytes": 721,
+    "sha256": "6eecb3a4967a61b90e1d43ca6b8a5bf94224a3ef95b56f948cf5b9d4fdda3b68"
+  },
+  {
+    "path": "review/issue5/platform-matrix-20261020.json",
+    "bytes": 16245,
+    "sha256": "d5b53c9d1e5d6a0520fdc70bd48a16959b88aaee29174c3ebdd28788587b6990"
+  },
+  {
+    "path": "review/issue5/preview-20261020T093012Z.log",
+    "bytes": 1778,
+    "sha256": "46121d1b1b08461130db2722bf010a3ca6559f6d3aeff25d159dae7153c7c597"
+  },
+  {
+    "path": "review/issue5/preview-20261020T093019Z.log",
+    "bytes": 1220,
+    "sha256": "50a21ae714952fd8d56a5c89312881e8a8f08c0561fc7f162b6bfde0e8bb975c"
+  },
+  {
+    "path": "review/issue5/production-verify-20261020T093531Z.json",
+    "bytes": 15709,
+    "sha256": "d7e22b0069bff171b9f651beff88aae7133ab172ce1a9ac22284165f0fc26b44"
+  },
+  {
+    "path": "review/issue5/public-search-recheck-20261020T102411Z.json",
+    "bytes": 7557,
+    "sha256": "2611425127be3d9110828fef8901a6b35d00b130f863ed5b9efa6eca362f8ab8"
+  },
+  {
+    "path": "review/issue5/rollback-preview-20261020.log",
+    "bytes": 1046,
+    "sha256": "1b8fcda25714533a4d5fd56f75b848088eab9d9ee68f5821addfa1ead1eebb22"
+  },
+  {
+    "path": "review/issue5/schema-visible-consistency-20261020.json",
+    "bytes": 7460,
+    "sha256": "e067db496f654bef8760cd6c63ede07d8c79f90b0c60c5f6ea1cc80a173267ce"
+  },
+  {
+    "path": "review/issue5/search-ai-acceptance-20261020.md",
+    "bytes": 9418,
+    "sha256": "679422f32c1137868aa4fa111cc81a99f25a773e7f24c50e1ab3f1bc20031753"
+  },
+  {
+    "path": "review/issue5/search-audit-20261020T093723Z.json",
+    "bytes": 192039,
+    "sha256": "00a9d7e75f0aba2e43f7638d38fd2e34fb7fe11bc84881fa8421120e4e123043"
+  },
+  {
+    "path": "review/issue5/snapshot-readonly-recheck-20261020.json",
+    "bytes": 524,
+    "sha256": "8f2c66fe0295b928726a11021ad75c1561d5d2eea772f237aa66c579bf21bd0d"
+  }
+]
