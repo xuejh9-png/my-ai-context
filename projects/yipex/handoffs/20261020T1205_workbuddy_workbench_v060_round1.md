@@ -97,3 +97,21 @@
 - 代码：`git revert fc964a3 154bfde`（或直接不合并分支）。
 - App：把 `_归档/旧版App/YiPex Growth.app` 移回桌面即可。
 - 数据：本轮未改表结构、未迁移数据；`social/units.json` 为新增文件，删掉即回到旧行为。
+
+## 6. 合并记录（2026-10-20 13:57，负责人当场批准后执行）
+
+负责人原话：「肯定要干啊」→ 按建议分两步快进合并，不产生 merge commit：
+
+| 步骤 | 动作 | 结果 |
+| --- | --- | --- |
+| 1 | `git push github d72c349:main` | `5e93baf..d72c349`（main 恢复可导入） |
+| 2 | `git push github fc964a3:main` | `d72c349..fc964a3`（v0.6.0 Round 1 代码进主干） |
+
+- 远端 `main` 现为 `fc964a3`，本地 main 同步；工作树干净。
+- 合并后自检：`python3 -c "import yipex_factory.web"` 通过（`__version__ = 0.6.0`）；
+  `./yipex web` 起服务后 `/api/ping` 返回 `{"product":"YiPex 工作台","version":"0.6.0"}`。
+- **仍未做**：Mac 真机 UAT（需负责人双击 `build_mac_app.command` 后打开 App）、
+  X / 公众号真实发布链路、版本化重生成。
+- 建议下一位 reviewer 优先看：`distribution/risk.py` 的语境判定是否过宽（宁可多拦）、
+  `distribution/service.py` 的 `generate()` 三道门顺序、`units.py` 段落对齐（英中段数不等时不生成 X 候选）。
+
