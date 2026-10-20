@@ -1,0 +1,427 @@
+{
+  "checkedAtUTC": "2026-10-20T12:11:01.542510+00:00",
+  "websiteSourceCommit": "cbde750c78268cd8b48ba62cd9f72e19306c6ff7",
+  "productionCodeCommit": "351b1590c85f1c9ed0037bff2a082b0d6965f35a",
+  "contextRevisionPinned": "b7335db932fc76136bb46d77f6f0c06f9a299813",
+  "status": "TECHNICAL_CHECKS_VERIFIED; SEARCH_OUTCOME_PENDING",
+  "canonicalPages": 52,
+  "reachableFromHomepages": 52,
+  "publicAuditFailures": [],
+  "publicRequests": 88,
+  "simulatedCrawlerRequests": 28,
+  "robotsAllows": {
+    "Googlebot": true,
+    "bingbot": true,
+    "OAI-SearchBot": true,
+    "ChatGPT-User": true
+  },
+  "schema": {
+    "pages": 52,
+    "articleNodes": 18,
+    "FAQItems": 86,
+    "failures": []
+  },
+  "sitemaps": {
+    "Google": {
+      "submittedUI": "2026年10月20日",
+      "lastReadUI": "2026年10月20日",
+      "status": "成功",
+      "discoveredPages": 52
+    },
+    "Bing": {
+      "submittedUI": "10/20/2026 Imported",
+      "lastCrawlUI": "10/20/2026",
+      "status": "Success",
+      "discoveredPages": 52,
+      "errors": 0,
+      "warnings": 0
+    }
+  },
+  "Google": [
+    {
+      "path": "/",
+      "index": "INDEXED",
+      "lastCrawlUI": "2026年10月16日 11:22:20",
+      "live": "INDEXABLE",
+      "liveUI": "2026年10月20日 18:41",
+      "request": "ACCEPTED; did not repeat root request in IAB"
+    },
+    {
+      "path": "/zh/",
+      "index": "INDEXED",
+      "lastCrawlUI": "2026年10月16日 11:22:21",
+      "canonical": "SELF",
+      "live": "INDEXABLE",
+      "liveUI": "2026年10月20日 19:22",
+      "request": "ACCEPTED"
+    },
+    {
+      "path": "/resources/guides/stablecoin-payin-risk-review-background-audit-materials/",
+      "index": "INDEXED",
+      "lastCrawlUI": "2026年10月20日 11:21:55",
+      "canonical": "SELF",
+      "live": "INDEXABLE",
+      "liveUI": "2026年10月20日 19:24",
+      "request": "ACCEPTED",
+      "liveHTML": "Current title and directory links; zero index.html hrefs; rendered HTML differs from byte-exact source so no byte-equality claim"
+    },
+    {
+      "path": "/zh/resources/guides/stablecoin-payin-risk-review-background-audit-materials/",
+      "index": "INDEXED",
+      "lastCrawlUI": "2026年10月20日 13:00:09",
+      "canonical": "SELF",
+      "historicalSitemapField": "临时处理错误",
+      "live": "INDEXABLE",
+      "liveUI": "2026年10月20日 19:37",
+      "request": "ACCEPTED"
+    }
+  ],
+  "Bing": [
+    {
+      "path": "/",
+      "index": "INDEXED",
+      "lastCrawlUI": "昨天 18:30",
+      "indexedHeadersDateUTC": "Mon, 19 Oct 2026 10:30:50 GMT",
+      "indexedLastModifiedUTC": "Mon, 19 Oct 2026 09:38:39 GMT",
+      "live": "GENERIC_PLATFORM_ERROR; earlier root test + one retry",
+      "request": "Batch attempts; root absent from final submission history; NOT_CONFIRMED"
+    },
+    {
+      "path": "/zh/",
+      "index": "INDEXED",
+      "lastCrawlUI": "15 Oct 2026 at 19:10",
+      "live": "GENERIC_PLATFORM_ERROR",
+      "request": "CONFIRMED_IN_HISTORY",
+      "submittedUI": "Today at 20:01"
+    },
+    {
+      "path": "/resources/guides/stablecoin-payin-risk-review-background-audit-materials/",
+      "index": "DISCOVERED_NOT_CRAWLED",
+      "discoveredUI": "20 Oct 2026",
+      "live": "GENERIC_PLATFORM_ERROR",
+      "request": "CONFIRMED_IN_HISTORY",
+      "submittedUI": "Today at 19:31"
+    },
+    {
+      "path": "/zh/resources/guides/stablecoin-payin-risk-review-background-audit-materials/",
+      "index": "DISCOVERED_NOT_CRAWLED",
+      "discoveredUI": "20 Oct 2026",
+      "live": "GENERIC_PLATFORM_ERROR",
+      "request": "CONFIRMED_IN_HISTORY",
+      "submittedUI": "Today at 19:41"
+    },
+    {
+      "path": "/?from=AppAgg.com",
+      "index": "INDEXED",
+      "lastCrawlUI": "30 Sept 2026 at 06:31",
+      "live": "GENERIC_PLATFORM_ERROR",
+      "request": "CONFIRMED_IN_HISTORY",
+      "submittedUI": "Today at 20:01",
+      "indexedHTMLViewer": "Opened but empty; NOT_VERIFIED",
+      "historicalDiagnostics": [
+        "Meta Description tag missing",
+        "No Markup found"
+      ]
+    }
+  ],
+  "BingSubmissionCaveat": {
+    "articleRequests": 2,
+    "homeBatchAttempts": 2,
+    "homeURLsPerAttempt": 3,
+    "shownSubmittedToday": 8,
+    "quotaLeft": 92,
+    "uniqueHistoryRows": 4,
+    "explanation": "Delayed/no first-click confirmation led to a keyboard resubmission of the same three URLs. Quota suggests duplicate attempts. Stopped further submissions; root acceptance not proven by history."
+  },
+  "AIResults": {
+    "BingAIReport": {
+      "range": "July 20, 2026 to October 19, 2026",
+      "sources": "Microsoft Copilots and Partners",
+      "totalCitations": 0,
+      "averageCitedPages": 0,
+      "queries": "No data available",
+      "excludesTodayRelease": true,
+      "notProofOfAllAIProducts": true
+    },
+    "publicBrandSearch": "YiPex query returns yipex.tech with old cached title; direct third-party web fetch today returns current title/content",
+    "ChatGPTSearchCitation": "NOT_VERIFIED; robot access readiness only"
+  },
+  "remaining": [
+    "Bing Live URL generic errors need later successful platform verification or authorized gateway/access-log investigation; cause unknown",
+    "Bing article crawl/index pending; formal indexes and old parameter summary refresh pending",
+    "Root Bing manual submission acceptance not confirmed; earlier IndexNow root notice HTTP200 remains separately recorded",
+    "Known aliases answer 200; server-side canonical 301 remains unimplemented under Issue 2; meta description length diagnostics remain",
+    "Actual AI citation/business discovery gains not achieved or guaranteed",
+    "Production rollback rehearsal not executed; snapshot and preview verified"
+  ],
+  "limitations": [
+    "Simulated UAs are not real crawler IP tests",
+    "No all-site indexing/ranking/AI citation guarantee",
+    "No production/source/business-copy/permissions/CRM changes in this continuation",
+    "No repeated whole-site IndexNow notification; no production rollback",
+    "Browser calls intermittently take 30-40 seconds or time out; longer bounded calls partly work, underlying app route fault not proven fixed",
+    "Platform UI dates preserved verbatim, do not assume a timezone conversion"
+  ],
+  "publicPageHashes": [
+    {
+      "url": "https://yipex.tech/",
+      "sha256": "78638e860365e5447fcdfa36db255b091c5735035748755405cc1285bc77b56e",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/zh/",
+      "sha256": "50c560708f702928d3ce55f0ba7854193159031b2f03f7c8f6e8e3f9941e08c7",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/products/",
+      "sha256": "7ac0a87839de355f639ca6f26f8eeb8fffe5916e7cdd0cad65769150d2d1064c",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/zh/products/",
+      "sha256": "391221bf4379208661b6ba83956c10b98020595e2941eb37ac802dbe8e0ecdb8",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/products/super-account/",
+      "sha256": "c14088828e17cd5b0434541e87512d76fa88b8ff494e9dfe68c1f29b04931ede",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/zh/products/super-account/",
+      "sha256": "19ac13e6da57b57a61f7cc408fe7139c9126edcca440f3e6fc17dd98e8ee89d2",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/products/stablecoin-pay-in/",
+      "sha256": "5a55777046c0385f96798de01c35a5e2dd0f63e6792942c7d73c37eb1aa5a7ba",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/zh/products/stablecoin-pay-in/",
+      "sha256": "5228681fc70b2c508e2814bd7ebc44e63a4d5182838fbbc8037a82e45b2e3ecd",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/products/exchange/",
+      "sha256": "a6c7605f58477cd285db600500397684c6633eccfe216eb9ecd3423f316d7021",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/zh/products/exchange/",
+      "sha256": "287b2d6d4158a20d7c3b42c34aa452b0b10b54881378511c5a3ae1c5f9529642",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/products/payments-payout/",
+      "sha256": "0730cb3cdb55c8cee250675e5be9d23aaaca6a68e17f67637bc9aa5615cc821e",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/zh/products/payments-payout/",
+      "sha256": "0973d082fca331c3dca99604a8a402c92595bd7ff0d75b638e324048c8b0868b",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/solutions/",
+      "sha256": "009b548742d81ab3180543e47b96dd24f1220f765ebc08e63b884edec233c985",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/zh/solutions/",
+      "sha256": "c9b090b967c5c120727fb61b0e465e9240036469c5d4dcf89234073582c1fbc0",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/solutions/import-export/",
+      "sha256": "4e3edead65caacb14b28f069db7b1d01f0a6efd7087d0f87f18630a1f068e0f4",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/zh/solutions/import-export/",
+      "sha256": "9143984d83196c680f60b197f5e94e31cdf640798712191cfd7b8943e34a0f00",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/solutions/service-trade/",
+      "sha256": "7e91e763be41cc770e5cb03cca65b5c1974f07b6397e6172f06e0002dedfa16b",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/zh/solutions/service-trade/",
+      "sha256": "1f5335a67e7d6822192dc53dd460a2f39d67fc5662e05f42e0aa05b1ab7edbf1",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/solutions/global-payroll/",
+      "sha256": "781a030304d1e5a1a86853fb884e6f41c82c6c05013f8be142ea7f195dac0593",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/zh/solutions/global-payroll/",
+      "sha256": "1a19aca7277f2b2c647850a877bde21c66e11932c413962ab24ca11de2935028",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/resources/",
+      "sha256": "a91af7bf6d6971b6bb2e766d3c9d145a82592fc1b4ff08bb415fd2a6b094a64b",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/zh/resources/",
+      "sha256": "a50b508189e70247559e8b3710801bca5ae118a6990f2208bee97b6fda140921",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/resources/blog/",
+      "sha256": "e2b7e32add31e643e33f63921c54e699411f2095d1f9ce4a092407a3279f3c80",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/zh/resources/blog/",
+      "sha256": "178ce42bd7598bae8f27bde3391bfe089fb9b55867a70a3c8daffefcf163d3a5",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/resources/guides/",
+      "sha256": "add9f9c1086f1ec3a17ad6b89cad2ba499c51f3e40008437326ebe10cb58046a",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/zh/resources/guides/",
+      "sha256": "df8a41b88e8d6a423037048393aabfb09f736acfebcd50df00a3967d25aa67d3",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/resources/case-studies/",
+      "sha256": "d69ae5f3f6e9f002e37d31e90fc15956ac08e8f9d96f521ae56ed8a532f467f0",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/zh/resources/case-studies/",
+      "sha256": "11d52f6b39d952fdbc0cbc3c4a8457f4a83cc94450fd7843cd1b6e97ac60c9dc",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/resources/faq/",
+      "sha256": "36da7a4b2f913f45a0feeefb88ec2f7eeafd95beae1407bf8eab1d3e672964dd",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/zh/resources/faq/",
+      "sha256": "b949bc7f9b133a70836d92e0c1516781f5599149eebbfe6b594beda9b5a03768",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/resources/guides/stablecoin-payments-exchange-fiat-payout/",
+      "sha256": "fed4f14f8c1a20ec9ffc3912cc1261205f23e5f0f8b4a4e689f11e7b9edd6ae3",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/zh/resources/guides/stablecoin-payments-exchange-fiat-payout/",
+      "sha256": "6fda3332fc47f47565307ff82e4e701b239a43ca154bc3384c72d9420e3078ad",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/resources/guides/enterprise-stablecoin-payments-emerging-markets/",
+      "sha256": "7eb2fd4afbd4f9035e8ba60d31553218c2c1b3415170161d1b86413f67506fef",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/zh/resources/guides/enterprise-stablecoin-payments-emerging-markets/",
+      "sha256": "6b9efe9eb0cd50fe10961a8a61c24c7abdcf8dacfdb89748f11da7589cc761f3",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/resources/guides/stablecoin-fiat-business-account/",
+      "sha256": "97f0738f226a7f9bd59464c55c8c7059b6ba9f7383d282ae83f35730cca5ea1e",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/zh/resources/guides/stablecoin-fiat-business-account/",
+      "sha256": "1368a9a6d86756bd34ee4302524c777b491015ba3f5f855b8fcb7a45f3c2fe10",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/resources/guides/stablecoin-global-payroll/",
+      "sha256": "ba0d46660c9ad15efc2dc79bfaa651ca781565f3df78cc86aaab0fbb4f0f0cbf",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/zh/resources/guides/stablecoin-global-payroll/",
+      "sha256": "aee9c157ed4c9b98faee0dfed84de277680c115956b84de43257bc2ba7d2c4f9",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/resources/guides/stablecoin-payments-service-businesses/",
+      "sha256": "9eec0780014dca25fb71d917fd24929e09851095c86b3c39a4826d1deed4e63f",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/zh/resources/guides/stablecoin-payments-service-businesses/",
+      "sha256": "40c9834b209d5ded370ac9e8868d28122256abd869fd721d8e7f192be8f69a4a",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/resources/guides/stablecoin-supplier-payments-usdt-usdc-local-fiat/",
+      "sha256": "422d34d6c389ff3b867b9265bb5df55ed612f79f36821102705e66995b5cd186",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/zh/resources/guides/stablecoin-supplier-payments-usdt-usdc-local-fiat/",
+      "sha256": "9672246a8196c93b7594f1edd0301dfe643325d72902598012e89d495c4dd322",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/resources/guides/cross-border-multi-country-mass-payout-guide/",
+      "sha256": "01d5d94a69fd86271e9d206080d4af90421376194a05a5d936fa25005c88ac1c",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/zh/resources/guides/cross-border-multi-country-mass-payout-guide/",
+      "sha256": "5b874229578577b7e0ed5dfde85c4664ed1979be13a6a64a4b56a712212869ff",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/resources/guides/stablecoin-split-mass-payout-reconciliation/",
+      "sha256": "83315bdb82793c91ac0bdd3ae6666300356d1223f2b240517a077d23a5c12ea0",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/zh/resources/guides/stablecoin-split-mass-payout-reconciliation/",
+      "sha256": "705b3183e9d194516a7875904ccdb8b813b8bdd17ed6ea089379112cb54596c3",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/resources/guides/stablecoin-payin-risk-review-background-audit-materials/",
+      "sha256": "d95aeac5b62561ce4e87e4fc77af7c373685967854733f5efc9ba14b10b1ca38",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/zh/resources/guides/stablecoin-payin-risk-review-background-audit-materials/",
+      "sha256": "d51a087854b8dce0e8a982032f3bfbcd52d287d6ae40537f263601d98255845a",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/about/",
+      "sha256": "798896c3617786524aaddbeedda144de98e761390462a47dae3a07ec8551bc50",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/zh/about/",
+      "sha256": "883a0df597827dafb0b354c8704e7c8439f1c7baa1660605fa82b76640245b65",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/contact/",
+      "sha256": "bd363c7be82e7b62e4540cfa4d7efa13b9af89eb606aa272dda2541db6242102",
+      "checksPassed": true
+    },
+    {
+      "url": "https://yipex.tech/zh/contact/",
+      "sha256": "a15d4d2f0093771d19f5d6ab6806042662671f473ddf0710d1fea386c00604f5",
+      "checksPassed": true
+    }
+  ]
+}
