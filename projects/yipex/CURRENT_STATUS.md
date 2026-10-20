@@ -214,3 +214,54 @@
   对照实验证明除预期效果外零附带变化。原「`Yipex资源` 目录去向」决策项＝**已决并执行**。
 - **发现（预存在，未修）**：V0.4 新导航打开设置页不自动加载数据——改前一致（对照已证），
   触发旧入口即可加载；**修复与否待负责人决定**（属新任务）。
+
+---
+
+## 2026-10-20 状态同步（Issue #5 / #7 / #8 之后，以本节为准）
+
+> 发布者：WorkBuddy｜证据类型：远端回读、命令输出、磁盘文件、浏览器实测
+> 三仓本地 `HEAD` 与 `git ls-remote` 逐一比对一致。
+
+### VERIFIED（可复现）
+
+- **V-19 官网已正式发布生产（Issue #5）**
+  - `yipex-website` main = `cbde750`（远端同哈希）。
+  - 发布身份 `arn:aws:iam::982208365090:user/yipex-website-deploy`；目标唯一
+    `s3://pro-aws-hk-yipex-s3/website/assets/site/`；上传 123 个对象、删除 0，ACL `public-read`。
+  - 线上 52/52 页 HTTP 200，正文哈希与本地产物一致；`canonical` 52/52 正确；
+    首页内链 0 条死链；搜索审计 140 请求 0 失败。
+  - 快照：`dist-20261020-173133.tar.gz`（123 对象）。
+  - 依据：`yipex-website` 的 `PRODUCTION_RELEASE_ISSUE5.md`（当日 17:30 现场记录）；本次仅做远端哈希回读，未重跑线上探测。
+- **V-20 工作台接入官网历史文章（Issue #7）**
+  - `yipex-growth` 提交 `d7a6085` → `eb26632`。
+  - 官网 9 篇：**4 篇命中既有工厂任务、5 篇以 `web-<slug>` 接入、0 冲突、0 需人工映射**；
+    重复扫描幂等；来源正文变更只更新来源版本，既有分发/发布记录一条不删。
+  - `utm_content` 改为可反查唯一 token（`.factory/distribution/utm_index.json`，3 条）。
+  - 归因实测：留资接口只把 `utm_source` 落成 CRM「来源」，`utm_content` / `content_slug` /
+    `landing_page` 在边界丢失（`docs/ATTRIBUTION_CONTRACT_20261020.md`，32 项断言）。
+- **V-21 分发 P0 回归修复（Issue #8）**
+  - `yipex-growth` 提交 `1d93c1b`（修复）+ `73c7a39`（交接与证据）＝ main，已推远端。
+  - 单条 X 候选：点一次「打开 X 并填入文案」= 后端在同一受检操作内记录确认
+    （`NEEDS_HUMAN_APPROVAL→READY_TO_PUBLISH`）并返回 `x.com/intent/tweet`；先验后记。
+  - 公众号「创建公众号草稿」同样原子记录确认，只建草稿、不群发。
+  - 列表不再把渠道待确认画成红色「等待人工确认」；移除独立「官网已发布」筛选、
+    整张扫描卡与重复徽标，「同步官网文章」进工具栏。
+  - 测试：指定四文件 `100 → 110` 全绿；全量 **535 项 / 1 失败**，该失败在改动前 `eb26632`
+    上单跑同样失败（`test_codex_runner...ownership_does_not_match`，沙箱环境），**零新增回归**。
+  - 浏览器真实点击证据：`yipex-growth` 的 `docs/uat-issue8-20261020/`（弹窗 URL 含
+    `utm_source=x` 与 `utm_content=problem-01`；点击后状态仍为待发布）。
+  - 安装包：`YiPex 工作台.app` = **0.6.2**，已重打包并启动（`/api/ping` 返回 0.6.2）。
+
+### UNVERIFIED（没有证据，不当作完成）
+
+- **U-1** WKWebView 原生桥的真人点击：本机无辅助功能权限（`System Events -10004`），
+  无法脚本化点击 App 窗口；代码路径已核对，但**没有真机点击证据**。
+- **U-2** X 真实发帖：未发布、未登记 `/status/` 链接；工作台仍显示未发布（符合规则）。
+- **U-3** 公众号真实草稿：本机未配置凭据，`publish_now` 会抛 `NotConfigured`。
+- **U-4** Bing / Google 搜索后台的人工确认仍未做（Issue #5 遗留）。
+
+### 备注
+
+- 工作区根目录的 `AGENTS.md` / `PROJECT_CONTEXT.md` 是**工作副本**，权威版在
+  `my-ai-context/projects/yipex/`；两者当前内容不同属预期，不回写。
+- Issue #8 工单保持 Open，等负责人完成 U-1 那一次点击后再关闭。
