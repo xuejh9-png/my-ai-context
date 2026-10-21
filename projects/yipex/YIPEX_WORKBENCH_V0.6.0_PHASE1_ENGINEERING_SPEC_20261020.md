@@ -1,5 +1,8 @@
 # YiPex 工作台 v0.6.0 · 第一轮分发架构升级工程任务书
 
+> **2026-10-21 最新状态（优先阅读）**：此文件记录的是 2026-10-20 第一轮已批准工程范围，**不是今天仍需重新执行的施工指令**。代码层的三维渠道判定、内容单元、命名及旧网页入口依赖审计已由 WorkBuddy 合入；后续已迭代至 0.6.4，具体证据见 `yipex-growth` CHANGELOG 和 [Issue #6](https://github.com/xuejh9-png/yipex-growth/issues/6)。当前只保留 Mac 端到端 UAT 等未验收项。X 新稿两类格式及旧草稿重生采用 2026-10-21 的 [Issue #16](https://github.com/xuejh9-png/yipex-growth/issues/16) / D-070；本文涉及多变体/旧 X 生成设计的内容仅供历史参考。原设计和证据保留，不要重新施工。
+
+
 > 状态：APPROVED SCOPE / IMPLEMENTATION PENDING · 2026-10-20
 > 负责人已明确授权将本任务写入 GitHub 并开始工程准备。
 > 执行主体：有用户 Mac 本地代码、打包和测试权限的 WorkBuddy / Codex。
