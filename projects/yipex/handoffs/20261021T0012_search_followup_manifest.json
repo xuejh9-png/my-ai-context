@@ -1,0 +1,27 @@
+[
+  {
+    "file": "heartbeat-20261021-google-brand-search.png",
+    "bytes": 67553,
+    "sha256": "2e165c8b03d0f75cbf8d962f9cbec0d3b88a66e73ace922f110dd39fc4d46151"
+  },
+  {
+    "file": "heartbeat-20261021-google-postrelease-index.png",
+    "bytes": 51575,
+    "sha256": "dcbb2310fdf471cf2f02e10aebd3f9b7c69a0258efb38d3df55ecb0a9a32e129"
+  },
+  {
+    "file": "heartbeat-20261021T0012-evidence.json",
+    "bytes": 239199,
+    "sha256": "d41f1af7487bbd6944469971d6d23396126e8528c1b2c7a5fd37f19bc5ff5c26"
+  },
+  {
+    "file": "heartbeat-20261021T0012-matrix.json",
+    "bytes": 8073,
+    "sha256": "23684347cff35e09cf047dedac5a5b241920e9fd3550763903072914832d9e46"
+  },
+  {
+    "file": "heartbeat-20261021T0012-report.md",
+    "bytes": 6552,
+    "sha256": "09a77062afb6b05d4cfca7fe596c75632e98d452394859fa2477cc50ccf3fa1d"
+  }
+]
