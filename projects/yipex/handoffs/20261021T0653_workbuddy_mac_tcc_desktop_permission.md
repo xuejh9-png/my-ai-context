@@ -1,7 +1,7 @@
 # 2026-10-21 · Mac 反复请求「桌面文件夹」权限（yipex-growth#13）
 
 - 执行：WorkBuddy（本机真机）
-- 代码：`yipex-growth` `main` @ **268f806**
+- 代码：`yipex-growth` `main` @ **461470f**（主体 268f806，后续 461470f 修日志截断并校正证据口径）
 - 版本：内容工厂 0.6.2 → **0.6.3**，`.app` 已重打包
 - 结论：**根因确认并已修复；TCC 记录已从 cdhash 变为稳定签名身份**
 
@@ -34,20 +34,30 @@ bundle 签名结构本身是坏的（`Info.plist=not bound`、`Sealed Resources=
 
 ## 证据（本机真实执行）
 
+> 判定标准：`last_modified` 只要有访问就会刷新，**不能**当作"有没有弹窗"的依据。
+> 真正说明问题的是 `last_reminded`（弹过窗才写）＋ **冷启动到服务就绪的耗时**（弹窗会阻塞读取）。
+
 | 验证项 | 结果 |
 | --- | --- |
 | 两次重打包的签名身份 | 二进制 `58c31a87…`→`c749d297…`（不同）；身份要求完全相同：`identifier "tech.yipex.content-factory" and certificate root = H"6006f95b…"` |
 | 用上一次的身份要求校验新包 | `codesign -v -R` exit 0 |
-| 冷启动（服务 + 界面） | 0.6.3 / pid 81275 / 页面加载成功 / 未弹窗 |
-| 连续 3 次关掉重开 | 3 条 `已有实例在 4180`，均正常加载；TCC 记录时间未变 |
-| 再重打包后冷启动 | 二进制 `c749d297…`→`cad81d7c…`；pid 81493、0.6.3、加载成功；TCC 记录仍为 14:48:09 ⇒ 未重新授权 |
+| 新包首次启动 | 0.6.3 / 页面加载成功 / 未弹窗 |
+| 连续 3 次关掉重开 | 3 条 `已有实例在 4180`，均正常加载 |
+| 冷启动（服务+界面一起起）×3 | 2s / 1s / 1s 就绪，全部 0.6.3，没有一次卡在弹窗 |
+| 再重打包后冷启动 | 二进制 `c749d297…`→`cad81d7c…`；正常加载，未重新授权 |
+| TCC 记录 | `last_reminded` 始终 `1970-01-01`（系统从未弹窗），`auth_value` 保持 2 |
 | 回归 | `tests.test_web_website` 3 项 OK |
 
-TCC 现记录（稳定身份）：
+`csreq` 会在两种形态间变化，**两种都不随我们的重打包而变**，所以都不再触发弹窗：
 
-```
-identifier "tech.yipex.content-factory" and certificate root = H"6006f95b9d940b0d7bea176e4b1aa7bbd6044b4f"
-```
+- 84 字节：`identifier "tech.yipex.content-factory" and certificate root = H"6006f95b…"`（App 自己读桌面时写入）；
+- 40 字节：`cdhash H"c973b26b…"`（子进程 python 读桌面时写入，钉的是系统 python，不是我们编的 App）。
+
+### 顺带修掉
+
+启动日志每次被清空：`createFile(atPath:contents:nil)` 对已存在文件会截断，
+等于每启动一次就抹掉上一次记录（本轮一次 30 秒未就绪的排查因此无据可查）。
+改为只在文件不存在时创建（461470f）。
 
 ## 遗留 / 未验证
 
@@ -59,6 +69,6 @@ identifier "tech.yipex.content-factory" and certificate root = H"6006f95b9d940b0
 
 ## 回滚
 
-- 代码：`git revert 268f806`；
+- 代码：`git revert 461470f 268f806`；
 - App：`./build_mac_app.command` 重新打包即可（源码可再生，不依赖旧包）；
 - 证书：钥匙串访问 → 搜 `YiPex Local Code Signing` → 删除；删除后退回临时签名。
