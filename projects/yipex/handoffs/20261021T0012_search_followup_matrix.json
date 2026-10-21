@@ -1,0 +1,184 @@
+{
+  "automationId": "yipex-ai",
+  "startedAtUTC": "2026-10-21T00:12:03.064Z",
+  "completedAtUTC": "2026-10-21T00:55:49.419235+00:00",
+  "contextRevisionPinned": "e05c62951bd53954cccce47ef54b22731a4d4453",
+  "websiteSourceCommit": "cbde750c78268cd8b48ba62cd9f72e19306c6ff7",
+  "productionCodeCommit": "351b1590c85f1c9ed0037bff2a082b0d6965f35a",
+  "status": "MATERIAL_PROGRESS; OVERALL_ACCEPTANCE_PENDING",
+  "changesSince20261020": [
+    "Google four target URLs now have post-release formal crawls and current indexed HTML",
+    "Actual Google and Bing branded SERPs show current website titles",
+    "Bing Chinese risk-review article Live URL succeeded with HTTP200 and current HTML; other Bing checks remain intermittent"
+  ],
+  "Google": [
+    {
+      "url": "https://yipex.tech/",
+      "indexed": true,
+      "lastCrawlUI": "2026年10月20日 18:44:16",
+      "crawl": "SUCCESS",
+      "canonical": "SELF_SELECTED",
+      "indexingAllowed": true,
+      "formalIndexedHTMLTitle": "YiPex | Enterprise Stablecoin Payment Infrastructure &amp; Solutions",
+      "formalIndexedHTMLCurrentVersion": true,
+      "indexHTMLHrefs": 0,
+      "historicalSitemapField": "TEMPORARY_PROCESSING_ERROR"
+    },
+    {
+      "url": "https://yipex.tech/zh/",
+      "indexed": true,
+      "lastCrawlUI": "2026年10月20日 19:24:29",
+      "crawl": "SUCCESS",
+      "canonical": "SELF_SELECTED",
+      "indexingAllowed": true,
+      "formalIndexedHTMLTitle": "YiPex｜企业级稳定币支付基础设施与解决方案",
+      "formalIndexedHTMLCurrentVersion": true,
+      "indexHTMLHrefs": 0,
+      "historicalSitemapField": "SITEMAP_URL"
+    },
+    {
+      "url": "https://yipex.tech/resources/guides/stablecoin-payin-risk-review-background-audit-materials/",
+      "indexed": true,
+      "lastCrawlUI": "2026年10月20日 19:30:30",
+      "crawl": "SUCCESS",
+      "canonical": "SELF_SELECTED",
+      "indexingAllowed": true,
+      "formalIndexedHTMLTitle": "Stablecoin Pay-in: Risk Checks and Materials to Prepare",
+      "formalIndexedHTMLCurrentVersion": true,
+      "indexHTMLHrefs": 0,
+      "historicalSitemapField": "SITEMAP_URL"
+    },
+    {
+      "url": "https://yipex.tech/zh/resources/guides/stablecoin-payin-risk-review-background-audit-materials/",
+      "indexed": true,
+      "lastCrawlUI": "2026年10月20日 19:40:33",
+      "crawl": "SUCCESS",
+      "canonical": "SELF_SELECTED",
+      "indexingAllowed": true,
+      "formalIndexedHTMLTitle": "稳定币收款的风险检查与背景审核材料准备 - YiPex",
+      "formalIndexedHTMLCurrentVersion": true,
+      "indexHTMLHrefs": 0,
+      "historicalSitemapField": "TEMPORARY_PROCESSING_ERROR"
+    }
+  ],
+  "sitemaps": {
+    "Google": {
+      "lastReadUI": "2026年10月20日",
+      "status": "SUCCESS",
+      "urls": 52
+    },
+    "Bing": {
+      "lastCrawlUI": "10/20/2026",
+      "status": "SUCCESS",
+      "urls": 52,
+      "errors": 0,
+      "warnings": 0,
+      "evidence": "Read from current DOM; full Bing sitemap DOM was not retained in checkpoint"
+    }
+  },
+  "Bing": [
+    {
+      "path": "/",
+      "currentIndexCheck": "PLATFORM_GENERIC_ERROR",
+      "currentLive": "NOT_RUN; fresh Index query failed",
+      "lastVerifiedBaseline": "Indexed before release; not re-confirmed today",
+      "notDeindexedClaim": true
+    },
+    {
+      "path": "/zh/",
+      "currentIndexCheck": "INDEXED",
+      "lastCrawlUI": "15 Oct 2026 at 19:10",
+      "currentLive": "PLATFORM_GENERIC_ERROR"
+    },
+    {
+      "path": "/resources/guides/stablecoin-payin-risk-review-background-audit-materials/",
+      "currentIndexCheck": "PLATFORM_GENERIC_ERROR",
+      "currentLive": "NOT_RUN; fresh Index query failed",
+      "lastVerifiedBaseline": "Discovered 20 Oct, not crawled in Oct20 baseline",
+      "staleUnderlyingLiveCardExcluded": true
+    },
+    {
+      "path": "/zh/resources/guides/stablecoin-payin-risk-review-background-audit-materials/",
+      "currentIndexCheck": "DISCOVERED_NOT_CRAWLED",
+      "discoveredUI": "20 Oct 2026",
+      "currentLive": "PASS; URL can be indexed by Bing",
+      "testTimeUI": "Today at 08:27",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "responseDateUTC": "Wed, 21 Oct 2026 00:27:24 GMT",
+      "lastModifiedUTC": "Tue, 20 Oct 2026 09:32:04 GMT",
+      "testedHTMLCurrentTitle": true,
+      "indexHTMLHrefs": 0,
+      "seoGeo": "No issues found"
+    },
+    {
+      "path": "/?from=AppAgg.com",
+      "currentIndexCheck": "INDEXED",
+      "lastCrawlUI": "30 Sept 2026 at 06:31",
+      "currentLive": "PLATFORM_GENERIC_ERROR",
+      "diagnosticChangedFrom": "Meta description missing / no markup",
+      "diagnosticChangedTo": "Meta description length / one markup type",
+      "diagnosticChangeDoesNotProveRecrawl": true
+    }
+  ],
+  "brandedSearch": {
+    "google": {
+      "url": "https://www.google.com.hk/search?q=YiPex",
+      "displayedDomain": "https://yipex.tech",
+      "title": "YiPex | Enterprise Stablecoin Payment Infrastructure & Solutions",
+      "newDescription": true,
+      "englishAndChineseSitelinks": true,
+      "screenshot": "heartbeat-20261021-google-brand-search.png"
+    },
+    "bing": {
+      "url": "https://www.bing.com/search?q=YiPex",
+      "displayedDomain": "yipex.tech",
+      "englishTitle": "YiPex | Enterprise Stablecoin Payment Infrastructure & Solutions",
+      "chineseTitle": "YiPex｜企业级稳定币支付基础设施与解决方案",
+      "source": "CUA createBrowserTab initial AX result observed in this run",
+      "screenshot": "NOT_SAVED; combined capture step timed out after 50 seconds"
+    },
+    "scope": "One session and region; no claim of universal rankings or all retrieval caches being updated"
+  },
+  "publicRetrievalTool": {
+    "query": "YiPex",
+    "resultURL": "https://yipex.tech/",
+    "cachedTitle": "YiPex - Web3.0 Global Trade Solutions",
+    "cacheLabel": "Crawled: last year",
+    "inference": "Not all retrieval caches have updated; distinct from current Google/Bing browser SERPs"
+  },
+  "BingAI": {
+    "sources": "Microsoft Copilots and Partners",
+    "range": "July 21, 2026 to October 20, 2026",
+    "totalCitations": 0,
+    "averageCitedPages": 0,
+    "groundingQueries": "No data available",
+    "doesNotRepresentAllAIProducts": true
+  },
+  "operations": {
+    "indexingSubmissions": 0,
+    "indexNowNotifications": 0,
+    "wholeSiteHTTPAudit": "NOT_RERUN; no production/source content change or new public access fault established",
+    "productionChanges": 0,
+    "sourceChanges": 0,
+    "CRMCalls": 0,
+    "browser": "IN_APP_ONLY; original Google/Bing tabs marked for handoff",
+    "temporarySearchTabs": "Agent-created; explicit cleanup not confirmed after final compound timeout; unmarked for automatic turn-end cleanup"
+  },
+  "limitations": [
+    "Platform UI dates preserved verbatim",
+    "Formal indexed HTML is not byte-identical to source; verified title and directory-link markers instead",
+    "Google root and Chinese article still show historical sitemap temporary-processing-error fields despite successful52 sitemap and indexed current HTML",
+    "Bing platform endpoints intermittent; one live pass is not a global recovery claim",
+    "No actual AI product citation acceptance proven",
+    "No future/current rank guarantee based on one session/region",
+    "Bing screenshot capture failed before file save; actual Bing SERP seen in initial CUA AX result"
+  ],
+  "remaining": [
+    "Bing homepage/new articles post-release formal-index refresh, legacy parameter recrawl and canonical consolidation",
+    "Bing root/English-article current checks plus other Live URL errors",
+    "AI citation and independent retrieval-cache freshness",
+    "Known canonical aliases200/301, description diagnostics and production rollback rehearsal remain outside read-only monitoring scope"
+  ],
+  "nextFocus": "Keep verified Google formal-index evidence with its test date; focus future runs on outstanding Bing and AI items. Recheck completed Google HTML when version changes or a new anomaly warrants it; do not mislabel old evidence as a fresh test."
+}
