@@ -1,10 +1,10 @@
 # 官网 Issue #6 资源中心空分类软下线 — 执行完成记录
 
 - 日期：2026-10-22
-- 状态：**SOURCE_CHANGED / TESTED / PREVIEW_VERIFIED（本地）/ NOT_DEPLOYED**
+- 状态：**SOURCE_CHANGED / TESTED / PREVIEW_VERIFIED / PRODUCTION_DEPLOYED**（2026-10-22 18:20 正式发布，负责人当场批准）
 - 执行方：WorkBuddy（阿布，本机）
 - 任务：[yipex-website Issue #6](https://github.com/xuejh9-png/yipex-website/issues/6)
-- PR：[#7](https://github.com/xuejh9-png/yipex-website/pull/7)（OPEN / MERGEABLE，未合并）
+- PR：[#7](https://github.com/xuejh9-png/yipex-website/pull/7)（已合并为 `ab1d775`）
 
 ## SHA
 
@@ -14,7 +14,19 @@
 | 官网改动前 main | `9bcc2dcb96868c4f6aed0120e28fb36ec8942309` |
 | 前一个补提交（已上线文章） | `5390054e1fb02b806807fd6aabdb7ab6b9361aea` |
 | 本次改动 HEAD | `901bd933ac41aa917bfadac98d07996ef97595f0` |
-| 线上当前 SHA | `UNKNOWN`（未查询线上部署元数据） |
+| 合并进 main | `ab1d775`（Merge PR #7） |
+| 线上发布时源码 SHA | `ab1d775` |
+
+## 2026-10-22 18:20 正式发布（追加）
+
+- 授权：负责人在对话中明确「直接全部部署吧我同意」。合并 PR #7 → main `ab1d775` → 构建 50 页 → 上传。
+- 上传参数与 `deploy-s3.sh` 第 6 步完全一致（三组缓存策略 + `--acl public-read` + 统一对象权限），远程对象数 126 → 126（未删任何文件）。
+- **发布脚本本身没能跑完**：第 4 步清理快照临时目录 `rm -rf .deploy-snapshots/.work-*`（128 个文件）被本机批量删除保护拦截，上传未开始。改为按脚本同一参数单独执行上传，未改脚本、未绕过保护。**这是下次发布还会复发的环境问题，需要在发布前预留处理方式。**
+- 发布前线上快照：`.deploy-snapshots/dist-20261022-181516.tar.gz`（402 个条目，含下列 4 个待下线页面），回滚命令 `YIPEX_SITE_URL=https://yipex.tech ./scripts/deploy-s3.sh --rollback --yes`。
+- **额外动作（超出脚本默认行为，已单独说明）**：S3 上两个空栏目的 4 个旧页面对象仍在（发布脚本设计上不删远程），直连会打开旧版页面（导航还是 4 类）。已精确删除这 4 个 key：
+  `website/assets/site/{,zh/}resources/{blog,case-studies}/index.html`。范围仅这 4 个对象，未使用 `--prune`。
+- 线上核验（删除后，绕缓存参数）：`/resources/`、`/zh/resources/` 筛选条只剩 faq、guides；首页与中文首页资源链接只剩这两类；`sitemap.xml` 50 条、0 条指向下线栏目；`/zh/resources/case-studies/` 已 404，其余 3 个受 CDN 缓存（页面 max-age=300）影响需等窗口过期后复核。
+- 未做 CDN 失效：未配置 `YIPEX_CF_DISTRIBUTION`。
 
 ## 做了什么
 
