@@ -5,7 +5,7 @@
 - 执行方：WorkBuddy（阿布，本机）
 - 任务：[yipex-website Issue #6](https://github.com/xuejh9-png/yipex-website/issues/6)
 - PR：[#7](https://github.com/xuejh9-png/yipex-website/pull/7)（已合并为 `ab1d775`）
-- **代码仓库内施工说明（技术细节以它为准）**：`yipex-v7.3/docs/20261022_ISSUE6_RESOURCE_CATEGORIES_HANDOFF.md`，提交 `b26d27c`。本文是上下文仓库侧摘要；两份冲突时以代码仓库那份为准并回写本文。
+- **代码仓库内施工说明（技术细节以它为准）**：`yipex-v7.3/docs/20261022_HANDOFF.md` 的第三节「资源中心『洞察文章 / 业务案例』空栏目软下线」，提交 `9ea8e23`。当日施工说明统一追加到该文件，不另建第二份。本文是上下文仓库侧摘要；两份冲突时以代码仓库那份为准并回写本文。
 
 ## SHA
 
