@@ -1,0 +1,241 @@
+{
+  "automationId": "yipex-ai",
+  "startedAtUTC": "2026-10-22T00:10:05.697Z",
+  "completedAtUTC": "2026-10-22T00:50:45.395463+00:00",
+  "contextRevisionPinned": "57a2b2874bd4e32d48efd5b7bd0fad5b1d3dab65",
+  "websiteSourceCommit": "cbde750c78268cd8b48ba62cd9f72e19306c6ff7",
+  "productionCodeCommit": "351b1590c85f1c9ed0037bff2a082b0d6965f35a",
+  "status": "BING_ROOT_LIVE_NOW_PASS; OVERALL_PENDING",
+  "Google": [
+    {
+      "url": "https://yipex.tech/",
+      "indexed": true,
+      "lastCrawlUI": "2026年10月20日 18:44:16",
+      "crawl": "SUCCESS",
+      "canonical": "SELF_SELECTED",
+      "indexingAllowed": true,
+      "formalIndexedHTMLTitle": "YiPex | Enterprise Stablecoin Payment Infrastructure &amp; Solutions",
+      "formalIndexedHTMLCurrentVersion": true,
+      "indexHTMLHrefs": 0,
+      "historicalSitemapField": "TEMPORARY_PROCESSING_ERROR",
+      "evidenceRunUTC": "2026-10-21T00:12:03.064Z",
+      "recheckedThisRun": false
+    },
+    {
+      "url": "https://yipex.tech/zh/",
+      "indexed": true,
+      "lastCrawlUI": "2026年10月20日 19:24:29",
+      "crawl": "SUCCESS",
+      "canonical": "SELF_SELECTED",
+      "indexingAllowed": true,
+      "formalIndexedHTMLTitle": "YiPex｜企业级稳定币支付基础设施与解决方案",
+      "formalIndexedHTMLCurrentVersion": true,
+      "indexHTMLHrefs": 0,
+      "historicalSitemapField": "SITEMAP_URL",
+      "evidenceRunUTC": "2026-10-21T00:12:03.064Z",
+      "recheckedThisRun": false
+    },
+    {
+      "url": "https://yipex.tech/resources/guides/stablecoin-payin-risk-review-background-audit-materials/",
+      "indexed": true,
+      "lastCrawlUI": "2026年10月20日 19:30:30",
+      "crawl": "SUCCESS",
+      "canonical": "SELF_SELECTED",
+      "indexingAllowed": true,
+      "formalIndexedHTMLTitle": "Stablecoin Pay-in: Risk Checks and Materials to Prepare",
+      "formalIndexedHTMLCurrentVersion": true,
+      "indexHTMLHrefs": 0,
+      "historicalSitemapField": "SITEMAP_URL",
+      "evidenceRunUTC": "2026-10-21T00:12:03.064Z",
+      "recheckedThisRun": false
+    },
+    {
+      "url": "https://yipex.tech/zh/resources/guides/stablecoin-payin-risk-review-background-audit-materials/",
+      "indexed": true,
+      "lastCrawlUI": "2026年10月20日 19:40:33",
+      "crawl": "SUCCESS",
+      "canonical": "SELF_SELECTED",
+      "indexingAllowed": true,
+      "formalIndexedHTMLTitle": "稳定币收款的风险检查与背景审核材料准备 - YiPex",
+      "formalIndexedHTMLCurrentVersion": true,
+      "indexHTMLHrefs": 0,
+      "historicalSitemapField": "TEMPORARY_PROCESSING_ERROR",
+      "evidenceRunUTC": "2026-10-21T00:12:03.064Z",
+      "recheckedThisRun": false
+    }
+  ],
+  "sitemaps": {
+    "Google": {
+      "status": "SUCCESS",
+      "urls": 52,
+      "lastReadUI": "2026年10月20日",
+      "recheckedThisRun": true
+    },
+    "Bing": {
+      "status": "SUCCESS",
+      "urls": 50,
+      "lastProcessedUI": "10/20/2026",
+      "knownSitemapsSummary": 2,
+      "totalURLsSummary": 102,
+      "errors": 0,
+      "warnings": 0,
+      "previousRunVisibleURLs": 52,
+      "limitation": "Submitted row/detail50 versus earlier Imported52; full record relationship unverified; aggregate102 not canonical page count"
+    },
+    "publicXML": {
+      "atUTC": "2026-10-22T00:13:41.624489+00:00",
+      "url": "https://yipex.tech/sitemap.xml",
+      "status": 200,
+      "contentType": "application/xml",
+      "lastModified": "Tue, 20 Oct 2026 09:32:03 GMT",
+      "sha256": "83fc4cc173368b86640ca370bbc88a22e29f9bd2fa29b9e3c1abb381382f9ea4",
+      "urls": [
+        "https://yipex.tech/",
+        "https://yipex.tech/zh/",
+        "https://yipex.tech/products/",
+        "https://yipex.tech/zh/products/",
+        "https://yipex.tech/products/super-account/",
+        "https://yipex.tech/zh/products/super-account/",
+        "https://yipex.tech/products/stablecoin-pay-in/",
+        "https://yipex.tech/zh/products/stablecoin-pay-in/",
+        "https://yipex.tech/products/exchange/",
+        "https://yipex.tech/zh/products/exchange/",
+        "https://yipex.tech/products/payments-payout/",
+        "https://yipex.tech/zh/products/payments-payout/",
+        "https://yipex.tech/solutions/",
+        "https://yipex.tech/zh/solutions/",
+        "https://yipex.tech/solutions/import-export/",
+        "https://yipex.tech/zh/solutions/import-export/",
+        "https://yipex.tech/solutions/service-trade/",
+        "https://yipex.tech/zh/solutions/service-trade/",
+        "https://yipex.tech/solutions/global-payroll/",
+        "https://yipex.tech/zh/solutions/global-payroll/",
+        "https://yipex.tech/resources/",
+        "https://yipex.tech/zh/resources/",
+        "https://yipex.tech/resources/blog/",
+        "https://yipex.tech/zh/resources/blog/",
+        "https://yipex.tech/resources/guides/",
+        "https://yipex.tech/zh/resources/guides/",
+        "https://yipex.tech/resources/case-studies/",
+        "https://yipex.tech/zh/resources/case-studies/",
+        "https://yipex.tech/resources/faq/",
+        "https://yipex.tech/zh/resources/faq/",
+        "https://yipex.tech/resources/guides/stablecoin-payments-exchange-fiat-payout/",
+        "https://yipex.tech/zh/resources/guides/stablecoin-payments-exchange-fiat-payout/",
+        "https://yipex.tech/resources/guides/enterprise-stablecoin-payments-emerging-markets/",
+        "https://yipex.tech/zh/resources/guides/enterprise-stablecoin-payments-emerging-markets/",
+        "https://yipex.tech/resources/guides/stablecoin-fiat-business-account/",
+        "https://yipex.tech/zh/resources/guides/stablecoin-fiat-business-account/",
+        "https://yipex.tech/resources/guides/stablecoin-global-payroll/",
+        "https://yipex.tech/zh/resources/guides/stablecoin-global-payroll/",
+        "https://yipex.tech/resources/guides/stablecoin-payments-service-businesses/",
+        "https://yipex.tech/zh/resources/guides/stablecoin-payments-service-businesses/",
+        "https://yipex.tech/resources/guides/stablecoin-supplier-payments-usdt-usdc-local-fiat/",
+        "https://yipex.tech/zh/resources/guides/stablecoin-supplier-payments-usdt-usdc-local-fiat/",
+        "https://yipex.tech/resources/guides/cross-border-multi-country-mass-payout-guide/",
+        "https://yipex.tech/zh/resources/guides/cross-border-multi-country-mass-payout-guide/",
+        "https://yipex.tech/resources/guides/stablecoin-split-mass-payout-reconciliation/",
+        "https://yipex.tech/zh/resources/guides/stablecoin-split-mass-payout-reconciliation/",
+        "https://yipex.tech/resources/guides/stablecoin-payin-risk-review-background-audit-materials/",
+        "https://yipex.tech/zh/resources/guides/stablecoin-payin-risk-review-background-audit-materials/",
+        "https://yipex.tech/about/",
+        "https://yipex.tech/zh/about/",
+        "https://yipex.tech/contact/",
+        "https://yipex.tech/zh/contact/"
+      ],
+      "count": 52,
+      "uniqueCount": 52
+    }
+  },
+  "Bing": [
+    {
+      "path": "/",
+      "indexed": true,
+      "lastCrawlUI": "19 Oct 2026 at 18:30",
+      "postReleaseFormalCrawl": false,
+      "currentLive": "PASS",
+      "testTimeUI": "Today at08:24",
+      "testedHTML": {
+        "characters": 21838,
+        "title": "YiPex | Enterprise Stablecoin Payment Infrastructure &amp; Solutions",
+        "indexHtmlHrefs": 0,
+        "canonicalRoot": true,
+        "httpStatus": 200,
+        "responseDateUTC": "2026-10-22T00:24:41Z",
+        "lastModifiedUTC": "2026-10-20T09:32:02Z",
+        "xCache": "Miss from cloudfront",
+        "limitation": "Live rendering HTML is not a byte-identical production-source assertion"
+      },
+      "seoGeo": "Meta Description length",
+      "markupInsights": "Failed to load insights; not retried"
+    },
+    {
+      "path": "/zh/",
+      "indexed": true,
+      "lastCrawlUI": "15 Oct 2026 at19:10",
+      "postReleaseFormalCrawl": false,
+      "currentLive": "NOT_RETESTED"
+    },
+    {
+      "path": "/?from=AppAgg.com",
+      "indexed": true,
+      "lastCrawlUI": "30 Sept2026 at06:31",
+      "currentLive": "NOT_RETESTED",
+      "indexedHTML": "Viewer empty with HTML selected",
+      "legacySnippetRefresh": "NOT_CONFIRMED"
+    },
+    {
+      "path": "/resources/guides/stablecoin-payin-risk-review-background-audit-materials/",
+      "indexed": false,
+      "currentIndexCheck": "DISCOVERED_NOT_CRAWLED",
+      "discoveredUI": "20 Oct2026",
+      "currentLive": "NOT_RETESTED"
+    },
+    {
+      "path": "/zh/resources/guides/stablecoin-payin-risk-review-background-audit-materials/",
+      "indexed": false,
+      "currentIndexCheck": "DISCOVERED_NOT_CRAWLED",
+      "discoveredUI": "20 Oct2026",
+      "currentLive": "NOT_RETESTED; historical actual Live PASS20261021"
+    }
+  ],
+  "brandedSearch": {
+    "bing": {
+      "query": "YiPex",
+      "rootTitle": "YiPex | Enterprise Stablecoin Payment Infrastructure & Solutions",
+      "rootSnippet": "Current enterprise stablecoin payment infrastructure wording",
+      "chineseResultURL": "https://yipex.tech/zh/index.html",
+      "screenshot": "heartbeat-20261022T0010-bing-brand.png"
+    },
+    "scope": "One session/region; no universal ranking claim"
+  },
+  "BingAI": {
+    "range": "July21,2026 toOctober20,2026",
+    "sources": "Microsoft Copilots and Partners",
+    "totalCitations": 0,
+    "averageCitedPages": 0,
+    "groundingQueries": "No data available",
+    "freshReportRead": true
+  },
+  "operations": {
+    "indexingRequests": 0,
+    "indexNow": 0,
+    "publicHTTPRequests": 1,
+    "sourceChanges": 0,
+    "productionChanges": 0,
+    "wholeSiteAudit": false,
+    "browser": "IAB only"
+  },
+  "remaining": [
+    "Bing post-release formal indexing for four target URLs",
+    "Legacy parameter recrawl and snippet replacement",
+    "Bing sitemap50/52 platform record discrepancy; publicXML52 unchanged",
+    "AI actual citations separate",
+    "Gateway301 and rollback remain separate open items"
+  ],
+  "limits": [
+    "Historical Bing Live failure cause still unknown; root now passes without production changes",
+    "Root markup insight failed despite successful HTTP fetch",
+    "Google HTML assertions retain prior evidence dates"
+  ]
+}
