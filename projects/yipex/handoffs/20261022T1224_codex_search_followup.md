@@ -4,7 +4,7 @@
 
 ## 当前可确认
 
-- 网站于 2026-10-22T10:17Z 左右发布了新版本：公开 `sitemap.xml` HTTP 200、50 个 URL（此前 52；下线的是 4 个双语空栏目页面）。`/`、`/zh/`、风控材料文章中英页均 HTTP 200，根首页仍为英文、自指 canonical。`/favicon.ico` HTTP 200、`image/x-icon`、3166 字节。上述是网站可访问证据，不是搜索引擎抓取证据。
+- 网站于 2026-10-22T10:17Z 左右发布了新版本：公开 `sitemap.xml` HTTP 200、50 个 URL。晨间旧版为 52 页；当日新增一篇双语文章后为 54 页，再下线 4 个双语空栏目页面，最终为 50 页。`/`、`/zh/`、风控材料文章中英页均 HTTP 200，根首页仍为英文、自指 canonical。`/favicon.ico` HTTP 200、`image/x-icon`、3166 字节。上述是网站可访问证据，不是搜索引擎抓取证据。
 - Google Search Console 已登录，站点地图 `/sitemap.xml` 仍显示成功、已发现 52 页、上次读取 2026-10-20；这是新版本发布前的读取记录。待 Google 重新读取后应核对 50 页；不将旧 52 记录判为新地图故障。
 - Google 搜索 `yipex`、`hl=en`，页面显示基于日本东京的个性化环境：官网根首页为新版英文标题和英文摘要；本次可见站内链接为 `https://yipex.tech/about/`、`https://yipex.tech/products/index.html`、`https://yipex.tech/solutions/`、`https://yipex.tech/resources/`、`https://yipex.tech/resources/faq/`，没有中文站内链接。`/products/index.html` 属已知非规范别名，仍可被 Google 选用；不能推断其他地区/语言已同步。
 - 同次 Google AI 概览描述当前企业级稳定币支付业务，引用官网 `/`、`/products/payments-payout/`、`/resources/faq/`、`/resources/`、`/solutions/`、`/zh/`；本次 AI 概览未引用 Apple。Apple App Store 旧 Web3.0 文案仍作为下方普通搜索结果出现，说明第三方旧资料尚未清除。搜索结果没有提供 AI 概览的独立更新日期，不能推断其首次更新时间。
