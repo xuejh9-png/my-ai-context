@@ -54,6 +54,18 @@
 - 回滚：`YIPEX_SITE_URL=https://yipex.tech ./scripts/deploy-s3.sh --rollback --yes`
 - 提交：`de2a427`（资金图）、`4b3ec57`（标题）、`de7f11c`（首页 meta），已推 `github/main`。
 
+## 5b. 补充（15:00）：公开联系邮箱改为 `business@yipex.tech`
+
+用户看到页脚仍是 `yoda.lee@yipex.tech`，要求全站换成 `business@yipex.tech`。
+
+- 替换点（共 11 处 / 4 个文件，全部为公开可见的联系方式）：`src/components/ui.mjs` 7 处（页脚链接与文字、隐私说明、表单 noscript、邮件草稿按钮）、`src/pages.mjs` 2 处（联系页「直接联系商务团队」）、`scripts/build.mjs` 1 处（Organization JSON-LD `email`）、`public/assets/config.js` 1 处（`contactEmail`，驱动「打开邮件应用」的收件人与提示文案）。
+- 未改：`lead.config.json`（后端留资通知配置里没有这个地址，改不到也不会断通知）；`src/pages.mjs.bak-20261008111343` 为历史备份，不参与构建。
+- 同一邮箱的完整替换范围含全部 52 个页面的页脚与结构化数据；构建后 `dist/` 内 `yoda.lee` 出现 0 次。
+- 证据：本地页脚 `mailto:business@yipex.tech`、`window.YIPEX_CONFIG.contactEmail='business@yipex.tech'`；线上抓取首页 `mailto` 唯一值、`assets/config.js`、`zh` 页 JSON-LD 均为新地址；验收脚本仍全绿。
+- 提交：`3812b39`；发布同前一条命令（`--no-build`，产物已在本地构建并通过验收）。
+
+> 注意：`assets/config.js` 的缓存是 1 小时（脚本类），新访客立即生效；已访问过的用户最长约 1 小时后才会拿到新配置——页脚是页面（5 分钟）不受影响。
+
 ## 6. 遗留 / 风险
 
 1. **未配 CDN 分发 ID**：发布脚本跳过了缓存失效；页面 `max-age=300`，改动最迟约 5 分钟全量可见（本次抽查已即时可见）。
