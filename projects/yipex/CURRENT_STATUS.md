@@ -1,5 +1,7 @@
 # YiPex — Current Status
 
+> **2026-10-23 · Issue #9 执行增补（Codex 实测，以本条为最新阶段）**：官网 USDC-only 已按 D-074 受控发布生产，源码 `622705a1df01c9a0c5978ed9eedbf5205621125a`；42 HTML / 21 源素材修改，50 页面及当前引用素材线上指纹匹配、本地与生产70浏览器组合通过。IndexNow单次42 URL HTTP200（非已收录）。Google/Bing 后台仍因内置浏览器超时未验证；两张旧截图直链仍缓存旧图（S3已干净，新页面用内容指纹路径）、历史供应商slug保留（缺301/流量迁移证据）。`PRODUCTION_DEPLOYED / SEARCH_BACKEND_BLOCKED`，**未全量结项**，Issue Open；既有12小时只读复核已纳入 #9。详见 [本轮交接](handoffs/20261023_codex_usdc_only_release.md)。下方建单时“尚未执行”是历史快照，不覆盖本次证据。
+
 > **2026-10-23 · 新增 P0 当前任务（仅登记，尚非执行完成）**：负责人批准 YiPex 官网对外只展示 USDC、清除全部公开 USDT，要求受控验证后直接部署生产并核对 Google Search Console 与 Bing Webmaster Tools 抓取。工程入口：[yipex-website Issue #9](https://github.com/xuejh9-png/yipex-website/issues/9)；已批准公开口径：D-074（本仓库 `DECISIONS.md`）。建单时官网源码基线 `189af7b107b3631a159fb82921fe0926533c81cd`，该提交只是将 USDC 调整为优先展示，**不满足完全移除**。截至本次 ChatGPT 交接，状态：`ISSUE_CREATED / RULE_RECORDED`；`SOURCE_CHANGED_BY_THIS_TASK=NO`、`PRODUCTION_DEPLOYED_BY_THIS_TASK=NO`、`GOOGLE_BING_BACKEND_VERIFIED_THIS_TASK=NO`。此登记不代表 Mac/WorkBuddy 自动开始执行；由有本机、部署及站长后台权限的工程执行端接手，实际结果必须回写 Issue 与追加 handoff。
 
 
