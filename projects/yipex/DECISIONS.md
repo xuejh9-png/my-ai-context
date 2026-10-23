@@ -17,6 +17,7 @@
 - Decision: Each agent reads fresh project context and writes its own handoff.
 - Approval: pending
 | D-071 | APPROVED | **YiPex 工作台已批准文章由 WorkBuddy CLI 自动正式上线**：负责人批准内容包后，既有工作台串行完成 WorkBuddy CLI 网页实现、自动技术 QA、WorkBuddy CLI 调用既有 deploy-s3.sh 正式发布及中英线上核验；核验通过才记“已上线，等待分发”。无需再由负责人找 Codex、打开 WorkBuddy 应用或二次批准发布。检查/部署/核验失败必须停下并保留真实证据，失败重试不重新索取同一授权。本条仅覆盖该工作台已批准官网文章，取代 D-014 在此范围的逐篇二次发布确认；不扩大云权限、不授权整站改版、不自动发布 X/公众号、不回溯重发历史稿、不改批准正文。 | 2026-10-22 · 负责人当前对话明确要求并纠正“不是你上线…链接了 WorkBuddy CLI…它直接自己自动推上线…不用再打开应用” |
+| D-074 | APPROVED | **YiPex 官网对外展示口径＝仅保留 USDC，不再出现 USDT/Tether/泰达相关内容**。涵盖中文与英文首页、产品/解决方案、文章/FAQ、示意组件、图片中的文字、SEO/GEO 元数据及结构化数据；发布前必须扫描最终公开构建产物并添加防回归校验。此规则只管理官网可公开内容，**不代表实际结算系统已禁用 USDT，不构成 USDT 在全部国家不合规的法律结论，不得机械把 USDT 特定能力替换为未经核实的 USDC 能力**。本次全站修改及通过受控验证后的直接生产发布由负责人 2026-10-23 当前指令明确授权；**不将本次部署授权扩大到未来其他工程任务**。执行与搜索后台核验见 [官网 Issue #9](https://github.com/xuejh9-png/yipex-website/issues/9)。 | 2026-10-23 · 负责人当前明确要求「官网把 USDT 有关内容全部删掉只有 USDC，修改完上线并检查后台搜索引擎抓取」 |
 
 ---
 
