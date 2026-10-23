@@ -1,5 +1,8 @@
 # YiPex — Current Status
 
+> **2026-10-23 · 新增 P0 当前任务（仅登记，尚非执行完成）**：负责人批准 YiPex 官网对外只展示 USDC、清除全部公开 USDT，要求受控验证后直接部署生产并核对 Google Search Console 与 Bing Webmaster Tools 抓取。工程入口：[yipex-website Issue #9](https://github.com/xuejh9-png/yipex-website/issues/9)；已批准公开口径：D-074（本仓库 `DECISIONS.md`）。建单时官网源码基线 `189af7b107b3631a159fb82921fe0926533c81cd`，该提交只是将 USDC 调整为优先展示，**不满足完全移除**。截至本次 ChatGPT 交接，状态：`ISSUE_CREATED / RULE_RECORDED`；`SOURCE_CHANGED_BY_THIS_TASK=NO`、`PRODUCTION_DEPLOYED_BY_THIS_TASK=NO`、`GOOGLE_BING_BACKEND_VERIFIED_THIS_TASK=NO`。此登记不代表 Mac/WorkBuddy 自动开始执行；由有本机、部署及站长后台权限的工程执行端接手，实际结果必须回写 Issue 与追加 handoff。
+
+
 > **当前优先状态：2026-10-21（历史内容保留）**。以 [yipex-growth 当前 Open Issues](https://github.com/xuejh9-png/yipex-growth/issues) 和 D-070 为当期执行入口：#16 是 X 两种新稿/旧未发布草稿安全归档的新任务；#8 仅剩 Mac WKWebView 原生一键点击验收；#7 已完成 9 篇来源接入，剩 Mac UAT 和内容级归因决策；#6 Round 1 代码已合入，剩 UAT；#1 部署 P0 修复完成，剩 WorkBuddy 选模/内容 UI 减法等；#3 仅保留 GEO 提议，X 部分由 #16 覆盖。**已完成的代码实施和 WorkBuddy 施工说明只作证据，不是继续执行的任务**。旧工单原文集中存放在 [归档快照](https://github.com/xuejh9-png/yipex-growth/blob/main/docs/archive/20261021_PRE_CLEANUP_ISSUE_BACKLOG.md)，各手工 handoff 保留审计，不可删除。此条仅是 GitHub 工单盘点，不能推断所有待办已通过用户 Mac UAT。
 
 
