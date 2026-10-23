@@ -15,6 +15,18 @@
 
 ---
 
+## 工作台当前交付 · 2026-10-23（VERIFIED）
+
+正式名称为 **YiPex 工作台**，版本 **0.6.9**。已合并 [yipex-growth PR #17](https://github.com/xuejh9-png/yipex-growth/pull/17)，main `72b7ee9e3a10e8bbf724ad44ab8c8a3b32185972`；实测源码 `2eedb8b60f9b1b6f4d1e6df87eb4b1cf3e9ba7c1`，合并树与实测树一致。负责人本轮明确授权入主线、体检与清理。
+
+- README/AGENTS/CLAUDE/系统图与原生提示统一名称，旧交接改短指针；技术路径、数据和应用标识保留兼容。
+- D-071 的批准文章 WorkBuddy CLI 自动实现→QA→正式上线→线上核验→等待分发已入主线。10-22 真实 CLI/线上验收通过，10-23 未重发官网；其它官网 P0 优先级和事实边界不变。
+- 5 份退役 App 核验归档后移除，仅留 1 份可启动工作台；不删任务库/文章/知识库/.workbuddy/重要历史，不清空个人废纸篓。
+- SIGTERM/finally 取消自有 CLI；真实进程组取消和原生启停通过，0.6.9 固定签名与桌面授权有效。
+- 42 项相关测试 OK；全量610项仍仅同一既有 registered 错误，无新增失败。未执行 CI 不宣称通过；未另行付费生成文章，自动续接使用隔离集成验证。
+
+施工/清理/回滚以[代码仓库审计说明](https://github.com/xuejh9-png/yipex-growth/blob/main/docs/WORKBENCH-0.6.9-HANDOFF.md)为准，[本轮接手记录](handoffs/20261023_codex_workbench_069_health_merge.md)包含完整 SHA、真实测试、遗留与回滚。历史旧产品名和“无发布模块/只能人工接力”不再作为当前事实。
+
 ## VERIFIED（有可复现命令 / 磁盘或远端实际证据）
 
 ### V-1 代码仓库已上传到 GitHub 私有仓库，远端内容已回读校验
