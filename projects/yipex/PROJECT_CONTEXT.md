@@ -1,5 +1,7 @@
 # YiPex — Project Context
 
+> **2026-10-23 · 工作台现行入口**：正式产品名只用 **YiPex 工作台**（D-067），负责人指定本次交付版本 **0.6.9**。源码与审计已合并 [yipex-growth PR #17](https://github.com/xuejh9-png/yipex-growth/pull/17)，main merge `72b7ee9e3a10e8bbf724ad44ab8c8a3b32185972`；当前工程入口为[审计与施工说明](https://github.com/xuejh9-png/yipex-growth/blob/main/docs/WORKBENCH-0.6.9-HANDOFF.md)和[系统图](https://github.com/xuejh9-png/yipex-growth/blob/main/docs/SYSTEM_MAP.md)。`yipex-content-factory` / `yipex_factory` / `.factory` / `growth_*` / 仓库名 `yipex-growth` / bundle ID 都是同一工作台的兼容技术标识，不能解释成多个旧产品。旧 DEEPSEEK_HANDOFF 已退为兼容指针；下方迁移来源指纹及旧名属于历史，不覆盖 D-067/D-071 或当前已验证版本。其它官网/CRM 决策与当前官网 P0 不由本次工作台体检改写。
+
 > **给谁看**：只能读到本仓库（`my-ai-context`）的 AI 工具（ChatGPT / Codex / WorkBuddy 等）。
 > 🔒 **本文件是已发布的权威项目上下文**（Issue #9 Goal B，2026-10-15 起）。
 > 决策明细见同目录 `DECISIONS.md`；工程约束见同目录 `AGENTS.md`（发布版）。
