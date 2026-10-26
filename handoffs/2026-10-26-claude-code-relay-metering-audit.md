@@ -92,7 +92,9 @@ SSLError: BoringSSL SSL_connect: Connection closed abruptly ... api.aishop520.co
 ConnectionError: Failed to connect to api.aishop520.com:443 over proxy 127.0.0.1
 ```
 
-表现为客户端收到 `502 Bad Gateway`，约 1 分钟后自恢复（代理瞬断）。**说明该链路存在真实的可用性抖动，非理论风险。**
+表现为客户端收到 `502 Bad Gateway`，约 1 分钟后自恢复（代理瞬断）。
+🔴 **归因更正（2026-10-26，用户确认）**：该次中断是其**本机 VPN / 代理软件异常**导致的，**非中转站可用性问题**。
+原文「说明该链路存在真实的可用性抖动」的判断作废，不得再引用。
 
 ---
 
@@ -216,7 +218,7 @@ curl -s --noproxy '*' -H "Authorization: Bearer $KEY" -H "anthropic-version: 202
 - `max_tokens` 被无视：设 16 → 实际 81/85/88/119/143/185/274；设 4 → 实际 862
 - `usage` 含官方不存在的 `credit_unit` / `credit_usage` / `credit_unit_plural`
 - 模型目录为手写：`created_at` 全为 `2024-01-01T00:00:00Z`；列出 `claude-fable-5-1` 但调用 502
-- 链路真实中断：504、空回复、SSL 瞬断
+- 链路中断事件：504、空回复、SSL 瞬断（**归因已更正为本地 VPN 异常，非中转站**，见 §3.4）
 
 ### 9.7 必须声明的局限
 
