@@ -8,6 +8,8 @@
 
 先阅读 AGENTS.md，之后查看 `projects/investment-os/` 的项目说明、决策及当前状态。每次完成任务由 Agent 在 handoffs/ 中写一个**新文件**，包含实际证据。
 
+Claude Code 的本机接入现状、链路与排障见 **`CLAUDE_STATUS.md`**（一页，不含密钥）；接入规则见 `CLAUDE.md`。
+
 ## 注意
 
 - 未导入任何原始聊天、公司机密、个人投资账户明细、密码或代码备份。
