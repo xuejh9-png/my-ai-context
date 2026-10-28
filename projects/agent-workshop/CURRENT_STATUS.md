@@ -35,3 +35,10 @@
 - 工程源码：私有仓库 xuejh9-png/agent-workshop-cn；私有已批准上下文：xuejh9-png/my-ai-context；只复用 Issue #10。
 - 该本轮 GitHub 工作**只发布规范/决策/状态/交接**，未运行本机模型、未改本机代码、未接触凭据、未完成 M2/任何生产部署。
 - 执行人员按根协议接力：先保护本地差异，推送真实源码和测试记录后，再在 projects/agent-workshop/handoffs/ 新增追加式日志，向 Issue #10 提交 READY_FOR_REVIEW。
+
+## 2026-10-28 M2 本机施工补充（以此实测更新前述“未实现”范围）
+
+- Codex已完成首条真实主控答复、主控→单执行器自动委派、手动具体型号切换、应用内文本附件与MCP真实读写、SQLite记录、真实进程停止与产物预览。Luna/Terra各完成真实调用；不代表上游实际型号或准确费用已验证。
+- 被测实现 `5816b185ecf013377f7cabcfd851a69b06f59606`；私有工程交付 `c4bd71058a4ab8fe6014db78351bd4ffa5644fc8`。21项确定性测试、真实GUI/CLI及权限独审通过；独审结论仅允许应用内测试工作区本机验收。
+- **M2 READY_FOR_REVIEW，负责人功能验收待确认**。完整M3/M4/M5、外部业务目录、Claude/WorkBuddy、独立产品审核与金额预算仍未完成。NOT_DEPLOYED。
+- 最新证据与限制：[本机M2交接](./handoffs/20261028T1718_codex_m2_real_execution.md)。本补充只更新工程实测事实，不更改AW-D-006或擅自批准后续范围。
