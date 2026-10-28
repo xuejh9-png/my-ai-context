@@ -42,3 +42,15 @@
 - 被测实现 `5816b185ecf013377f7cabcfd851a69b06f59606`；私有工程交付 `c4bd71058a4ab8fe6014db78351bd4ffa5644fc8`。21项确定性测试、真实GUI/CLI及权限独审通过；独审结论仅允许应用内测试工作区本机验收。
 - **M2 READY_FOR_REVIEW，负责人功能验收待确认**。完整M3/M4/M5、外部业务目录、Claude/WorkBuddy、独立产品审核与金额预算仍未完成。NOT_DEPLOYED。
 - 最新证据与限制：[本机M2交接](./handoffs/20261028T1718_codex_m2_real_execution.md)。本补充只更新工程实测事实，不更改AW-D-006或擅自批准后续范围。
+
+
+## 2026-10-28 产品验收反馈：AW-D-007（覆盖先前冲突的 UI 设计）
+
+- 负责人审阅 M2 运行截图后追加更明确交互：**「项目经理」替代协调器**；输入框第一控件仅选项目经理执行环境（Codex / Claude Code / WorkBuddy），具体模型和推理强度在设置预配；第二控件为**「本次允许员工」多选复选框**；移除对话区具体型号下拉。
+- 侧栏改为 ChatGPT 式多项目 + 各自对话/资料；不再依赖左上角隐蔽工作空间切换；项目知识归属各项目，而不是全局底部工具。
+- 主回复应有处理状态 + 逐步呈现；若无原生 token 增量则不得假称实时模型流。项目经理介绍其角色和 Agent Studio 名称，不仅以 Codex 自称。
+- 「保存模型配置」必须真正持久化并作用于后端；去除用户可见单次 1/2 调用上限与原有 maxCalls=2 的多员工硬阻塞；服务器安全边界和成本可观测仍保留。
+- WorkBuddy 多型号（特别 DeepSeek、Claude）、Claude Code 接入尚无本次验证证据，不能启用虚拟控件；需单独验证可控接口与型号切换。
+- **权威新规范**：[PRODUCT_REQUIREMENTS_AND_ACCEPTANCE_V1_2.md](./PRODUCT_REQUIREMENTS_AND_ACCEPTANCE_V1_2.md)；新决策：[DECISIONS.md AW-D-007](./DECISIONS.md)。v1.1 AT-01～18 非冲突部分继续适用，新增 AT-19～30。
+- **STATUS：REQUIREMENTS VERIFIED IN GITHUB / IMPLEMENTATION NOT VERIFIED**。本次 ChatGPT 仅远程读取源代码及已发 M2 证据并写权威需求；未运行用户本机 Agent Studio、未修复按钮、未执行模型/WorkBuddy、未声称新 UI/流式已完成。M2 旧验证结论仅覆盖原任务，不覆盖本次需求。
+- 施工继续用 [Issue #10](https://github.com/xuejh9-png/my-ai-context/issues/10)，优先调整设置闭环/输入区模型与员工权限/对话流/侧栏项目树，保留旧 SQLite、权限测试与历史证据，审查后请负责人验收。
