@@ -1,29 +1,18 @@
-# 本科毕业论文｜开题前预实验（私有）
+# 毕业论文｜开题前数据可行性审查（私有）
+> 当前阶段：X5 RetailHero 数据来源与因果识别核验（2026-10-29）。**正式论文题目未确定、真实数据预实验未完成。**
 
-**状态：有条件保留选题，尚未正式开题，真实微观数据复现实验待运行。**
-
-本目录独立保存论文前期研究资料及跨 AI 交接，不包含原始 CSV、敏感信息或任何伪造的 Hillstrom 实证结果。
+**研究方向**：营销资源约束下，如何根据真实因果增量分配有限触达机会。当前首先验证是否有满足识别条件的真实数据；**不预设因果机器学习必然最好**。
 
 ## 从哪里开始
-1. [PROJECT_CONTEXT.md](./PROJECT_CONTEXT.md)：研究目标、数据、识别策略、主要风险和可验收标准。
-2. [CURRENT_STATUS.md](./CURRENT_STATUS.md)：已验证、未验证、阻塞事项、下一步。
-3. [DECISIONS.md](./DECISIONS.md)：用户确认事项与尚未批准的研究建议。
-4. [pilot/README_预实验方案.md](./pilot/README_预实验方案.md)：详细研究设计、文献、模型与统计功效说明。
-5. [pilot/hillstrom_pilot.py](./pilot/hillstrom_pilot.py)：三处理组完整预实验脚本。
-6. [pilot/feasibility_audit.json](./pilot/feasibility_audit.json)：**根据此前汇总统计进行的近似理论计算**，不是真实 CSV 重新估计结果。
-7. [handoffs/](./handoffs/)：按日期记录任务、真实测试与留存风险。
+1. [PROJECT_CONTEXT.md](./PROJECT_CONTEXT.md)：核心经济学问题与研究边界。
+2. [DECISIONS.md](./DECISIONS.md)：已批准决策、取代旧方案的记录。
+3. [CURRENT_STATUS.md](./CURRENT_STATUS.md)：真实状态与阻断事项。
+4. [X5 第一轮资料审查](./x5/2026-10-29-source-audit.md)：仅基于公开材料，不是微观数据复现。
+5. [Codex 交接任务](./x5/CODEX_TASK.md)：审计数据、验证随机化、准备可复现实证入口。
+6. [GitHub Issue #11](https://github.com/xuejh9-png/my-ai-context/issues/11)：Codex 待接手任务。
 
-## 运行
-在 `pilot` 目录：
+## 当前停止规则
+若无法验证真实随机化或其他可信识别设计，不得把处理/对照组均值差写成因果效应。若处理前历史特征时点不明，不能直接运行异质性策略模型。若购买结果为二元变量，不得宣称估计销售额/利润增量。
 
-```bash
-pip install -r requirements.txt
-python hillstrom_pilot.py --download --out pilot_results
-```
-
-如自动下载不可用，手动提供 `hillstrom.csv` 后运行 `python hillstrom_pilot.py --csv hillstrom.csv --out pilot_results`。
-
-**切记：**这段程序已经在合成测试数据上完成端到端运行，但真实 Hillstrom CSV 尚未在本次任务中完整下载与执行。不可把合成测试结果放进毕业论文。
-
-## 数据隐私
-此项目放在 Private GitHub 仓库 `xuejh9-png/my-ai-context` 内。任何后续迁移或分享均需重新核验目标仓库权限。
+## 旧预实验材料处置
+此前 `pilot/` 下 Hillstrom 预实验代码、理论审计 JSON 和说明、依赖已经依用户要求从当前工作树清理；原先交接记录作为历史证据保留，旧 Git 提交可追溯。现在 X5 审计是当前唯一执行工作流。
