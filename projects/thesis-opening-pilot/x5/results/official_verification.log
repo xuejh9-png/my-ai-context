@@ -1,0 +1,2 @@
+PASS official ZIP CRC/size; clients and labels byte-identical to S3; train/test partition covers all clients
+official train/test/clients: 200039 200123 400162

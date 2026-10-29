@@ -1,0 +1,120 @@
+{
+  "official_url": "https://storage.yandexcloud.net/datasouls-ods/materials/9c6913e5/retailhero-uplift.zip",
+  "archive_bytes": 625190754,
+  "etag": "\"b2d89a8d385f1a14e392b9fa1a6a5783\"",
+  "members": [
+    {
+      "name": "data/",
+      "method": 0,
+      "crc32": 0,
+      "compressed": 0,
+      "uncompressed": 0,
+      "offset": 0
+    },
+    {
+      "name": "data/clients.csv",
+      "method": 8,
+      "crc32": 1524424626,
+      "compressed": 7637725,
+      "uncompressed": 21736219,
+      "offset": 63,
+      "sha256_uncompressed": "0135e7a3dfb2174c0fff4033cc895c070794e3c19bf5a6b2a685f4acde32e7ba"
+    },
+    {
+      "name": "data/uplift_train.csv",
+      "method": 8,
+      "crc32": 1155872463,
+      "compressed": 1181714,
+      "uncompressed": 3000616,
+      "offset": 7637862,
+      "sha256_uncompressed": "ae3dc4c17e98426fa4233fa03421328d259b8720e56ad0380b260ca2edd19bd4"
+    },
+    {
+      "name": "data/purchases.csv",
+      "method": 8,
+      "crc32": 2079040879,
+      "compressed": 611056980,
+      "uncompressed": 4463775504,
+      "offset": 8819655
+    },
+    {
+      "name": "data/uplift_test.csv",
+      "method": 8,
+      "crc32": 712123612,
+      "compressed": 1074232,
+      "uncompressed": 2201363,
+      "offset": 619876731,
+      "sha256_uncompressed": "55c4bdc210ed71c94fddc4472e8b1ac37dc17d8602ebd48dbc03aaf462e7cf60"
+    },
+    {
+      "name": "data/uplift_sample_submission.csv",
+      "method": 8,
+      "crc32": 2418531891,
+      "compressed": 3177465,
+      "uncompressed": 6057851,
+      "offset": 620951041
+    },
+    {
+      "name": "data/products.csv",
+      "method": 8,
+      "crc32": 830962346,
+      "compressed": 1058991,
+      "uncompressed": 3890339,
+      "offset": 624128597
+    },
+    {
+      "name": "uplift_solution.py",
+      "method": 8,
+      "crc32": 3691241922,
+      "compressed": 1348,
+      "uncompressed": 4233,
+      "offset": 625187663,
+      "sha256_uncompressed": "c185193280efbd7d725ceeb74460b3b1f762e6d8d4af34b5bf12266cafb40e04"
+    },
+    {
+      "name": "requirements.txt",
+      "method": 8,
+      "crc32": 2964593044,
+      "compressed": 46,
+      "uncompressed": 49,
+      "offset": 625189087,
+      "sha256_uncompressed": "806dc277394715ba6370be7e28d182b2312997766dfecf2048562e305f69a921"
+    },
+    {
+      "name": "README",
+      "method": 8,
+      "crc32": 2959259331,
+      "compressed": 503,
+      "uncompressed": 1035,
+      "offset": 625189207,
+      "sha256_uncompressed": "1bd3d51d8529d634fc4955b3e1e7c986ed1295df927bd044247bc8ee91c7e4e7"
+    }
+  ],
+  "comparisons": {
+    "clients": {
+      "all_uncompressed_bytes_equal": true,
+      "uncompressed_sha256": "0135e7a3dfb2174c0fff4033cc895c070794e3c19bf5a6b2a685f4acde32e7ba"
+    },
+    "uplift_train": {
+      "all_uncompressed_bytes_equal": true,
+      "uncompressed_sha256": "ae3dc4c17e98426fa4233fa03421328d259b8720e56ad0380b260ca2edd19bd4"
+    }
+  },
+  "official_partition": {
+    "train": 200039,
+    "test": 200123,
+    "clients": 400162,
+    "disjoint_and_complete": true
+  },
+  "notes": [
+    "Official ZIP not downloaded in full. Selected small members fetched by documented byte ranges.",
+    "No purchases byte-equality claim: large member not extracted.",
+    "README and baseline reviewed statically; baseline was NOT executed.",
+    "No LICENSE member present in this archive listing; this does not prove no license exists elsewhere."
+  ],
+  "purchases_footer_comparison": {
+    "crc32_matches": true,
+    "uncompressed_size_mod_2pow32_matches": true,
+    "warning": "CRC/size check only, not SHA256 equality to official purchases CSV. Official ZIP large member not extracted."
+  }
+}
