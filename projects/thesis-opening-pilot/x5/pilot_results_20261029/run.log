@@ -1,0 +1,5 @@
+fitting/evaluating seed=20261029
+fitting/evaluating seed=20261030
+fitting/evaluating seed=20261031
+PRIMARY {"seed": 20261029, "quota": 0.2, "left": "uplift", "right": "history_spend", "estimate": 0.009056199069719901, "se": 0.0016099672325300095, "ci_low": 0.0059006632939610825, "ci_high": 0.01221173484547872, "pvalue": 1.8541896033341448e-08, "share_different": 0.3774045190961808, "pvalue_holm_24": 3.522960246334875e-07}
+PASS full X5 pilot: 200039 clients, three fixed splits, 4 policies x 4 quotas per split
