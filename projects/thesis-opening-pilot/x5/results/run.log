@@ -1,0 +1,10 @@
+PASS 9 deterministic checks; labeled=200039, clients=400162, join=100%
+                    n  purchases      rate
+treatment_flg                             
+0              100058      60363  0.603280
+1               99981      63639  0.636511
+DESCRIPTIVE difference=3.323084 pp; SE=0.216934 pp; CI=[2.897901,3.748267] pp
+quality_labeled: {"n": 200039, "age_min": -7491, "age_max": 1852, "age_outside_0_100": 577, "age_outside_0_100_rate": 0.0028844375346807373, "gender_counts": {"U": 92832, "F": 73696, "M": 33511}, "gender_U_rate": 0.464069506446243, "dates": {"first_issue_date": {"missing": 0, "parse_fail_nonnull": 0, "min": "2017-04-04 18:24:18", "max": "2019-03-15 21:44:14"}, "first_redeem_date": {"missing": 17546, "parse_fail_nonnull": 0, "min": "2017-04-11 09:42:20", "max": "2019-11-20 01:14:10"}}, "redeem_before_issue": 245}
+assignment: {"demographics": {"auc": 0.49943197769631437, "bootstrap_95_ci": [0.49511128035332497, 0.5044770942180605], "n_train": 140027, "n_test": 60012, "iterations": [2], "note": "Weak predictive performance does not prove randomization or exclude unmeasured confounding."}, "with_unverified_dates": {"auc": 0.5029955376999401, "bootstrap_95_ci": [0.49848664311834073, 0.5077935666689646], "n_train": 140027, "n_test": 60012, "iterations": [4], "note": "Weak predictive performance does not prove randomization or exclude unmeasured confounding."}}
+max_abs_candidate_smd: 0.02344353619492797
+STATUS: CONDITIONAL; causal identification BLOCKED
