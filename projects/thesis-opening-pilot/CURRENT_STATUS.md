@@ -1,13 +1,13 @@
 # 当前进度（2026-10-29）
 
-## VERIFED / 已核验
+## VERIFIED / 已核验
 - 已确认本存储位置属于 GitHub 私有仓库 `xuejh9-png/my-ai-context`，本项目使用独立目录 `projects/thesis-opening-pilot/`。
 - 已整理研究方案、三臂 AIPW 预实验源代码、依赖及仅基于交接的汇总统计/理论功效核算 JSON。
 - 当前执行环境针对 `hillstrom_pilot.py` 执行了 `python -m py_compile` 和 `python hillstrom_pilot.py --help`，均成功。
+- 本次另以固定随机种子生成的 64,000 条**合成数据**完整运行三臂预实验，返回退出码 0，生成预期的 6 个结果文件（summary、balance、ATE、subgroups、policy values、paired contrasts）；**这只验证代码管线可运行，绝非 Hillstrom 实证结果**。
 - 研究包不含真实 Hillstrom 原始 CSV，不含个人/企业敏感数据。
 
 ## REPORTED_UNVERIFIED / 仅有先前报告
-- 方案称曾在合成数据上运行程序；此次未独立复现该合成数据测试。
 - 先前 70/30 分割、五次敏感性检查以及先前 ATE 估计均属交接材料报告，不作为新实证证据。
 
 ## BLOCKED / 未完成
