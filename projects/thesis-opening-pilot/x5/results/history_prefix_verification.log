@@ -1,0 +1,2 @@
+PASS independent csv.DictReader prefix verification: complete clients=9755, complete product rows=1099934, scanned rows=1100000
+Checked transaction deduplication, row counts and min/max spend sums; final partial customer excluded.

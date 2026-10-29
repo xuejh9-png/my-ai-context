@@ -1,0 +1,6 @@
+PASS full history JSON equal except chunksize: 500000 vs 333333
+PASS all 400162 customer history profiles exactly equal across chunk boundaries
+PASS history_candidate_balance.csv byte-identical across complete reruns
+PASS official ZIP verification JSON identical on pinned-source rerun
+PASS previous base-table independent CSV regression (see followup handoff)
+SOURCE_SHA 71c1356162cf2f57ca07a55eee79e6c946a4869a; all pinned script processes exit 0
