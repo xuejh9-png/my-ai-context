@@ -54,3 +54,9 @@
 - **权威新规范**：[PRODUCT_REQUIREMENTS_AND_ACCEPTANCE_V1_2.md](./PRODUCT_REQUIREMENTS_AND_ACCEPTANCE_V1_2.md)；新决策：[DECISIONS.md AW-D-007](./DECISIONS.md)。v1.1 AT-01～18 非冲突部分继续适用，新增 AT-19～30。
 - **STATUS：REQUIREMENTS VERIFIED IN GITHUB / IMPLEMENTATION NOT VERIFIED**。本次 ChatGPT 仅远程读取源代码及已发 M2 证据并写权威需求；未运行用户本机 Agent Studio、未修复按钮、未执行模型/WorkBuddy、未声称新 UI/流式已完成。M2 旧验证结论仅覆盖原任务，不覆盖本次需求。
 - 施工继续用 [Issue #10](https://github.com/xuejh9-png/my-ai-context/issues/10)，优先调整设置闭环/输入区模型与员工权限/对话流/侧栏项目树，保留旧 SQLite、权限测试与历史证据，审查后请负责人验收。
+
+## 2026-10-29 本机接力实测：限定源码编辑闭环
+
+- 被测实现 `674efcb1f0568ff863e7f91e703c968230e295aa`，已推送分支 `opus-v12-handoff` 的源码/证据 HEAD `f6e17e06009fec2a290cbdb80bd1f2c6f02332b0`。83项测试、源码快照→独立新会话审核→逐文件确认写入→撤销恢复已本机实测。
+- WorkBuddy CLI Key已安全配置，DeepSeek/GLM文本调用已验证；文件工具未通过，源码任务已阻止WorkBuddy。Claude连接重新验证并恢复原配置。
+- 独立静态检查及故障修复范围、恢复版本边界、8张界面截图见[本轮交接](./handoffs/20261029_codex_source_edit_and_workbuddy_key.md)。该结论只适用于获授权的本机测试范围；完整G5、全部AT及负责人验收未完成，CI NOT VERIFIED、NOT_DEPLOYED。
