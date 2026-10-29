@@ -67,3 +67,9 @@
 - 91项Python＋12项前端回归、9项真实HTTP边界检查、真实三宿主经理/停止、双员工3次调用、保存/重启/断连/去重和四宽度深浅色矩阵通过；原记录哈希未变化，临时测试环境已清理。
 - **G5 LOCAL_ENGINEERING_VERIFIED / HUMAN_ACCEPTANCE_PENDING**；AT-28按WorkBuddy不支持文件工具的禁用/报告路径验收，不放开源码能力。CI NOT VERIFIED，NOT_DEPLOYED，未合并main。
 - 详见[G5追加交接](./handoffs/20261029_codex_g5_acceptance.md)及源码 `evidence/v12/g5/REPORT.md`。没有证明一般速度或成本收益，负责人产品验收与业务判断仍保留。
+
+## 2026-10-29 负责人侧栏反馈已调整
+
+- 参照负责人提供的ChatGPT项目截图，将新建对话放到每个项目标题右侧常显，项目下直接列对话；资料与源码收进「⋯ → 项目设置」，没有分享入口。
+- 被测实现 `1df4e334d7e28d3195ab0d64ca00b56c9b261cf5`，已推送含证据HEAD `711b53c1a1efef4b79c2647ec86ff45aaa6ad481`。103项回归、真实浏览器导航与桌面/375窄屏深浅色验证通过；没有更改后端、权限或原G5标准。
+- 视觉验收待负责人确认；详见[本轮追加交接](./handoffs/20261029_codex_project_sidebar_refinement.md)。原G5状态、WorkBuddy文件工具限制、NOT_DEPLOYED保持不变。
