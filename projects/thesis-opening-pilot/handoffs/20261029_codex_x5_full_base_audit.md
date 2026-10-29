@@ -19,7 +19,7 @@
 ```text
 PASS 9 deterministic checks; labeled=200039, clients=400162, join=100%
                     n  purchases      rate
-treatment_flg                             
+treatment_flg
 0              100058      60363  0.603280
 1               99981      63639  0.636511
 DESCRIPTIVE difference=3.323084 pp; SE=0.216934 pp; CI=[2.897901,3.748267] pp
@@ -49,3 +49,5 @@ labeled=200039 clients=400162 purchases=124002
 先补识别证据，再考虑处理前交易聚合及实际配对策略比较的精度评估。PR 保持待审，不合并、不关闭 Issue #11。NOT_DEPLOYED。
 
 回滚：未合并 PR 可关闭并保留原 main；若后续合并，使用普通 git revert 对审计提交及 handoff 提交作反向提交，不能 reset --hard 或强推。原始缓存仅用于复验，属于可删除的本机下载缓存（删除后需重新下载）；不上传原始数据。
+
+补充：完整分支 git diff --check 检出 pandas 表头输出的行尾空格；仅对上述记录中的行尾空格做展示清理，数值和代码不变。清理后完整分支检查通过。此前工作区检查未覆盖未跟踪文件。

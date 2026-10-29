@@ -1,6 +1,6 @@
 PASS 9 deterministic checks; labeled=200039, clients=400162, join=100%
                     n  purchases      rate
-treatment_flg                             
+treatment_flg
 0              100058      60363  0.603280
 1               99981      63639  0.636511
 DESCRIPTIVE difference=3.323084 pp; SE=0.216934 pp; CI=[2.897901,3.748267] pp
