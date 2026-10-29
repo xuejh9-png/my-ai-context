@@ -1,0 +1,43 @@
+{
+  "visit": {
+    "n_control": 21306,
+    "n_treated": 42694,
+    "control_rate": 0.1062,
+    "treated_rate": 0.167,
+    "ate_percentage_points": 6.080000000000001,
+    "se_percentage_points": 0.27773157888438704,
+    "ci95_percentage_points": [
+      5.5356461053866015,
+      6.6243538946133995
+    ]
+  },
+  "conversion": {
+    "n_control": 21306,
+    "n_treated": 42694,
+    "control_rate": 0.00573,
+    "treated_rate": 0.01068,
+    "ate_percentage_points": 0.49500000000000005,
+    "se_percentage_points": 0.07175499500692578,
+    "ci95_percentage_points": [
+      0.3543602097864255,
+      0.6356397902135746
+    ]
+  },
+  "policy_precision_approx": {
+    "n_test": 19200,
+    "q": 0.2,
+    "p": 0.00903,
+    "e": 0.6666666666666666,
+    "expected_conversion_events_in_selected_test_population": 34.6752,
+    "se_pp": 0.06476565604643406,
+    "ci95_halfwidth_pp": 0.12694068585101076,
+    "mde_at_80pct_power_pp": 0.18134383693001535,
+    "note": "single-policy approximate net value vs no-email; not paired comparison of two policies"
+  },
+  "validation": {
+    "raw_data_full_ingestion": false,
+    "true_data_model_results_computed": false,
+    "program_smoke_test_on_synthetic": true,
+    "inputs": "aggregate rates supplied in handoff, independent public dataset documentation"
+  }
+}
