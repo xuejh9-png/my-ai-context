@@ -1,0 +1,19 @@
+{
+  "access_date_local": "2026-10-29 Asia/Shanghai",
+  "downloaded": [
+    {"url": "https://sklift.s3.eu-west-2.amazonaws.com/uplift_train.csv.gz", "curl_exit": 0},
+    {"url": "https://sklift.s3.eu-west-2.amazonaws.com/clients.csv.gz", "curl_exit": 0}
+  ],
+  "second_mirror": {
+    "attempted_base": "https://huggingface.co/datasets/pytorch-lifestream/retailhero-uplift/resolve/main/data/",
+    "files_requested": ["uplift_train.csv.gz", "clients.csv.gz"],
+    "observed_error": "curl: (28) Failed to connect to huggingface.co port 443 after 75027 ms: Couldn't connect to server",
+    "cross_source_validation": "NOT VERIFIED; no files obtained"
+  },
+  "official_protocol_check": {
+    "urls_read": ["https://ods.ai/competitions/x5-retailhero-uplift-modeling", "https://ods.ai/competitions/x5-retailhero-uplift-modeling/data"],
+    "finding": "These pages describe SMS communication and subsequent purchase; no sufficient assignment protocol or dated intervention/outcome window found in the accessed text. This is not proof that no such document exists."
+  },
+  "raw_storage": "local cache outside repository",
+  "full_purchases_audit": "NOT PERFORMED"
+}
