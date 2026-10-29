@@ -52,6 +52,9 @@ def plot(out):
     fig.tight_layout(rect=(0, .07, 1, .91), w_pad=2.5)
     fig.savefig(out / 'policy_comparison.png', dpi=180)
     fig.savefig(out / 'policy_comparison.svg')
+    # Matplotlib's multiline SVG path values end in spaces; keep generated text clean.
+    svg = out / 'policy_comparison.svg'
+    svg.write_text('\n'.join(line.rstrip() for line in svg.read_text().splitlines()) + '\n')
     plt.close(fig)
 
 
