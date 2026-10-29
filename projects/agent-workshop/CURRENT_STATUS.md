@@ -60,3 +60,10 @@
 - 被测实现 `674efcb1f0568ff863e7f91e703c968230e295aa`，已推送分支 `opus-v12-handoff` 的源码/证据 HEAD `f6e17e06009fec2a290cbdb80bd1f2c6f02332b0`。83项测试、源码快照→独立新会话审核→逐文件确认写入→撤销恢复已本机实测。
 - WorkBuddy CLI Key已安全配置，DeepSeek/GLM文本调用已验证；文件工具未通过，源码任务已阻止WorkBuddy。Claude连接重新验证并恢复原配置。
 - 独立静态检查及故障修复范围、恢复版本边界、8张界面截图见[本轮交接](./handoffs/20261029_codex_source_edit_and_workbuddy_key.md)。该结论只适用于获授权的本机测试范围；完整G5、全部AT及负责人验收未完成，CI NOT VERIFIED、NOT_DEPLOYED。
+
+## 2026-10-29 G5 本机工程验收完成（最新工程状态）
+
+- 固定实现 `45e9725a8be3381c1ac7d87418f346c99d7c8b8f`，已推送源码/证据HEAD `cda71e9925d98abd0e0d41ce8a03959dd1e83ff5`，分支 `opus-v12-handoff`。
+- 91项Python＋12项前端回归、9项真实HTTP边界检查、真实三宿主经理/停止、双员工3次调用、保存/重启/断连/去重和四宽度深浅色矩阵通过；原记录哈希未变化，临时测试环境已清理。
+- **G5 LOCAL_ENGINEERING_VERIFIED / HUMAN_ACCEPTANCE_PENDING**；AT-28按WorkBuddy不支持文件工具的禁用/报告路径验收，不放开源码能力。CI NOT VERIFIED，NOT_DEPLOYED，未合并main。
+- 详见[G5追加交接](./handoffs/20261029_codex_g5_acceptance.md)及源码 `evidence/v12/g5/REPORT.md`。没有证明一般速度或成本收益，负责人产品验收与业务判断仍保留。
