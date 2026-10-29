@@ -1,23 +1,23 @@
-# 当前进度（2026-10-29）
+# 当前状态（2026-10-29）
 
-## VERIFIED / 已核验
-- 已确认本存储位置属于 GitHub 私有仓库 `xuejh9-png/my-ai-context`，本项目使用独立目录 `projects/thesis-opening-pilot/`。
-- 已整理研究方案、三臂 AIPW 预实验源代码、依赖及仅基于交接的汇总统计/理论功效核算 JSON。
-- 当前执行环境针对 `hillstrom_pilot.py` 执行了 `python -m py_compile` 和 `python hillstrom_pilot.py --help`，均成功。
-- 本次另以固定随机种子生成的 64,000 条**合成数据**完整运行三臂预实验，返回退出码 0，生成预期的 6 个结果文件（summary、balance、ATE、subgroups、policy values、paired contrasts）；**这只验证代码管线可运行，绝非 Hillstrom 实证结果**。
-- 研究包不含真实 Hillstrom 原始 CSV，不含个人/企业敏感数据。
+## VERIFIED
+- X5 第一轮**公开资料**审查报告已上传 `x5/2026-10-29-source-audit.md`；其内容不是我们自己的原始微观数据结果。
+- 已明确 Codex 审计任务 `x5/CODEX_TASK.md` 和 GitHub [Issue #11](https://github.com/xuejh9-png/my-ai-context/issues/11)。
+- 旧 Hillstrom 预实验执行材料按用户要求从当前分支清理（Git 提交历史可恢复）。
 
-## REPORTED_UNVERIFIED / 仅有先前报告
-- 先前 70/30 分割、五次敏感性检查以及先前 ATE 估计均属交接材料报告，不作为新实证证据。
+## REPORTED_UNVERIFIED
+- 第三方报告 X5 营销组与对照购买率差约 3.3 个百分点；非本次真实原始文件复算。
+- 官方是否严格随机分配，干预日期和交易数据时点未获足够一手证明。
 
-## BLOCKED / 未完成
-- 未从原始发布页成功下载完整 Hillstrom CSV，故未运行真实微观数据估计。
-- 未完成三臂随机化平衡检验、完整样本 ATE、异质性检验、样本外策略差值及置信区间。
-- 未做完整系统文献综述，也没有导师对正式开题的确认。
-- 尚未配置 CI；不得宣称模型或论文成果已完成验证。
+## BLOCKED
+- 本轮尚未成功下载和验证 X5 完整微观数据；没有真实数据的行数/协变量平衡/ATE/政策比较结果。
+- GitHub Issue 已创建但未证明 Codex Agent 实际启动，需通过 GitHub Assignees 选择 Codex（如账户启用 GitHub coding agent）或从 Codex Cloud 对同仓库发起任务。
+- 无真实原始数据验收，就不能进入模型对比和正式开题。
 
-## 下一步
-1. 从可信来源获得完整 Hillstrom CSV，保存 SHA-256、记录分组及字段定义。
-2. 运行 `pip install -r requirements.txt`（在 `pilot/` 目录），`python hillstrom_pilot.py --csv hillstrom.csv --out pilot_results`。
-3. 核查 `pilot_results/summary.json` 和政策比较结果，优先检查 q=20%、访问指标、因果 GBM 与简单规则的配对差值。
-4. 如结论不足以支持购买增量，收窄题目或调整数据与研究问题，并明确不能推论利润最大化。
+## NEXT
+1. Codex 按 Issue #11 / `x5/CODEX_TASK.md` 下载真实数据并记录 SHA256；失败则提供明确可复核的阻断证据。
+2. 检查分组随机化证据、处理前字段时点、标签和缺失/重复/基线平衡。
+3. 提交可审阅结果和 GO/CONDITIONAL/NO-GO，负责人再决定是否进入政策价值预实验。
+
+## 原旧版处理
+此前 Hillstrom 预实验仅是探索性；历史审计记录在 `handoffs/20261029_chatgpt_initial_upload.md` 和 Git 历史中，不得误当正式结果。
