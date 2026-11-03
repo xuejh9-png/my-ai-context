@@ -1,5 +1,7 @@
 # YiPex — Current Status
 
+> **2026-11-03 · VI 共享资料 V1.1（文档发布 / 素材内容不变）**：按负责人反馈调整提示词式语气，PDF 改为正式品牌手册章节，字体对齐官网实际 `Inter → 系统字体 → PingFang SC / Microsoft YaHei` 回退；PDF 和 HTML 加入负责人提供的真实官网字体截图作视觉基准，Word 指定 PingFang SC。资料库入口 [brand/README.md](brand/README.md) 已同步；PDF 9 页、Word 4 页、ZIP 13 个条目，61 条资产路径未变。此次仅修改 GitHub 文档和会话交付文件，未更改官网源码/部署。详见 [交接记录](handoffs/20261103_chatgpt_vi_brandkit_v11_typography_editorial.md)。
+
 > **2026-11-03 · VI 官网既有资产整理（DOCUMENTED / CODE-SOURCED）**：负责人明确撤销旧 v0.3 另起设计路线，采用 yipex.tech + yipex-website 实际视觉作为唯一正向基准；已整理[VI 规范、官网资产索引、AI 复用指南及61条机器索引](brand/README.md)，删除旧 v0.3 方案文件，D-075 标记历史并由 **D-076** 取代。已回读核实文件与删除结果，未修改官网源码、未部署、未做跨渠道样张/浏览器视觉 QA。详见[本轮交接](handoffs/20261103_chatgpt_website_visual_assets_vi_v10.md)。
 
 > **2026-11-03 · 工作台0.7.1 VERIFIED（范围限定）**：默认main/本机main `49fe46835b2467a6490bc85ad638be909c92ed0d`，原生App签名/版本/页面验证成功，PR #19及其包含的旧PR #18成果均已合并。内容策略V1、内部8方向/目标4、信息增量门禁及后台备份已实现；真实批次9原文→8方向→3推荐，没有凑第4个。功能全量666项中665成功，唯一错误与659项基线相同（registered），新版本补跑47项通过；CI/独立工程审查未验证，不称全绿。候选/成稿质量及稳定四题仍待验收，无新正文批准或官网生产发布；其它官网/CRM工单状态不因本条结项。详见[追加交接](handoffs/20261103_codex_content_strategy_v1_four_topics.md)。
