@@ -1,5 +1,7 @@
 # YiPex — Project Context
 
+> **2026-11-03 · VERIFIED：工作台0.7.1源码及本机App已更新**。按负责人“依据内容策略V1修改选题、每次最好4个”及“远端一并更新版本”的明确授权，`yipex-growth` 默认main与本机main均为 `49fe46835b2467a6490bc85ad638be909c92ed0d`，VERSION/已签名本机App=0.7.1，[PR #19](https://github.com/xuejh9-png/yipex-growth/pull/19)已正常合并，保留上一轮0.7及发布可靠性成果。当前选题入口与证据见[0.7.1报告](https://github.com/xuejh9-png/yipex-growth/blob/main/docs/20261103_CONTENT_STRATEGY_V1.md)及[本轮交接](handoffs/20261103_codex_content_strategy_v1_four_topics.md)；[策略原文](handoffs/20261103_yipex_content_strategy_v1.md)仅确认编辑方向，示例不是产品/安全事实。内部评估8→目标4，当前真实批次只推荐3，不凑数；候选观点仍待人工核实。源码/本机更新 **不等于官网生产发布**，本轮NOT_DEPLOYED；下方0.6.9等版本为历史阶段，不是当前工作台版本，不覆盖其它官网/CRM事实与任务。
+
 > **2026-10-23 · 工作台现行入口**：正式产品名只用 **YiPex 工作台**（D-067），负责人指定本次交付版本 **0.6.9**。源码与审计已合并 [yipex-growth PR #17](https://github.com/xuejh9-png/yipex-growth/pull/17)，main merge `72b7ee9e3a10e8bbf724ad44ab8c8a3b32185972`；当前工程入口为[审计与施工说明](https://github.com/xuejh9-png/yipex-growth/blob/main/docs/WORKBENCH-0.6.9-HANDOFF.md)和[系统图](https://github.com/xuejh9-png/yipex-growth/blob/main/docs/SYSTEM_MAP.md)。`yipex-content-factory` / `yipex_factory` / `.factory` / `growth_*` / 仓库名 `yipex-growth` / bundle ID 都是同一工作台的兼容技术标识，不能解释成多个旧产品。旧 DEEPSEEK_HANDOFF 已退为兼容指针；下方迁移来源指纹及旧名属于历史，不覆盖 D-067/D-071 或当前已验证版本。其它官网/CRM 决策与当前官网 P0 不由本次工作台体检改写。
 
 > **给谁看**：只能读到本仓库（`my-ai-context`）的 AI 工具（ChatGPT / Codex / WorkBuddy 等）。
