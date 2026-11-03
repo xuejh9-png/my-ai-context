@@ -1,17 +1,17 @@
-# YiPex 视觉资产索引 V1.0 — 原件不搬家
+# YiPex 官网视觉资产索引
 
-> 2026-11-03。**只对现有官网资产作索引，不复制、改名、重画、删减任何素材**。
+> **V1.1 · 2026-11-03**。本索引整理 YiPex 官网现有标识、视觉组件及图片文件，并链接至原始出处。
 > 官网源码仓库：https://github.com/xuejh9-png/yipex-website
-> 源码参考 SHA：d9876867befee5ebe91fe75eca2c8960749fb023。使用前检查当前 main，别把本索引当成部署资产清单。
+> 源码参考 SHA：d9876867befee5ebe91fe75eca2c8960749fb023。新渠道制作时需核对最新版本、图片授权与公开内容。
 
-## 1. 状态说明
+## 1. 索引字段与素材状态
 
 - **DIRECT_SOURCE**：本次通过 GitHub 直接读取并核对内容，如 SVG 和 CSS。
 - **CODE_REFERENCE**：本次读取页面组件/构建脚本，确认其引用方式；不代表所有二进制图片逐字节验收。
 - **AUDIT_LISTED**：见官网 scripts/public-image-audit.json 的公开资产清单与指纹；仅作为历史审计记录，不自动等于素材的二次传播授权。
 - **REVIEW_BEFORE_REUSE**：必须根据最新版素材、文案、语言和版权逐项确认后才能用于新的公开作品。
 
-## 2. Logo / Brand Marks（DIRECT_SOURCE）
+## 2. 品牌标识 / Brand Marks
 
 | 源文件（相对官网仓库根） | 用途 / 变体 | 核对结果 |
 | --- | --- | --- |
@@ -20,9 +20,11 @@
 | [public/assets/favicon.svg](https://github.com/xuejh9-png/yipex-website/blob/main/public/assets/favicon.svg) | 浏览器/小尺寸 Y 图标 | 64×64；和完整版 Logo 是不同适用场景 |
 | public/assets/favicon-96.png、public/favicon.ico | 网站图标回退 | 构建脚本有引用；PNG 在 public-image-audit.json 中记录 |
 
-**规则**：小头像若要单独使用 Y，优先查现有 favicon，而非直接裁切、生成新字体或制作“品牌首字母”替代稿；是否适合特定平台尺寸需要单独目视 QA。
+**标志使用**：小尺寸品牌识别可采用现有 favicon；完整版字标及其反白版本应直接调用官方 SVG，输出前按实际尺寸检查。
 
-## 3. 设计变量与布局（DIRECT_SOURCE）
+**字体参考**：网站 body 使用 `Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif`。Mac 上中文通常由 PingFang SC 呈现，不把 Noto Sans SC 作为官网已经指定的首选中文字体。V1.1 分享手册采用真实官网中文首页截图展示字形。
+
+## 3. 色彩、字体与版式来源
 
 | 源码 | 覆盖范围 | 提取内容 |
 | --- | --- | --- |
@@ -34,7 +36,7 @@
 
 **注意**：官网并没有一个独立、跨媒体批准的 Token JSON。现有变量分层和直接写入的颜色是当前真实实现。新素材应继承其语义，但不要暗改全站 CSS 以迎合文档。
 
-## 4. 现有可复用的业务视觉结构（CODE_REFERENCE）
+## 4. 业务图形与网站组件
 
 | 视觉家族 | 来源（组件或样式） | 复用建议 |
 | --- | --- | --- |
@@ -48,7 +50,7 @@
 
 使用网页组件时，先判断它是不是 **DOM/CSS/JS 实现**；不应把“可截屏”误写成“官网已有可下载源 SVG”。
 
-## 5. 已在官网中引用的图片（CODE_REFERENCE / AUDIT_LISTED）
+## 5. 网站图像
 
 | 文件或路径 | 实际用途 | 处理 |
 | --- | --- | --- |
