@@ -1,5 +1,7 @@
 # YiPex — Current Status
 
+> **2026-11-03 · VI 官网既有资产整理（DOCUMENTED / CODE-SOURCED）**：负责人明确撤销旧 v0.3 另起设计路线，采用 yipex.tech + yipex-website 实际视觉作为唯一正向基准；已整理[VI 规范、官网资产索引、AI 复用指南及61条机器索引](brand/README.md)，删除旧 v0.3 方案文件，D-075 标记历史并由 **D-076** 取代。已回读核实文件与删除结果，未修改官网源码、未部署、未做跨渠道样张/浏览器视觉 QA。详见[本轮交接](handoffs/20261103_chatgpt_website_visual_assets_vi_v10.md)。
+
 > **2026-11-03 · 工作台0.7.1 VERIFIED（范围限定）**：默认main/本机main `49fe46835b2467a6490bc85ad638be909c92ed0d`，原生App签名/版本/页面验证成功，PR #19及其包含的旧PR #18成果均已合并。内容策略V1、内部8方向/目标4、信息增量门禁及后台备份已实现；真实批次9原文→8方向→3推荐，没有凑第4个。功能全量666项中665成功，唯一错误与659项基线相同（registered），新版本补跑47项通过；CI/独立工程审查未验证，不称全绿。候选/成稿质量及稳定四题仍待验收，无新正文批准或官网生产发布；其它官网/CRM工单状态不因本条结项。详见[追加交接](handoffs/20261103_codex_content_strategy_v1_four_topics.md)。
 
 > **2026-10-23 · Issue #9 执行增补（Codex 实测，以本条为最新阶段）**：官网 USDC-only 已按 D-074 受控发布生产，源码 `622705a1df01c9a0c5978ed9eedbf5205621125a`；42 HTML / 21 源素材修改，50 页面及当前引用素材线上指纹匹配、本地与生产70浏览器组合通过。IndexNow单次42 URL HTTP200（非已收录）。Google/Bing 后台仍因内置浏览器超时未验证；两张旧截图直链仍缓存旧图（S3已干净，新页面用内容指纹路径）、历史供应商slug保留（缺301/流量迁移证据）。`PRODUCTION_DEPLOYED / SEARCH_BACKEND_BLOCKED`，**未全量结项**，Issue Open；既有12小时只读复核已纳入 #9。详见 [本轮交接](handoffs/20261023_codex_usdc_only_release.md)。下方建单时“尚未执行”是历史快照，不覆盖本次证据。
