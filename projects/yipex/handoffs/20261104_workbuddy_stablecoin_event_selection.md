@@ -1,7 +1,7 @@
 # 0.7.1 稳定币事件级选题与新闻源扩充（2026-11-04）
 
-状态：`READY_FOR_REVIEW`。代码已推送到 `yipex-growth` 的 `fix/story-editorial-071`，提交
-`b70cf64beabe6442b1a480cadf5f0b4ef8672f83`；未合并 PR #20、未升级版本、未改官网、未发布文章。
+状态：已合并到 `yipex-growth` 的 `main`，合并提交 `32e74045fbfaf2adfb8ed73dcd2829be8858e8be`；
+主体提交 `b70cf64`，标题单位补全提交 `6034466`。未升级版本、未改官网、未发布文章。
 
 ## 做了什么
 
@@ -27,17 +27,21 @@
 
 ## 验证
 
-- 分五组跑完 700 项测试（新增 11 项）；新增测试全部通过。
+- 分五组跑完 702 项测试（新增 13 项）；新增测试全部通过。
 - 既有失败集合与 `git archive HEAD` 基线一致：UAT `KeyError: registered`；article_reliability/publish 的 WorkBuddy `mkdir` `FileExistsError`；codex_runner 的 `ps` 权限/进程归属。未新增失败。
 - 界面截图 1440 宽、4 张卡片、事件统计可读；`node --check` 通过。
 
 ## 限制
 
 - 事件聚类是保守启发式（同日、同攻击语义、共享实体才合并）；其他同事件拆分仍依赖模型台账与人工判断。
-- 标题数字单位校验偏严格：标题“3800 万” vs `title_value`“3800 万美元”会被拦，未放宽。
+- 标题允许“标题省略单位、证据补全单位”（“3800 万”可配“3800 万美元”），但数字与币种必须一致；来源原文、指标、基期仍逐项校验。
 - CryptoSlate/TRM 仍 403；RWA.xyz/Visa Allium 未启用。
 - 编辑质量仍需负责人验收；工程绿灯不等于内容达标。
 
 ## 回滚
 
-普通 revert `b70cf64` 并重跑测试；无数据库迁移、无版本升级、无官网/S3 发布。
+在 `main` 上 `git revert -m 1 32e7404`，或单独 revert `6034466` / `b70cf64`，重跑 702 项测试；无数据库迁移、无版本升级、无官网/S3 发布。
+
+## 仓库清理
+
+12 个旧分支 HEAD 已打 `archive/<日期>-<分支名>` 标签；已合并分支与两个无开放 PR 的旧分支已从远端删除。远端现只保留 `main` 与两个仍有开放 PR 的分支（`feat/geo-manual-eval-x-link-modes-20261019` / PR #4、`fix/uat-20261019-workbuddy-default-ui` / PR #2）；`v0.6.5`/`v0.6.6` 标签与 Release 保留。
