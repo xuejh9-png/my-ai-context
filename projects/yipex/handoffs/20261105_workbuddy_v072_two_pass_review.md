@@ -29,7 +29,7 @@
 ## 测试
 
 - 专项 99 项通过；两轮夹具修复后 hot 18 / story 23 项通过。
-- 全量分模块运行中；既有 7 项失败 ID（article_reliability 1F2E、codex_runner 1F1E、publish 1E、uat 1E）保持一致，未新增。
+- 全量分模块 714 项；既有 7 项失败 ID（article_reliability 1F2E、codex_runner 1F1E、publish 1E、uat 1E）保持一致，未新增。
 - `node --check` 通过。
 
 ## 限制
