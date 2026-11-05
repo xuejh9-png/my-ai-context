@@ -30,7 +30,7 @@
 ## 测试
 
 - 专项 103 项通过。
-- 全量 710 项按模块运行；已知 7 项失败（article_reliability 1F2E、codex_runner 1F1E、publish 1E、uat 1E）与改动前基线一致，未新增回归。
+- 全量 709 项按模块运行；已知 7 项失败（article_reliability 1F2E、codex_runner 1F1E、publish 1E、uat 1E）与改动前基线一致，未新增回归。
 - 界面脚本 `node --check` 通过。
 
 ## 限制
