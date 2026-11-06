@@ -1,5 +1,7 @@
 # YiPex — Current Status
 
+> **2026-11-06 · 工作台已回退至本聊天交付版（ROLLBACK_VERIFIED / NOT_DEPLOYED）**：负责人要求恢复`ede8395`，新普通提交`f87441bbf52f1f76f7711b0d62e75971b98cf074`的完整Git树与目标完全相同。后续8提交保留历史；本机App0.7.2/策略1.8正常打开，现有10篇文章、正式三表、研究/选择记录、配置均未回退或改写。752项与回退前801项同一2个失败ID；未付费生成、未发布。新版批次候选与旧策略不兼容，仍保留档案，界面提示重新生成。后续自动修订/保留/标题选择功能已按负责人要求撤销，不按历史交接继续施工。详见[本轮交接](handoffs/20261106_codex_restore_ede8395.md)。
+
 > **2026-11-03 · VI 共享资料 V1.1（文档发布 / 素材内容不变）**：按负责人反馈调整提示词式语气，PDF 改为正式品牌手册章节，字体对齐官网实际 `Inter → 系统字体 → PingFang SC / Microsoft YaHei` 回退；PDF 和 HTML 加入负责人提供的真实官网字体截图作视觉基准，Word 指定 PingFang SC。资料库入口 [brand/README.md](brand/README.md) 已同步；PDF 9 页、Word 4 页、ZIP 13 个条目，61 条资产路径未变。此次仅修改 GitHub 文档和会话交付文件，未更改官网源码/部署。详见 [交接记录](handoffs/20261103_chatgpt_vi_brandkit_v11_typography_editorial.md)。
 
 > **2026-11-03 · VI 官网既有资产整理（DOCUMENTED / CODE-SOURCED）**：负责人明确撤销旧 v0.3 另起设计路线，采用 yipex.tech + yipex-website 实际视觉作为唯一正向基准；已整理[VI 规范、官网资产索引、AI 复用指南及61条机器索引](brand/README.md)，删除旧 v0.3 方案文件，D-075 标记历史并由 **D-076** 取代。已回读核实文件与删除结果，未修改官网源码、未部署、未做跨渠道样张/浏览器视觉 QA。详见[本轮交接](handoffs/20261103_chatgpt_website_visual_assets_vi_v10.md)。
