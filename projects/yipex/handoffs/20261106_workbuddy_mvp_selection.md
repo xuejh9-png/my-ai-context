@@ -3,7 +3,7 @@
 - 负责人：产品负责人
 - 执行：WorkBuddy（本机）
 - 仓库：`yipex-growth`，分支 `feat/editorial-v072`
-- 提交：`6dd04d8f858936a5543ec115dc6a1d65ee116872`（已推远端，基于 `de1c10a`）
+- 提交：`6dd04d8f858936a5543ec115dc6a1d65ee116872`（主体）+ `1713243`（推荐卡"标题要你定"提示），已推远端，基于 `de1c10a`
 - 状态：**READY_FOR_REVIEW (ENGINEERING)** / 编辑质量未验收
 
 ## 做了什么
