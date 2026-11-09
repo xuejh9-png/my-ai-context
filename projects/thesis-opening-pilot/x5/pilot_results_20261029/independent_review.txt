@@ -1,0 +1,15 @@
+Independent read-only reviewer
+Reviewed code: 4d9cc54f2c22d9df035d2102cf303c71904c3b9a
+Confirmed primary script, tests and protocol unchanged through c03dd0fa8646c5376b7c42ceee4050ea59640681 (git diff --exit-code returned 0).
+Command: /Users/c0437/Documents/ChatGPT/毕业论文/.venv/bin/python -m unittest discover -s projects/thesis-opening-pilot/x5/scripts -p 'test_policy_pilot.py' -v
+Ran 7 tests in 0.020s
+OK
+exit_code 0
+
+Separate stdin Python script, not saved to repository: source labels, partitions, Python sorted policy masks, V1/V0 contributions, math.fsum means and SEs.
+PASS independent reviewer: source labels, all train/test partitions, 48 policy values/SE/quotas, 72 paired contrasts/SE
+reviewed result rows 120
+exit_code 0
+All means and SEs differ by less than 1e-14.
+No report-threshold implementation defects found. No independent retraining, transaction-history rerun or causal-identification proof.
+An initial reviewer calculation was stopped for repeated NPZ decompression overhead. Loading arrays once and keeping the same checks passed; no source/test/assertion edits.

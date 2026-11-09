@@ -1,0 +1,195 @@
+{
+  "status": "VERIFIED_COMPUTATION_CONDITIONAL_IDENTIFICATION",
+  "source_commit": "c03dd0fa8646c5376b7c42ceee4050ea59640681",
+  "script_sha256": "299fca24a49b509f6d13c6b0bae9609bdf7d2f75a694c778fd0f932f76047fa7",
+  "protocol_sha256": "d68bf01d7aaebd66bbf2ec4ee36c265d7f6c4038d12f58f6cf55e80c269a6600",
+  "environment": {
+    "python": "3.13.12",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1"
+  },
+  "fingerprints": {
+    "uplift_train.csv.gz": {
+      "sha256": "0a218e864a1ec1dfe26e980a082b81d5f46d199c4a6ae32abbaa95265af1c2c7",
+      "bytes": 1182423
+    },
+    "clients.csv.gz": {
+      "sha256": "bfca1719b862735ae9816ed9bbba6924931c6a4dff761c481efe9addff458429",
+      "bytes": 7637755
+    },
+    "purchases.csv.gz": {
+      "sha256": "3d57519fa92b553fd1e947c120add475cc42e0c64c323a52cef5aebe8645c8e2",
+      "bytes": 669979268
+    },
+    "history_profiles": {
+      "sha256": "f90e34d7176a4407a176f0ae1022f83221c8eb25bc230879c3a7529afccb37da",
+      "bytes": 13107548
+    }
+  },
+  "feature_names": [
+    "log_transactions",
+    "log_history_spend",
+    "log_mean_ticket",
+    "recency_to_history_end_days",
+    "history_span_days",
+    "age",
+    "age_invalid",
+    "gender_F",
+    "gender_M",
+    "gender_U"
+  ],
+  "rows": 200039,
+  "seeds": [
+    20261029,
+    20261030,
+    20261031
+  ],
+  "quotas": [
+    0.1,
+    0.2,
+    0.3,
+    0.5
+  ],
+  "model_parameters": {
+    "max_iter": 150,
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 7,
+    "min_samples_leaf": 200,
+    "l2_regularization": 10,
+    "early_stopping": false
+  },
+  "propensity_assumed": 0.5,
+  "max_abs_feature_smd": 0.009502346029700933,
+  "primary_contrast": {
+    "seed": 20261029,
+    "quota": 0.2,
+    "left": "uplift",
+    "right": "history_spend",
+    "estimate": 0.009056199069719901,
+    "se": 0.0016099672325300095,
+    "ci_low": 0.0059006632939610825,
+    "ci_high": 0.01221173484547872,
+    "pvalue": 1.8541896033341448e-08,
+    "share_different": 0.3774045190961808,
+    "pvalue_holm_24": 3.522960246334875e-07
+  },
+  "split_diagnostics": [
+    {
+      "seed": 20261029,
+      "n_train": 100019,
+      "n_test": 100020,
+      "train_treated": 49990,
+      "test_treated": 49991,
+      "train_purchase_events": 61973,
+      "test_purchase_events": 62029,
+      "train_propensity": 0.49980503704296186,
+      "holdout_all_treated_increment": {
+        "estimate": 0.03489585966883663,
+        "se": 0.002724619520073335,
+        "ci_low": 0.029555605409492897,
+        "ci_high": 0.04023611392818037,
+        "pvalue": 1.4864579222538973e-37
+      },
+      "uplift_score_quantiles": {
+        "0": -0.10566049386003518,
+        "0.1": -0.008550549428985572,
+        "0.5": 0.02453128125940862,
+        "0.9": 0.07406600533654208,
+        "1": 0.2692976721080156
+      },
+      "arm_prediction_metrics": {
+        "0": {
+          "auc": 0.7766717578975806,
+          "brier": 0.18667223511580178
+        },
+        "1": {
+          "auc": 0.7679358270045256,
+          "brier": 0.18471645316757984
+        }
+      }
+    },
+    {
+      "seed": 20261030,
+      "n_train": 100019,
+      "n_test": 100020,
+      "train_treated": 49990,
+      "test_treated": 49991,
+      "train_purchase_events": 62067,
+      "test_purchase_events": 61935,
+      "train_propensity": 0.49980503704296186,
+      "holdout_all_treated_increment": {
+        "estimate": 0.029149283659223358,
+        "se": 0.002723232134338486,
+        "ci_low": 0.023811748675919925,
+        "ci_high": 0.03448681864252679,
+        "pvalue": 9.755205587018833e-27
+      },
+      "uplift_score_quantiles": {
+        "0": -0.10793758787736812,
+        "0.1": -0.0014778705892140348,
+        "0.5": 0.02948139846779585,
+        "0.9": 0.08081249999314848,
+        "1": 0.2884326619695757
+      },
+      "arm_prediction_metrics": {
+        "0": {
+          "auc": 0.774730304925301,
+          "brier": 0.1872041211387209
+        },
+        "1": {
+          "auc": 0.7727162593666939,
+          "brier": 0.18371001635600137
+        }
+      }
+    },
+    {
+      "seed": 20261031,
+      "n_train": 100019,
+      "n_test": 100020,
+      "train_treated": 49990,
+      "test_treated": 49991,
+      "train_purchase_events": 61874,
+      "test_purchase_events": 62128,
+      "train_propensity": 0.49980503704296186,
+      "holdout_all_treated_increment": {
+        "estimate": 0.03180994321573252,
+        "se": 0.002723285620208177,
+        "ci_low": 0.026472303400124495,
+        "ci_high": 0.03714758303134055,
+        "pvalue": 1.59930599778393e-31
+      },
+      "uplift_score_quantiles": {
+        "0": -0.14133061940178315,
+        "0.1": -0.0032046585055492778,
+        "0.5": 0.02617144730874349,
+        "0.9": 0.07848299650687379,
+        "1": 0.241611745120066
+      },
+      "arm_prediction_metrics": {
+        "0": {
+          "auc": 0.7751779530073276,
+          "brier": 0.18695421788718702
+        },
+        "1": {
+          "auc": 0.7704443523179674,
+          "brier": 0.18394606035148042
+        }
+      }
+    }
+  ],
+  "interval_scope": "Conditional on trained models and sample quota cutoffs; no retraining or population cutoff uncertainty.",
+  "identification": "Near-random assignment and official pre-SMS history are working assumptions, not newly verified facts.",
+  "checks_passed": [
+    "source_checksums",
+    "full_counts",
+    "history_count_conservation",
+    "unique_keys",
+    "one_to_one_full_joins",
+    "valid_features",
+    "train_test_disjoint",
+    "exact_quotas",
+    "finite_estimates"
+  ]
+}

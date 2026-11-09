@@ -1,0 +1,12 @@
+test_exact_quota_ties_nesting_and_order_invariance (test_policy_pilot.PolicyEvaluationTests.test_exact_quota_ties_nesting_and_order_invariance) ... ok
+test_four_policy_rankings (test_policy_pilot.PolicyEvaluationTests.test_four_policy_rankings) ... ok
+test_holm_family_known_values (test_policy_pilot.PolicyEvaluationTests.test_holm_family_known_values) ... ok
+test_invalid_rank_and_overlap_rejected (test_policy_pilot.PolicyEvaluationTests.test_invalid_rank_and_overlap_rejected) ... ok
+test_outcome_and_dates_cannot_enter_features (test_policy_pilot.PolicyEvaluationTests.test_outcome_and_dates_cannot_enter_features) ... ok
+test_paired_cancellation_and_scale (test_policy_pilot.PolicyEvaluationTests.test_paired_cancellation_and_scale) ... ok
+test_randomized_complete_potential_outcomes (test_policy_pilot.PolicyEvaluationTests.test_randomized_complete_potential_outcomes) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.012s
+
+OK
