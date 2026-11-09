@@ -44,3 +44,32 @@ curl -fL --retry 2 --connect-timeout 20 --max-time 1800 https://sklift.s3.eu-wes
 第二轮源码固定在 `71c1356162cf2f57ca07a55eee79e6c946a4869a` 后，以 `--chunksize 333333` 完整重跑，与第一轮默认 500000 分块的全部客户档案、计数和分布对比。独立标准库 CSV 复核仅覆盖前 1,100,000 行内完整结束的 9,755 名客户（1,099,934 行），不是第二份独立全量审计。此区分是有意保留的验证边界。
 
 官方验证脚本读取公开 ZIP 中央目录，处理 ZIP64 大小，校验下载的小成员 CRC 与长度，再对客户/标签 CSV 做完整字节比较；历史表仅做 gzip 尾部与官方 ZIP 条目的 CRC/长度核对，不能据此声称完成官方历史 CSV 的加密哈希交叉校验。官方示例只读不执行。详见本轮 handoff 的真实命令、退出码和比对结果。
+
+
+## 第三轮：四策略真实数据预实验（用户后续授权）
+
+D-008 授权采用近似随机分配作为工作假设推进；前两轮审计的未核实事实没有变成已证明事实。先阅读 [固定方案](PILOT_PROTOCOL.md) 和 [结果报告](预实验结果报告.md)。正式被测源码为 c03dd0fa8646c5376b7c42ceee4050ea59640681，计算依赖继续使用现有 requirements.lock.txt，无新增实验依赖。
+
+在仓库根目录，先按上方步骤准备三份原始压缩文件并生成 history-main/candidate_history_profiles.csv.gz；--cache-dir 必须位于仓库外，--history 使用上一步已审计的客户历史档案。
+
+```sh
+python projects/thesis-opening-pilot/x5/scripts/run_policy_pilot.py --raw-dir /Users/c0437/Library/Caches/thesis-x5-audit --history /Users/c0437/Library/Caches/thesis-x5-audit/history-main/candidate_history_profiles.csv.gz --cache-dir /Users/c0437/Library/Caches/thesis-x5-audit/policy-pilot-20261029 --out-dir projects/thesis-opening-pilot/x5/pilot_results_20261029
+python -m unittest discover -s projects/thesis-opening-pilot/x5/scripts -p 'test_policy_pilot.py' -v
+python projects/thesis-opening-pilot/x5/scripts/verify_policy_pilot.py --raw-dir /Users/c0437/Library/Caches/thesis-x5-audit --cache-dir /Users/c0437/Library/Caches/thesis-x5-audit/policy-pilot-20261029 --out-dir projects/thesis-opening-pilot/x5/pilot_results_20261029
+```
+
+本轮实际执行的 python 为 /Users/c0437/Documents/ChatGPT/毕业论文/.venv/bin/python。首次主脚本运行于 4d9cc54；在 c03dd0f 完整重跑至 /tmp/x5-policy-pilot-repeat 和 /tmp/x5-policy-pilot-repeat-cache，然后与首次结果比较。全部个体数组精确相等、六份 CSV 逐字节相等、summary JSON 仅 source_commit 不同；正式 summary 和 run.log 使用 c03dd0f 重跑产物。独立公式 verifier 也在 c03dd0f 上执行。首次重跑/校验通过后没有修改模型或测试。
+
+结果文件：group_rates.csv、feature_balance.csv、policy_values.csv、paired_contrasts.csv、policy_overlap.csv、estimator_sensitivity.csv、summary.json、verification.json、reproducibility.json 及真实运行日志。scores_*.npz 含客户信息，只在外部缓存，不可上传 GitHub。
+
+可选绘图不参与模型计算：本轮为图形在 /tmp/x5-pilot-plot-runtime 临时安装 matplotlib，未改实验环境或依赖锁。实际绘图命令：
+
+```sh
+PYTHONPATH=/tmp/x5-pilot-plot-runtime /Users/c0437/Documents/ChatGPT/毕业论文/.venv/bin/python projects/thesis-opening-pilot/x5/scripts/plot_policy_pilot.py --out-dir projects/thesis-opening-pilot/x5/pilot_results_20261029
+```
+
+图形输出 PNG/SVG，并已打开 PNG 检查标签、轴、区间与结果一致。其他机器可在单独绘图环境安装 matplotlib 后运行同一脚本；绘图不影响 CSV 数值。
+
+七项单测通过。首次精确代数单测的十进制测试输入产生约 1e-16 浮点残差，随后将输入改为二进制可精确表示的分数，保持相同理论真值和严格断言；未放宽断言、删测或跳测。最终失败测试 ID 集合为空。CI 未配置，CI NOT VERIFIED。
+
+独立 Agent 按只读方式另行重建策略和配对分数，复验 120 行均值/SE；未独立重训或重算全量交易。详细命令、输出、版本和清理记录见本轮 handoff。

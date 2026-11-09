@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "evaluated_source_commit": "c03dd0fa8646c5376b7c42ceee4050ea59640681",
+  "verification_source_commit": "c03dd0fa8646c5376b7c42ceee4050ea59640681",
+  "verification_script_sha256": "666bdde6b9f4b983f763b6767020efdf22477fc9b7b90f7d9e0f952161ed2839",
+  "checks_passed": [
+    "complete_result_grid",
+    "raw_source_fingerprints",
+    "partition_and_alignment_20261029",
+    "all_quotas_values_and_paired_variances_20261029",
+    "holm_family_20261029",
+    "partition_and_alignment_20261030",
+    "all_quotas_values_and_paired_variances_20261030",
+    "holm_family_20261030",
+    "partition_and_alignment_20261031",
+    "all_quotas_values_and_paired_variances_20261031",
+    "holm_family_20261031"
+  ],
+  "primary_ipw_contrast": {
+    "estimate": 0.007938412317536492,
+    "se": 0.003202712744908708,
+    "ci_low": 0.001661095337515425,
+    "ci_high": 0.01421572929755756,
+    "pvalue": 0.013187967912191139
+  },
+  "selected_group_diagnostics_primary_q20": [
+    {
+      "policy": "random",
+      "mean_mu0_selected": 0.6072333352890299,
+      "selected_purchase_control": 0.6026661360923199,
+      "selected_purchase_treated": 0.6344453376205788
+    },
+    {
+      "policy": "purchase_probability",
+      "mean_mu0_selected": 0.9067224537970227,
+      "selected_purchase_control": 0.910524201646917,
+      "selected_purchase_treated": 0.9184750149313159
+    },
+    {
+      "policy": "history_spend",
+      "mean_mu0_selected": 0.8109621960445833,
+      "selected_purchase_control": 0.8149220934878146,
+      "selected_purchase_treated": 0.8245596477181746
+    },
+    {
+      "policy": "uplift",
+      "mean_mu0_selected": 0.493173037184609,
+      "selected_purchase_control": 0.5002473043822336,
+      "selected_purchase_treated": 0.5592723597776655
+    }
+  ],
+  "limitation": "Independent numerical implementation, not independent data collection or causal-identification proof."
+}

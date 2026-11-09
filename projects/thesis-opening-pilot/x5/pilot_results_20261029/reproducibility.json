@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "initial_source_commit": "4d9cc54f2c22d9df035d2102cf303c71904c3b9a",
+  "rerun_source_commit": "c03dd0fa8646c5376b7c42ceee4050ea59640681",
+  "identical_model_script_sha256": "299fca24a49b509f6d13c6b0bae9609bdf7d2f75a694c778fd0f932f76047fa7",
+  "byte_identical_csv_files": [
+    "group_rates.csv",
+    "feature_balance.csv",
+    "policy_values.csv",
+    "paired_contrasts.csv",
+    "policy_overlap.csv",
+    "estimator_sensitivity.csv"
+  ],
+  "summary_identical_except": [
+    "source_commit"
+  ],
+  "all_individual_prediction_and_split_arrays_exactly_identical": true,
+  "unit_tests": 7,
+  "failed_test_ids": []
+}

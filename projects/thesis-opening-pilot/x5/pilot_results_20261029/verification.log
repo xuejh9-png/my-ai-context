@@ -1,0 +1,2 @@
+PASS independent potential-outcome recomputation: 48 policy rows, 72 paired contrasts, all quotas and Holm corrections
+PRIMARY_IPW {"estimate": 0.007938412317536492, "se": 0.003202712744908708, "ci_low": 0.001661095337515425, "ci_high": 0.01421572929755756, "pvalue": 0.013187967912191139}
