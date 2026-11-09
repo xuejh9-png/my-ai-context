@@ -1,0 +1,162 @@
+{
+  "source": "https://sklift.s3.eu-west-2.amazonaws.com/purchases.csv.gz",
+  "bytes": 669979268,
+  "md5": "48d2de13428e24e8b61d66fef02957a8",
+  "sha256": "3d57519fa92b553fd1e947c120add475cc42e0c64c323a52cef5aebe8645c8e2",
+  "columns": [
+    "client_id",
+    "transaction_id",
+    "transaction_datetime",
+    "regular_points_received",
+    "express_points_received",
+    "regular_points_spent",
+    "express_points_spent",
+    "purchase_sum",
+    "store_id",
+    "product_id",
+    "product_quantity",
+    "trn_sum_from_iss",
+    "trn_sum_from_red"
+  ],
+  "chunksize": 500000,
+  "totals": {
+    "rows": 45786568,
+    "negative_purchase_sum_rows": 0,
+    "zero_purchase_sum_rows": 620,
+    "nonpositive_product_quantity_rows": 2707278,
+    "row_level_purchase_sum": 35600039978.93999,
+    "bad_datetime_rows": 0,
+    "transactions": 8045229,
+    "transactions_amount_conflict": 0,
+    "transactions_time_conflict": 0,
+    "transactions_multiple_stores": 0,
+    "transactions_multi_line": 6977760
+  },
+  "nulls": {
+    "client_id": 0,
+    "transaction_id": 0,
+    "transaction_datetime": 0,
+    "regular_points_received": 0,
+    "express_points_received": 0,
+    "regular_points_spent": 0,
+    "express_points_spent": 0,
+    "purchase_sum": 0,
+    "store_id": 0,
+    "product_id": 0,
+    "product_quantity": 0,
+    "trn_sum_from_iss": 0,
+    "trn_sum_from_red": 42743212
+  },
+  "monthly_product_rows": {
+    "2018-11": 3134775,
+    "2018-12": 11063504,
+    "2019-01": 10621547,
+    "2019-02": 12353374,
+    "2019-03": 8613368
+  },
+  "min_datetime": "2018-11-21 21:02:33",
+  "max_datetime": "2019-03-18 23:40:03",
+  "historical_anchor_only": "2019-03-19 00:00:00",
+  "unique_history_clients": 400162,
+  "history_ids_absent_from_clients": 0,
+  "all_clients": {
+    "clients": 400162,
+    "with_history": 400162,
+    "quantiles": {
+      "n_transactions": {
+        "0.0": 1.0,
+        "0.25": 8.0,
+        "0.5": 15.0,
+        "0.75": 27.0,
+        "0.99": 85.0,
+        "1.0": 320.0
+      },
+      "n_product_rows": {
+        "0.0": 1.0,
+        "0.25": 43.0,
+        "0.5": 85.0,
+        "0.75": 153.0,
+        "0.99": 488.0,
+        "1.0": 2513.0
+      },
+      "history_spend_min": {
+        "0.0": 1.04,
+        "0.25": 3146.66,
+        "0.5": 6111.35,
+        "0.75": 11101.9225,
+        "0.99": 41946.30170000004,
+        "1.0": 525337.71
+      },
+      "recency_to_history_end_days": {
+        "0.0": 0.013854166666666667,
+        "0.25": 1.5699913194444446,
+        "0.5": 4.426909722222222,
+        "0.75": 9.592743055555555,
+        "0.99": 21.344247569444452,
+        "1.0": 22.10587962962963
+      }
+    }
+  },
+  "labeled_clients": {
+    "clients": 200039,
+    "with_history": 200039,
+    "quantiles": {
+      "n_transactions": {
+        "0.0": 1.0,
+        "0.25": 8.0,
+        "0.5": 15.0,
+        "0.75": 27.0,
+        "0.99": 85.0,
+        "1.0": 320.0
+      },
+      "n_product_rows": {
+        "0.0": 1.0,
+        "0.25": 43.0,
+        "0.5": 85.0,
+        "0.75": 153.0,
+        "0.99": 488.0,
+        "1.0": 2247.0
+      },
+      "history_spend_min": {
+        "0.0": 1.04,
+        "0.25": 3147.615,
+        "0.5": 6102.4400000000005,
+        "0.75": 11094.185,
+        "0.99": 41865.73839999998,
+        "1.0": 504490.38
+      },
+      "recency_to_history_end_days": {
+        "0.0": 0.028148148148148148,
+        "0.25": 1.5673842592592593,
+        "0.5": 4.423368055555556,
+        "0.75": 9.590520833333333,
+        "0.99": 21.338597453703706,
+        "1.0": 22.10587962962963
+      }
+    }
+  },
+  "dates_after_history_end": {
+    "all_first_redeem": 44953,
+    "labeled_first_redeem": 22600
+  },
+  "row_sum_divided_by_transaction_sum": 10.335647323646032,
+  "construction": "Composite key (client_id,transaction_id); sum transaction amount once, not per-product-row. Min/max bounds retained for conflicting transaction amounts.",
+  "limitations": [
+    "Exact SMS date, assignment protocol and outcome window unknown",
+    "Profiles are candidate history; recency anchor is NOT verified SMS date",
+    "No global transaction-ID collision audit across customers",
+    "No full-row/product duplicate identification or automatic deletion",
+    "No outcome or policy model trained"
+  ],
+  "checks_passed": [
+    "md5",
+    "schema",
+    "nonnull_and_monotone_client_id",
+    "nonnull_transaction_id",
+    "datetime_parse",
+    "unique_profile_id",
+    "row_conservation",
+    "transaction_conservation",
+    "full_row_count"
+  ]
+}

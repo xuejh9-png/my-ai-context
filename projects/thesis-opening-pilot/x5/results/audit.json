@@ -1,0 +1,242 @@
+{
+  "status": "CONDITIONAL; causal identification BLOCKED",
+  "generated_utc": "2026-10-29T03:52:04.577880+00:00",
+  "environment": {
+    "python": "3.13.12 (main, Feb  4 2026, 00:05:32) [Clang 21.1.4 ]",
+    "platform": "macOS-26.5.1-arm64-arm-64bit-Mach-O",
+    "pandas": "3.1.0",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1"
+  },
+  "seed": 20261029,
+  "provenance": [
+    {
+      "file": "uplift_train.csv.gz",
+      "source": "https://sklift.s3.eu-west-2.amazonaws.com/uplift_train.csv.gz",
+      "bytes": 1182423,
+      "md5": "2720bbb659daa9e0989b2777b6a42d19",
+      "sha256": "0a218e864a1ec1dfe26e980a082b81d5f46d199c4a6ae32abbaa95265af1c2c7",
+      "shape": [
+        200039,
+        3
+      ],
+      "columns": [
+        "client_id",
+        "treatment_flg",
+        "target"
+      ],
+      "dtypes": {
+        "client_id": "str",
+        "treatment_flg": "int64",
+        "target": "int64"
+      },
+      "nulls": {
+        "client_id": 0,
+        "treatment_flg": 0,
+        "target": 0
+      },
+      "duplicate_ids": 0,
+      "mirror": null
+    },
+    {
+      "file": "clients.csv.gz",
+      "source": "https://sklift.s3.eu-west-2.amazonaws.com/clients.csv.gz",
+      "bytes": 7637755,
+      "md5": "b9cdeb2806b732771de03e819b3354c5",
+      "sha256": "bfca1719b862735ae9816ed9bbba6924931c6a4dff761c481efe9addff458429",
+      "shape": [
+        400162,
+        5
+      ],
+      "columns": [
+        "client_id",
+        "first_issue_date",
+        "first_redeem_date",
+        "age",
+        "gender"
+      ],
+      "dtypes": {
+        "client_id": "str",
+        "first_issue_date": "str",
+        "first_redeem_date": "str",
+        "age": "int64",
+        "gender": "str"
+      },
+      "nulls": {
+        "client_id": 0,
+        "first_issue_date": 0,
+        "first_redeem_date": 35469,
+        "age": 0,
+        "gender": 0
+      },
+      "duplicate_ids": 0,
+      "mirror": null
+    }
+  ],
+  "join_rate": 1.0,
+  "quality_all_clients": {
+    "n": 400162,
+    "age_min": -7491,
+    "age_max": 1901,
+    "age_outside_0_100": 1145,
+    "age_outside_0_100_rate": 0.0028613411568314834,
+    "gender_counts": {
+      "U": 185706,
+      "F": 147649,
+      "M": 66807
+    },
+    "gender_U_rate": 0.4640770487952379,
+    "dates": {
+      "first_issue_date": {
+        "missing": 0,
+        "parse_fail_nonnull": 0,
+        "min": "2017-04-04 18:24:18",
+        "max": "2019-03-15 21:50:56"
+      },
+      "first_redeem_date": {
+        "missing": 35469,
+        "parse_fail_nonnull": 0,
+        "min": "2017-04-11 09:42:20",
+        "max": "2019-11-20 01:14:10"
+      }
+    },
+    "redeem_before_issue": 536
+  },
+  "quality_labeled": {
+    "n": 200039,
+    "age_min": -7491,
+    "age_max": 1852,
+    "age_outside_0_100": 577,
+    "age_outside_0_100_rate": 0.0028844375346807373,
+    "gender_counts": {
+      "U": 92832,
+      "F": 73696,
+      "M": 33511
+    },
+    "gender_U_rate": 0.464069506446243,
+    "dates": {
+      "first_issue_date": {
+        "missing": 0,
+        "parse_fail_nonnull": 0,
+        "min": "2017-04-04 18:24:18",
+        "max": "2019-03-15 21:44:14"
+      },
+      "first_redeem_date": {
+        "missing": 17546,
+        "parse_fail_nonnull": 0,
+        "min": "2017-04-11 09:42:20",
+        "max": "2019-11-20 01:14:10"
+      }
+    },
+    "redeem_before_issue": 245
+  },
+  "srm_hypothetical_50_50_p": 0.8650694889546471,
+  "descriptive_purchase_difference": {
+    "difference": 0.03323083953462003,
+    "se": 0.0021693391167936496,
+    "ci95": [
+      0.028979012995450543,
+      0.03748266607378951
+    ],
+    "interpretation": "DESCRIPTIVE ONLY; independent-user normal approximation; random assignment not verified"
+  },
+  "gender_balance_chi2_p": 0.7733550135652195,
+  "max_abs_candidate_smd": 0.02344353619492797,
+  "assignment_logistic": {
+    "demographics": {
+      "auc": 0.49943197769631437,
+      "bootstrap_95_ci": [
+        0.49511128035332497,
+        0.5044770942180605
+      ],
+      "n_train": 140027,
+      "n_test": 60012,
+      "iterations": [
+        2
+      ],
+      "note": "Weak predictive performance does not prove randomization or exclude unmeasured confounding."
+    },
+    "with_unverified_dates": {
+      "auc": 0.5029955376999401,
+      "bootstrap_95_ci": [
+        0.49848664311834073,
+        0.5077935666689646
+      ],
+      "n_train": 140027,
+      "n_test": 60012,
+      "iterations": [
+        4
+      ],
+      "note": "Weak predictive performance does not prove randomization or exclude unmeasured confounding."
+    }
+  },
+  "precision_planning": [
+    {
+      "fraction_of_full_labeled_sample": 1.0,
+      "approx_n": 200039,
+      "ci_halfwidth_pp": 0.4251826539169483,
+      "mde_80pct_two_sided_alpha_05_pp": 0.6077588402683332,
+      "assumptions": "Independent balanced binary outcomes at observed rates; random subset; not paired policy-difference power."
+    },
+    {
+      "fraction_of_full_labeled_sample": 0.5,
+      "approx_n": 100020,
+      "ci_halfwidth_pp": 0.6012990756551342,
+      "mde_80pct_two_sided_alpha_05_pp": 0.8595007945596203,
+      "assumptions": "Independent balanced binary outcomes at observed rates; random subset; not paired policy-difference power."
+    },
+    {
+      "fraction_of_full_labeled_sample": 0.1,
+      "approx_n": 20004,
+      "ci_halfwidth_pp": 1.344545607972669,
+      "mde_80pct_two_sided_alpha_05_pp": 1.921902203350392,
+      "assumptions": "Independent balanced binary outcomes at observed rates; random subset; not paired policy-difference power."
+    }
+  ],
+  "not_audited": [
+    "purchases.csv full transactions",
+    "official randomization protocol",
+    "SMS date and outcome window",
+    "delivery/noncompliance",
+    "license grant"
+  ],
+  "checks": [
+    {
+      "id": "md5_uplift_train.csv.gz",
+      "pass": true
+    },
+    {
+      "id": "unique_nonnull_id_uplift_train.csv.gz",
+      "pass": true
+    },
+    {
+      "id": "md5_clients.csv.gz",
+      "pass": true
+    },
+    {
+      "id": "unique_nonnull_id_clients.csv.gz",
+      "pass": true
+    },
+    {
+      "id": "label_schema",
+      "pass": true
+    },
+    {
+      "id": "labels_valid",
+      "pass": true
+    },
+    {
+      "id": "train_count",
+      "pass": true
+    },
+    {
+      "id": "client_count",
+      "pass": true
+    },
+    {
+      "id": "complete_join",
+      "pass": true
+    }
+  ]
+}
