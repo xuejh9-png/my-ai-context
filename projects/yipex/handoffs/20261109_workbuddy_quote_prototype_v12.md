@@ -61,6 +61,7 @@
 - 禁语扫描（1:1、一比一、固定汇率、HKD/CNH/CNY/USDT、30+、内部分类/返佣/规则版本）**0 命中**；价格单元格无孤立 `%`；“待确认”不挂单位。
 - 非回归：`pricing-selftest` 71/0、`customer-intake-selftest` 90/0、`extract-selftest` 44/0（未改后台脚本）。
 - 对照证据（本机）：`tmp/quote-design-20261109/compare-old-vs-new.png`（并排全页）、`old-crypto-page.pdf`、`v2-crypto-page.pdf`、`v2-*-desktop.png`、`v2-*-mobile.png`。
+- 已入库（`feat/ai-crm-voice-intake`，提交 `41f53fb`）：`docs/20261109_HANDOFF.md`（施工报告）、`prototypes/pricing-proposal/sample-quote-a4.pdf`（A4 成品，GitHub 可直接预览）、页面源码同目录 `index.html`。
 
 ## 7. 未做 / 待验收
 
