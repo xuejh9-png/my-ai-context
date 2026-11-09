@@ -1,0 +1,3 @@
+PASS independent csv.DictReader: unique IDs, group counts, event counts, join coverage, rates, difference and SE
+labeled=200039 clients=400162 purchases=124002
+PASS deterministic full rerun: JSON equal except timestamp; both CSV files byte-identical

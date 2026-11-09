@@ -1,0 +1,89 @@
+{
+  "round": "2026-10-29 bounded evidence followup",
+  "started_local": "2026-10-29 13:19 Asia/Shanghai",
+  "hard_deadline_local": "2026-10-29 13:49 Asia/Shanghai",
+  "stop_rules": [
+    "Stop protocol search after official description, data dictionary, linked archive README/baseline, cited ICML source and focused searches are checked; missing evidence stays UNVERIFIED.",
+    "Stop all work dependent on causal identification if assignment/date/outcome definitions cannot be corroborated.",
+    "No contact sent to any third party; no merge; no policy-model training."
+  ],
+  "sources": [
+    {
+      "id": "official-description",
+      "url": "https://ods.ai/competitions/x5-retailhero-uplift-modeling",
+      "status": "VERIFIED_CONTENT_READ",
+      "finding": "SMS targeting and top-30-percent ranking described; no sufficiently detailed random-assignment protocol or dated outcome window in accessed text."
+    },
+    {
+      "id": "official-data",
+      "url": "https://ods.ai/competitions/x5-retailhero-uplift-modeling/data",
+      "status": "VERIFIED_CONTENT_READ",
+      "finding": "Historical purchases described as prior to communication; public ZIP URL discovered in page. No statement of SMS date."
+    },
+    {
+      "id": "official-archive",
+      "url": "https://storage.yandexcloud.net/datasouls-ods/materials/9c6913e5/retailhero-uplift.zip",
+      "status": "VERIFIED_SELECTED_MEMBERS",
+      "finding": "Directory includes README, baseline, requirements and six CSV members; no LICENSE entry. README describes history as pre-SMS. Baseline uses dates but does not document assignment protocol."
+    },
+    {
+      "id": "original-domain",
+      "url": "https://retailhero.ai/c/uplift_modeling",
+      "status": "BLOCKED_ACCESS",
+      "finding": "web tool could not access legacy URL; no original-domain protocol verified."
+    },
+    {
+      "id": "official-video",
+      "url": "https://www.youtube.com/watch?v=yFQAIJBYXI0",
+      "status": "NOT_VERIFIED_TRANSCRIPT",
+      "finding": "Official description links to general uplift talk. No transcript verified; not used as assignment evidence."
+    },
+    {
+      "id": "current-platform-agreement",
+      "url": "https://storage.yandexcloud.net/ds-ods/files/data/docs/odsaifooter/Website_agreement_2025.pdf",
+      "status": "VERIFIED_CONTENT_READ",
+      "finding": "Document internally dated August 2, 2023. Section 3.2 reserves content rights and refers to written permission. Not an identified 2019 competition research-data grant; applicability not adjudicated."
+    },
+    {
+      "id": "platform-service-agreement",
+      "url": "https://storage.yandexcloud.net/ds-ods/files/data/docs/odsaifooter/20250312_Service_agreement_ODSai.pdf",
+      "status": "BLOCKED_ACCESS",
+      "finding": "web fetch timed out."
+    },
+    {
+      "id": "icml2023",
+      "url": "https://proceedings.mlr.press/v202/connolly23a/connolly23a.pdf",
+      "status": "VERIFIED_PAPER_CONTENT",
+      "finding": "Sections 4.2 and B.1 use historical trial data and RetailHero; secondary support for RCT usage, not an X5 implementation protocol."
+    },
+    {
+      "id": "paper-shortlink",
+      "url": "https://tinyurl.com/RetailHero",
+      "status": "BLOCKED_ACCESS",
+      "finding": "web access failed; curl exit 7. Processed dataset not used."
+    },
+    {
+      "id": "ecml2024",
+      "url": "https://ecmlpkdd-storage.s3.eu-central-1.amazonaws.com/preprints/2024/lncs14946/lncs14946127.pdf",
+      "status": "VERIFIED_PAPER_CONTENT",
+      "finding": "Uplift Modeling Under Limited Supervision, section 4.1; different constructed continuous outcomes and date use, cannot validate original SMS timing."
+    },
+    {
+      "id": "sms-model-comparison2025",
+      "url": "https://scilead.ru/article/8491-primenenie-uplift-modelirovaniya-i-sravnenie-",
+      "status": "VERIFIED_AUTHOR_PUBLICATION_READ",
+      "finding": "Author compares multiple uplift approaches and expanded historical features. Not an independently reproduced benchmark."
+    }
+  ],
+  "focused_queries": [
+    "site:proceedings.mlr.press/v202/ RetailHero",
+    "RetailHero randomization",
+    "RetailHero protocol",
+    "RetailHero случайным образом",
+    "RetailHero 2019-03-18",
+    "RetailHero license data"
+  ],
+  "search_limit": "Targeted search, not exhaustive systematic literature review; no claim that no other protocol or identical thesis exists.",
+  "completed_local": "2026-10-29T13:42:21+08:00",
+  "cutoff_result": "Completed within 30-minute ceiling; no new primary protocol obtained; no dependent modeling started."
+}
