@@ -43,3 +43,12 @@
 - **页面说明**：改成用户任务口吻，删掉"不改标题、不写正文、不发布"这类系统自述。
 - 未改：22 个来源、去重/分类、`factory.db`、旧产线、写稿链路。
 - 验证：真实 App 顶部 `v0.8.0 预览`；143/131/19/15/2 数字不变；无来源失败卡与耗时卡；390px 无横向溢出；控制台 0 报错。测试 22 项 + 相关 128 项全通过。
+
+## 第五轮：打包 0.8.0 + 发布工作习惯（2026-11-09 14:47）
+
+- **打包**：`./build_mac_app.command` 重新生成 `YiPex 工作台.app`，`Info.plist` 的 `CFBundleShortVersionString` / `CFBundleVersion` 均为 `0.8.0`；签名 `YiPex Local Code Signing` 校验通过；回滚快照在 `.factory/backups/mac-app/20261109-144652-v0.8.0.GxySiz/rollback-app.tar.gz`。
+- **三处版本一致**：`VERSION=0.8.0`、App 包 `0.8.0`、页面 `v0.8.0 预览`（预览后缀来自 `version.py` 的 `PREVIEW`，正式交付时关掉即为纯 `0.8.0`）。
+- **打包脚本修正**：本机系统拒绝 `ps`（Operation not permitted），原脚本会误报"工作台仍在运行"并中止。现在脚本能区分"确实在运行"与"读不到进程列表"，并支持 `YIPEX_SKIP_RUNNING_CHECK=1` 显式跳过；默认仍强制检查。
+- **工作习惯发布**：新增 `projects/yipex/WORKING_HABITS.md`（白话汇报、一次一件事、不自行发明默认值、先 fetch 需求、数字对账、收尾三动作、0.8 界面原则），供后续 AI 协作共同遵守。
+- 验证：App 启动后 `/api/ping` 报 `version: 0.8.0`，页面顶部 `v0.8.0 预览`，15 条情报与 143/131/19/15/2 数字不变，控制台 0 报错。截图 `tmp/v080-20261109/40-打包后.png`。
+- 提交：代码 `12718ff`（README + 打包脚本），上下文 `e4d3a40`（工作习惯）。
