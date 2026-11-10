@@ -1,6 +1,6 @@
 # Stage 12｜YiPex 加拿大稳定币文章工程接力任务
 
-> 负责人 2026-11-10 已明确批准中文 V1.2，当前完成英文本地化、双语内容校验、ZH/EN SEO/GEO 和“不新增图片”的视觉决策。**此文件是准备实现/预览的任务，不代表内容包经负责人完整验收或获本轮正式部署授权。**
+> 负责人 2026-11-10 已明确批准中文 V1.2，当前完成英文本地化、双语内容校验、ZH/EN SEO/GEO 和“不新增图片”的视觉决策。**2026-11-10 更新：已经选定 1 张正式封面摄影；详见 13_Cover_Asset_Manifest.md。** 此文件是准备实现/预览的任务，不代表内容包经负责人完整验收或获本轮正式部署授权。**
 
 ## 输入与源码基准
 
@@ -9,7 +9,7 @@
 - 已完成英文：07_Approved_Article_EN.md。
 - 双语 Gate/Glossary：08_Bilingual_Content_QA_and_Glossary.md。
 - 两语元数据：09_SEO_GEO_ZH.md、10_SEO_GEO_EN.md。
-- 视觉决策：11_Visual_Routing_Decision.md。
+- 视觉决策：11_Visual_Routing_Decision.md；封面资产源/许可/尺寸/裁切：13_Cover_Asset_Manifest.md。
 - 官网页源码：xuejh9-png/yipex-website，读取时 latest commit d9876867befee5ebe91fe75eca2c8960749fb023；**此 SHA 只是 ChatGPT 本轮读取基线，不代表本地工作树干净或线上代码版本**。
 - 约束：源码根 AGENTS.md、Context Hub 的 projects/yipex/DECISIONS.md（特别是 D-071、D-074）和 SYNC_PROTOCOL.md。
 
@@ -24,7 +24,7 @@
 3. 本篇是监管/资金安全行业洞察，语义类别应为现有 `blog`（Insights），**不得混充业务案例或实用指南**。已核到 `src/content/resources.mjs` 的 `publicCategorySlugs=['guides','faq']`，blog 处于隐藏状态：先在预览/隔离分支实现并检验分类注册、归档列表与双语路由；真正启用公开奖励栏会改变导航/站点地图，须作为本篇上线发布影响范围列明并纳入审批/差异核对。不得在其他分类塞假数据。
 4. 对新闻长文采用现有站点的文章模板、稳定路由规则、正常站内来源/CTA 映射。Article/FAQ/Canonical/hreflang 仅按存在的可见内容与真实 route 生成；FAQ 本轮无独立批准问答，不得创建新的 FAQ 或 FAQ Schema。
 5. 严格按 SEO 包分别实现中文/英文标题、Meta、自然语言标题、内链和通用联络 CTA；对 Contact 引用原有表单和来源参数，不触碰 leadEndpoint、字段键名、蜜罐/同意逻辑。
-6. 本轮无新增正式图片；采用现有版式的无图 typographic hero，正文四层风险可保持文本分段，不新建 AI 配图或用户案例资金流图。不靠 placeholder 欺骗图片硬 Gate。
+6. **本轮有一张封面**：使用 13_Cover_Asset_Manifest.md 锁定的 Matthew Henry / Unsplash 多伦多金融区摄影；本地获取原图、检查许可与第三方权利、裁切为文章 Hero、资源卡、OG 用图并按现有网站资源规范持久化，ZH/EN 共享无文字摄影。正文四层风险保持文本分段，不新建 AI 配图或用户案例资金流图。不靠 placeholder 欺骗图片硬 Gate。
 7. 禁止重新引入任何 D-074 禁止的稳定币品牌和代码/元数据词项，扫描最终可公开构建产物；若旧站历史已有污染，应与此次新增范围分开报告，不掩盖。
 8. 输出真实预览产物和 QA 证据（不是“已改好”文字报告）。初次仅提交可审查源码/预览分支（依本地授权），**不要自动执行生产 deploy**。
 
