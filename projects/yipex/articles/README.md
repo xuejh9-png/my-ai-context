@@ -6,7 +6,7 @@
 
 | 日期 | 选题 | 状态 | 入口 |
 | --- | --- | --- | --- |
-| 2026-11-10 | 欧元稳定币创新高，37家欧洲金融机构入局，跨境支付迎来转折点？ | `ZH_V1_DRAFT / SELF_REVIEWED / INDEPENDENT_REVIEW_PENDING / NOT_APPROVED / NOT_DEPLOYED` | [欧元稳定币与Qivalis研究](./2026-11-10-euro-stablecoin-qivalis/README.md) |
+| 2026-11-10 | 欧元稳定币创新高，37家欧洲金融机构入局，跨境支付迎来转折点？ | `INDEPENDENT_REVIEWED / ZH_V1.1_REVISED / EN_V1_LOCALIZED / VISUAL_ASSETS_STAGED / FINAL_APPROVAL_PENDING / NOT_DEPLOYED` | [欧元稳定币与Qivalis研究](./2026-11-10-euro-stablecoin-qivalis/README.md) |
 | 2026-11-10 | 银行发稳定币，为什么还要先“分家”？加拿大新规背后的资金安全问题 | `INDEPENDENT_REVIEWED / REVISION_REQUIRED / NOT_APPROVED / NOT_DEPLOYED` | [加拿大稳定币监管与资金安全](./2026-11-10-canada-stablecoin-safety/README.md) |
 
 ## 统一边界
