@@ -1,26 +1,42 @@
 # 加拿大稳定币监管与资金安全｜文章工作区
 
-## 文章信息
+## 当前权威状态（2026-11-10）
 
-- **中文标题**：银行发稳定币，为什么还要先“分家”？加拿大新规背后的资金安全问题
-- **启动日期**：2026-11-10
-- **文章类型**：新闻驱动的行业深度分析（监管 / 资金安全 / 企业支付）
-- **受众假设**：跨境贸易企业经营者、财务/资金管理人及支付从业者；尚无 YiPex CRM 或搜索数据验证
-- **来源**：用户提供 TechFlow 与 PANews 两条候选媒体线索，现已追溯加拿大政府、监管文件、发行方和国际标准制定机构的一手材料
-- **稿件状态**：`INDEPENDENT_REVIEW_ADJUDICATED / ZH_V1.2_CANDIDATE / USER_APPROVAL_PENDING / NOT_DEPLOYED`
-- **本轮工作**：Stage 7 完成主审裁决与中文 V1.2 候选修订；核对官方草案第 15(2) 条后驳回二审 B-01 的错误结论。保留原始二审记录不修改。**尚未批准中文源正文**
+- **中文正式标题**：银行发稳定币，为什么还要专门设个子公司？加拿大拟议新规背后的资金安全问题
+- **类型**：行业洞察 / 加拿大拟议稳定币法规 / 企业跨境支付资金风险
+- **负责人审批**：当前对话明确「这一篇我同意了，然后正文也通过继续吧」；视为**中文 V1.2 正文和该版标题通过**，不再停留 USER_APPROVAL_PENDING
+- **内容 Gate**：`EDITORIAL_APPROVED_ZH / EN_LOCALIZED / BILINGUAL_CONTENT_GATE_PASSED_EDITORIAL`
+- **发布状态**：`NOT_DEPLOYED`；法律/合规独立终审 `NOT_VERIFIED`；网站工程/双语 Browser QA/Mobile QA `NOT_RUN`
+- **证据基准**：中文 V1.2 原始 blob SHA `d1445493e11212ec250a964d5b574416ada0a096`，原候选保留历史状态不更改
 
-## 文件
+## 正式使用的文件（按工作阶段）
 
-1. [中文 V1.2 候选定稿（待负责人批准）](./01_Article_ZH_V1.2_CANDIDATE.md)
-2. [中文 V1.1 历史修订稿（仅供对比）](./01_Article_ZH_V1.1_DRAFT.md)
-3. [Evidence Pack｜来源、事实白名单与审稿纠偏](./02_Evidence_Pack.md)
-4. [Self Review｜上一轮自审记录](./03_Self_Review.md)
-5. [独立二审意见（第 2 轮，原始记录）](./04_Independent_Review_2nd.md)
-6. [ChatGPT 逐项裁决与本轮 QA](./05_ChatGPT_Adjudication_V1.2.md)
+1. [中文已批准源正文](./06_Approved_Article_ZH.md)
+2. [英文专业本地化正式稿](./07_Approved_Article_EN.md)
+3. [双语 Content QA 与术语表](./08_Bilingual_Content_QA_and_Glossary.md)
+4. [中文 SEO/GEO](./09_SEO_GEO_ZH.md)
+5. [英文 SEO/GEO](./10_SEO_GEO_EN.md)
+6. [视觉需求 Gate：本篇不新增图片](./11_Visual_Routing_Decision.md)
+7. [网站实施/预览工程交接](./12_Engineering_Handoff.md)
 
-## 后续 Gate
+## 历史审稿与证据（只读保留）
 
-`DEEPSEEK INDEPENDENT REVIEW`（已收到）→ `ChatGPT 逐条裁决/修改`（V1.2 候选已完成）→ **用户明确批准中文源正文（当前 Gate）** → 英文专业本地化与双语内容 QA → ZH/EN SEO/GEO → 视觉 → 工程 → 双语浏览器与移动端 QA → 按已批准授权的发布流程。
+- [中文 V1.2 原候选](./01_Article_ZH_V1.2_CANDIDATE.md)（包含当时的“待批准”说明，**历史状态**）
+- [中文 V1.1 历史稿](./01_Article_ZH_V1.1_DRAFT.md)
+- [Evidence Pack｜八项来源、事实白名单与二审纠偏](./02_Evidence_Pack.md)
+- [Self Review](./03_Self_Review.md)
+- [独立二审原始意见](./04_Independent_Review_2nd.md)
+- [ChatGPT V1.2 逐项裁决](./05_ChatGPT_Adjudication_V1.2.md)
 
-此工作区不是官网文章路由，不占用生产 slug，不包含批准正文指纹或工作台 job ID。禁止据此将稿件标记为线上文章。
+## 关键边界
+
+- 加拿大预算案提出**拟议修法**；配套条例属于**草案**，不称已生效新禁令。
+- 加拿大拟议三工作日赎回义务有 §15(2) 的特定流动性不足例外；不等于最终跨境收款账户三天入账。
+- Circle 条款只按已核版本和适用法域解释；冻结不等于撤回、追回或自动没收。
+- 不引用未经批准的 YiPex 自有牌照、实际托管安排、冻结能力或收益/到账承诺。官网 D-074 仍为 USDC-only。
+- 本篇无真实 CRM/Search Volume 证明的关键词量级或客户需求强度；不得用编辑推断伪装第一方增长数据。
+- 官网现有 `blog` Insights 类别隐藏，工程端应先预览并确认网站归档/导航/双语索引影响；本工作区不占用线上 URL，不等于已部署。
+
+## 下一步
+
+工程接力按 `12_Engineering_Handoff.md` 做网站真实代码与双语预览/测试。法律/合规终审及生产发布条件满足前不得把本篇标记 LIVE。下一轮如正式部署，按 SYNC_PROTOCOL 记录 website 源码 SHA、真实部署时间、线上验证结果与回滚。
