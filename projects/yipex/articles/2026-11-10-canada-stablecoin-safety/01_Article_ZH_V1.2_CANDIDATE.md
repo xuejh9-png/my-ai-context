@@ -1,4 +1,4 @@
-# 银行发稳定币，为什么还要先“分家”？加拿大新规背后的资金安全问题
+# 银行发稳定币，为什么还要专门设个子公司？加拿大拟议新规背后的资金安全问题
 
 > 中文修订候选稿 V1.2｜2026-11-10｜SECOND_REVIEW_ADJUDICATED / USER_APPROVAL_PENDING / NOT_APPROVED。文内编号对应本工作区 Evidence Pack；不是正式发布版本。
 
