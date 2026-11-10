@@ -56,3 +56,30 @@
 - **日期筛选按 UTC 解析**：用东八区边界会把 7 月 31 日 16:00–24:00 的记录并进 8 月，多算 `$3,426,485.66`。正确写法是 UTC 零点毫秒 `1785542400000`（8/1）与 `1788220800000`（9/1）。所有日期边界一律按 UTC。
 - **同环比 + 迷你趋势线接口不开放**：`compare` / `comparison` / `compare_type` / `comparison_field` / `trend` / `trend_field` / `sparkline` / `show_trend` 以及在指标卡上加 `group_by` 全部被服务端白名单拒绝；`viewModel.rules.statistics` 只认 `formatInfo/description/customFontSizes`。全库 6 个看板都没有 `comparison_data` 可复制。箭头、涨跌色、曲线只能在飞书网页端的指标卡设置里打开。
 - 对账：`v14_verification_v2.json`，kpi2 / kpi3 / 折线 14 个月 / 销售排名 4 人全部 PASS。
+
+## 追加（17:5x）：底部新增 3 个组件
+
+| 位置 | 组件 | 类型 | 与参考图的差异 |
+| --- | --- | --- | --- |
+| 0,34 24×14 | 月度入网进度 · 按状态 | column（月 × 入网情况） | 原图「商机 vs 赢单」双色；同表做不出两条件双系列，改为按月拆状态，已入网=赢单 |
+| 24,34 24×14 | 月度入网客户数 · 已入网 | line | 原图「线索+入网」双线；线索缺建档日期，只能单线 |
+| 0,48 48×14 | 客户交易额 · 月度对比 | pivotTable（客户 × 月） | 原图降幅%排名；看板无计算字段，改为客户×月对照表 |
+
+看板现共 9 个组件，总高 62，上方 6 个组件坐标未动。
+
+### 源表变更（唯一一处，可一键回滚）
+
+`入网进度` 新增只读公式字段 `月 = TEXT([日期],"YYYY-MM")`（`fld2TNuhmf`），与 `流水表.月` 同写法。没有它飞书看板无法按月分桶。
+
+另试建 `拜访表 副本.创建时间`（CreatedTime）后**已删除**：649/653 条集中在 2026-09，是复制时间不是业务建档时间，不能当线索日期。
+
+### 新增平台约束
+
+- 日期字段不能按月分桶（granularity / date_granularity / date_format / unit 全被丢弃），只有 `pivotTable` 的 `DATE_YEAR_MONTH` 或源表 `月` 公式字段可以。
+- 双维柱/条图 + 日期区间筛选会 `empty chart data`；第一维为 `enumerated` 且带 `sort.value` 时必踩。换维度顺序或改 `integrated` 可解。
+- 多值 `is` 仍只吃第一个值，两月对比只能靠日期区间。
+- 普通图表没有 `limit_size`（只有 ranking），双维图做不出 Top N。
+
+### 对账
+
+`v14_verification_v3.json`：①21 组、②8 个月、③34 客户×2 月，与独立源查询逐项一致。
