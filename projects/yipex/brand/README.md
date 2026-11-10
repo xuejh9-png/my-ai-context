@@ -10,7 +10,7 @@
 | 文件 | 用途 |
 | --- | --- |
 | [品牌视觉规范](YIPEX_BRAND_GUIDELINES_V1.0.md) | 官方标志、色彩、字体、排版、视觉元素和应用原则 |
-| [2026-11-10 官网工程版 VI](https://github.com/xuejh9-png/yipex-website/blob/main/docs/brand/YiPex_VI_Brand_Guidelines_V1.0.md) | 最新 52 页手册的可执行要点、报价单深色页眉的当前批准范围 |
+| [2026-11-10 官网工程版 VI](https://github.com/xuejh9-png/yipex-website/blob/main/docs/brand/YiPex_VI_Brand_Guidelines_V1.0.md) | 最新 52 页手册的标志、色彩、字体与视觉应用要点 |
 | [官网视觉资产索引](YIPEX_VISUAL_ASSET_INDEX_V1.0.md) | 标志、截图、摄影、图示与网页组件的来源路径 |
 | [素材制作与复用指引](YIPEX_AI_VISUAL_REUSE_V1.0.md) | 内容、设计及 AI 协作时的选材、适配和验收 |
 | [机器可读资产目录](YIPEX_WEBSITE_ASSETS_V1.0.json) | 61 条去重的官网资产路径，便于检索或程序读取 |
@@ -36,4 +36,4 @@ V1.1 修订聚焦**对同事可读的专业表述**与**字体一致性**：目�
 
 ## 2026-11-10 来源更新
 
-负责人提供新的《YiPex VI Brand Guidelines V1.0》（2026.11，52 页）。本目录的[品牌视觉规范](YIPEX_BRAND_GUIDELINES_V1.0.md#09-视觉识别系统-v10-52-页补充--2026-11-10)已补充新手册的 Logo 安全空间、最小尺寸、色彩与报价应用规则；[官网仓库工程版](https://github.com/xuejh9-png/yipex-website/blob/main/docs/brand/YiPex_VI_Brand_Guidelines_V1.0.md)也已同步。**本次 GitHub 上传的是规范 Markdown，原版 52 页 PDF 尚未上传**，留作后续二进制归档。此处不将 2026-11-03 的共享包 V1.1 与 2026-11-10 的视觉识别手册 V1.0 合并成同一版本。
+负责人提供新的《YiPex VI Brand Guidelines V1.0》（2026.11，52 页）。本目录的[品牌视觉规范](YIPEX_BRAND_GUIDELINES_V1.0.md#09-视觉识别系统-v10-52-页补充--2026-11-10)已补充新手册的 Logo 安全空间、最小尺寸、色彩与视觉应用规则；[官网仓库工程版](https://github.com/xuejh9-png/yipex-website/blob/main/docs/brand/YiPex_VI_Brand_Guidelines_V1.0.md)也已同步。**本次 GitHub 上传的是规范 Markdown，原版 52 页 PDF 尚未上传**，留作后续二进制归档。此处不将 2026-11-03 的共享包 V1.1 与 2026-11-10 的视觉识别手册 V1.0 合并成同一版本。
