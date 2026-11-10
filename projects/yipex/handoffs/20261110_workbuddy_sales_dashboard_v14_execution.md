@@ -48,3 +48,11 @@
 - 回滚：按 `deleted_v14_*.json` 重建 11 个旧组件并恢复 `pre_v14_blkSiv4zVPlKnFoY.json` 的坐标；飞书备份看板 `blkdZwuMCBKbbqMq` / `blkdfTScP9JIgGos` 未动。
 - 未验证：角色 UAT、网页渲染目检（Chrome 未授予自动化权限）、移动端、悬浮明细。
 - 安全：截图与含客户/金额的原始数据未进 Git；本文只写聚合数字。
+
+## 追加（17:3x）：交易量改折线 + 环比
+
+- 「月度交易量趋势 · 成功流水」由柱状重建为**折线**（新块 `chtcn6vdjpmgt41hsC78C5UNC4f`），坐标 `0,6 48×14` 不变，14 个月数值与源查询逐月一致。
+- 「月度交易量 · 2026-08」筛选由 `月=2026-08` 改为**日期区间**（为网页端同环比备好日期字段），金额仍 `$29,138,086.50`；描述改为 `环比 ▼29.7%`，入网卡为 `环比 持平`。
+- **日期筛选按 UTC 解析**：用东八区边界会把 7 月 31 日 16:00–24:00 的记录并进 8 月，多算 `$3,426,485.66`。正确写法是 UTC 零点毫秒 `1785542400000`（8/1）与 `1788220800000`（9/1）。所有日期边界一律按 UTC。
+- **同环比 + 迷你趋势线接口不开放**：`compare` / `comparison` / `compare_type` / `comparison_field` / `trend` / `trend_field` / `sparkline` / `show_trend` 以及在指标卡上加 `group_by` 全部被服务端白名单拒绝；`viewModel.rules.statistics` 只认 `formatInfo/description/customFontSizes`。全库 6 个看板都没有 `comparison_data` 可复制。箭头、涨跌色、曲线只能在飞书网页端的指标卡设置里打开。
+- 对账：`v14_verification_v2.json`，kpi2 / kpi3 / 折线 14 个月 / 销售排名 4 人全部 PASS。
