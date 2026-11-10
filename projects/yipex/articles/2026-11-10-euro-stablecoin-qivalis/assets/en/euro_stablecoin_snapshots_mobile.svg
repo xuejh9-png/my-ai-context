@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="980" viewBox="0 0 640 980" role="img" aria-labelledby="title desc"><title id="title">Supply records ≠ business payments</title><desc id="desc">Two media-reported figures reflect different snapshots</desc><rect width="640" height="980" fill="#FAFCF8"/><rect x="22" y="24" width="596" height="932" rx="26" fill="#F1F7EC" stroke="#DFE8D9"/>
+ <circle cx="542" cy="90" r="46" fill="#8FD629" opacity=".18"/>
+ <text x="48" y="88" font-size="17" font-weight="650" text-anchor="start" fill="#2E7A1B" font-family="Inter, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif">EURO STABLECOINS / MARKET SNAPSHOTS</text>
+ <text x="48" y="145" font-size="29" font-weight="710" text-anchor="start" fill="#17271C" font-family="Inter, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif">Supply records ≠ business payments</text>
+ <text x="48" y="186" font-size="18" font-weight="400" text-anchor="start" fill="#4C5C4C" font-family="Inter, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif">Two media-reported figures reflect different snapshots</text>
+ <rect x="48" y="229" width="544" height="243" rx="22" fill="#FFFFFF" stroke="#DFE8D9"/>
+ <rect x="48" y="506" width="544" height="243" rx="22" fill="#FFFFFF" stroke="#DFE8D9"/>
+ <rect x="48" y="229" width="9" height="243" rx="5" fill="#8FD629"/>
+ <rect x="48" y="506" width="9" height="243" rx="5" fill="#2E7A1B"/>
+ <text x="76" y="278" font-size="20" font-weight="550" text-anchor="start" fill="#4C5C4C" font-family="Inter, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif">Record snapshot cited in reports</text>
+ <text x="76" y="359" font-size="70" font-weight="730" text-anchor="start" fill="#173528" font-family="Inter, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif">€751M</text>
+ <text x="76" y="405" font-size="22" font-weight="620" text-anchor="start" fill="#2E7A1B" font-family="Inter, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif">Top two tokens: approx. 83%</text>
+ <text x="76" y="443" font-size="18" font-weight="400" text-anchor="start" fill="#637360" font-family="Inter, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif">PANews · Reported 10 Nov</text>
+ <text x="76" y="555" font-size="19" font-weight="550" text-anchor="start" fill="#4C5C4C" font-family="Inter, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif">Later snapshot in same report</text>
+ <text x="76" y="638" font-size="68" font-weight="730" text-anchor="start" fill="#173528" font-family="Inter, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif">€798.7M</text>
+ <text x="76" y="679" font-size="22" font-weight="620" text-anchor="start" fill="#2E7A1B" font-family="Inter, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif">Top two tokens: approx. 79%</text>
+ <text x="76" y="717" font-size="18" font-weight="400" text-anchor="start" fill="#637360" font-family="Inter, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif">Crypto Briefing · 9 Nov snapshot</text>
+ <text x="52" y="804" font-size="18" font-weight="650" text-anchor="start" fill="#173528" font-family="Inter, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif">Do not turn snapshots into an audited time series</text>
+ <text x="52" y="840" font-size="17" font-weight="400" text-anchor="start" fill="#637360" font-family="Inter, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif">Supply, executable liquidity and payment volume differ</text>
+ <text x="52" y="920" font-size="16" font-weight="400" text-anchor="start" fill="#637360" font-family="Inter, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif">Sources: PANews / Crypto Briefing · 9–10 Nov 2026</text></svg>
