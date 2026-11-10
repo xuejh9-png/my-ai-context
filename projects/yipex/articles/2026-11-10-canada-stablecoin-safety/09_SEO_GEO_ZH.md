@@ -19,6 +19,7 @@
 - H2/H3：保持 Approved ZH 的 7 节结构，不为关键词密度重排。
 - Canonical / hreflang：待实现时按真实存在的 ZH/EN URL 相互映射；禁止将一语种 canonical 指向另一语种。
 - FAQ Schema：**当前不生成**。原批准正文无独立可见 FAQ 区块，不能凭元数据造新答复；将来添加须先批准正文及 visible FAQ。
+- OG 图片：使用 13_Cover_Asset_Manifest.md 指定的 Matthew Henry 多伦多金融区摄影，完成下载及裁切后作为对应中文文章 og:image；当前实际图片路径、尺寸和线上 URL 未验证，**不得先写假 URL**。
 - 其他 Schema：Article/BlogPosting 仅在真实页面有作者、发布日期、图片等实值且符合站点现有规范时生成，不虚构字段。
 - 引用：正文 [1]–[8] 保留原始链接，需确保最终页面可访问，引用语义与日期一致。
 - 内链：只链接实际存在且与本篇相关的合规、风险、支付流程页面；未核实 URL 不得硬填。
