@@ -22,7 +22,7 @@ YiPex 官网以暖白与淡绿为基础，配合深墨绿模块与亮绿色标�
 | 反白字标 | [logo-white.svg](https://github.com/xuejh9-png/yipex-website/blob/main/public/assets/logo-white.svg) | 字形全白 `#FFFFFF`，用于深色背景 |
 | Y 图标 | [favicon.svg](https://github.com/xuejh9-png/yipex-website/blob/main/public/assets/favicon.svg) | `64×64`，用作官网 Favicon 与相近的小尺寸品牌识别 |
 
-使用时应直接调用现有原始 SVG，保留字形、颜色、比例和必要留白；通过实际尺寸检查小图可读性。当前尚未形成经跨媒介实测的品牌标志最小尺寸和安全留白数值。
+使用时应直接调用现有官方原始 SVG，保留字形、颜色、比例和必要留白。**2026-11-10 收录的 52 页《YiPex Brand Guidelines V1.0》进一步规定：完整字标最小宽度 120 CSS px；Y 图标最小宽度 24 CSS px；Logo 四周最小安全空间为实际字标高度 H 的 0.5H。**不同终端与实际印刷的最终可读性仍需按具体介质核验。
 
 ## 03 色彩系统
 
@@ -110,3 +110,17 @@ font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI",
 完整视觉源路径见 [资产索引](YIPEX_VISUAL_ASSET_INDEX_V1.0.md) 与 [机器目录](YIPEX_WEBSITE_ASSETS_V1.0.json)。使用新渠道时，可按 [素材制作与复用指引](YIPEX_AI_VISUAL_REUSE_V1.0.md) 查找素材并记录发布审核。
 
 **资料范围：** 当前官网及 GitHub 源码，不包含历史 Deck 或内容工作台作为视觉基准。PDF/Word 分享版 V1.1 的字体示例采用真实官网截图；跨渠道、印刷与全部图片版权核验需在实际使用场景完成。本次没有修改官网源码或生产部署。
+
+
+## 09 视觉识别系统 V1.0（52 页）补充 · 2026-11-10
+
+**来源与版本边界：** 负责人于 2026-11-10 提供《YiPex VI Brand Guidelines V1.0》（封面版本 V1.0，2026.11，52 页），该文件与 2026-11-03 已整理的**素材共享包 V1.1**是两种不同交付物；不能因版本号倒序就默认为互相替代。原版 PDF SHA-256：`840aa27bda11d8dcc8bfa81c2290ff581ad10203b00fb4fa939d82deb9080feb`。**GitHub 当前仅存结构化文字规范，原始 52 页 PDF 二进制文件尚未上传**，不得称其已在库。
+
+- **Logo（原手册第 5–9 页）：** 浅底标准字标为绿 Y + 黑字标；深底必须使用现有 [logo-white.svg](https://github.com/xuejh9-png/yipex-website/blob/main/public/assets/logo-white.svg) 官方全白反白版。禁重绘、禁拉伸、禁用普通文字替代。
+- **色彩（第 10–12 页）：** 亮绿 `#8FD629`、品牌深底 Brand Night `#0D2119`、行动 `#357E22`、深绿文字 `#173528`、暖白 `#FAFCF8`、淡绿 `#F1F7EC` / `#E5F0DD`、字标黑 `#231F20`。亮绿在白底小字静态对比度仅约 1.78:1，不用于正文；深底需要高对比字色。
+- **字体系（第 13–14 页）：** 英文 Inter 优先，中文系统 PingFang SC 优先，沿用现有官网 CSS 字体栈。Display 48–64、Section 30–45、Body 14–16、Label 10–12 是跨媒介示意层级，不强行套用 A4 报价单。
+- **辅助图形（第 15–17 页）：** 路径、轨道、节点/汇合；画面一般只选一种主视觉语法，动态装饰不冒充真实资金流或事实。
+- **报价单（第 43–44 页）：** 服务项目、费率/单价、适用条件是主体。单项与多项服务保持列对齐与稳定留白；视觉范例不构成定价依据。
+- **本次已批准的例外应用：** 当前报价单顶部 Logo + `PRICING PROPOSAL` 这一条页眉用 `#0D2119`，其余页面仍保持原来的白底、数字颜色/字号、表格结构与业务计算。这是负责人 2026-11-10 的**特定界面要求**，并非修改全站或全部商务文件的默认配色。
+
+**工程消费入口：** [官网仓库中的 VI V1.0 工程版](https://github.com/xuejh9-png/yipex-website/blob/main/docs/brand/YiPex_VI_Brand_Guidelines_V1.0.md)。此页保留品牌资产事实源，工程版保留针对报价单等实现任务的硬约束；如有冲突，以当前负责人明确要求与官方标志源文件为先，不自动合并规则。
