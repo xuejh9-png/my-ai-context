@@ -6,7 +6,7 @@
 
 | 日期 | 选题 | 状态 | 入口 |
 | --- | --- | --- | --- |
-| 2026-11-10 | 银行发稳定币，为什么还要先“分家”？加拿大新规背后的资金安全问题 | `SELF_REVIEWED / INDEPENDENT_REVIEW_PENDING / NOT_APPROVED / NOT_DEPLOYED` | [加拿大稳定币监管与资金安全](./2026-11-10-canada-stablecoin-safety/README.md) |
+| 2026-11-10 | 银行发稳定币，为什么还要先“分家”？加拿大新规背后的资金安全问题 | `INDEPENDENT_REVIEWED / REVISION_REQUIRED / NOT_APPROVED / NOT_DEPLOYED` | [加拿大稳定币监管与资金安全](./2026-11-10-canada-stablecoin-safety/README.md) |
 
 ## 统一边界
 
