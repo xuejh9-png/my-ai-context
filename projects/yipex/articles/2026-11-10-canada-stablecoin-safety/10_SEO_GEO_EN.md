@@ -16,6 +16,7 @@ Source: 07_Approved_Article_EN.md. This package does not authorize rewriting the
 - Headings: preserve the seven approved English sections; no machine-translated headings or artificial keyword repetition.
 - Canonical / hreflang: self-canonical per actual language route, reciprocal ZH/EN alternates only once both real pages exist.
 - FAQ schema: none. The approved article has no dedicated visible FAQ section; structured answers must not be fabricated.
+- OG image: share the text-free Matthew Henry Toronto Financial District cover specified in 13_Cover_Asset_Manifest.md, with English alt and correctly cropped OG dimensions. Do not claim a live URL before upload and verification.
 - Article schema: only verified author/date/page fields from real deployment, no mock publication date.
 - Internal links: only verified live English-language relevant pages; avoid mismatched ZH links.
 - CTA suggestion: **Discuss a payment solution for your trade flow**. Match the existing site contact/form path; no promise of licensing, guaranteed safety, instant payout or exchange rates.
