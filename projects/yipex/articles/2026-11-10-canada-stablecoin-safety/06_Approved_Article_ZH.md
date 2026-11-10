@@ -1,8 +1,7 @@
 # 银行发稳定币，为什么还要专门设个子公司？加拿大拟议新规背后的资金安全问题
 
-> 内容负责人已于 2026-11-10 明确批准中文正文 V1.2；本文件冻结原正文与引用编号，未改变论证与事实。状态：`EDITORIAL_APPROVED_ZH / LEGAL_REVIEW_NOT_CONFIRMED / NOT_DEPLOYED`。源文件 blob SHA：`d1445493e11212ec250a964d5b574416ada0a096`。
+> 2026-11-10 内容负责人已批准 V1.2 中文源正文。此文件仅更新流程状态，不改正文事实、论证和引文。状态：EDITORIAL_APPROVED_ZH / LEGAL_REVIEW_NOT_CONFIRMED / NOT_DEPLOYED。源文件 blob SHA：d1445493e11212ec250a964d5b574416ada0a096。
 
-> 中文修订候选稿 V1.2｜2026-11-10｜SECOND_REVIEW_ADJUDICATED / USER_APPROVAL_PENDING / NOT_APPROVED。文内编号对应本工作区 Evidence Pack；不是正式发布版本。
 
 2026 年 11 月，加拿大政府提出一项颇有意思的安排：受联邦监管的银行等金融机构如果要发行稳定币，拟不能再由金融机构直接发行，而应通过受《稳定币法》监管的非金融机构子公司进行。[1]
 
