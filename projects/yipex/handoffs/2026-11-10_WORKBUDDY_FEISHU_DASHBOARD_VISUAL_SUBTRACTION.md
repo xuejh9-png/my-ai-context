@@ -18,10 +18,12 @@
 
 「拜访表 副本」`tbliodBfvdYmAtoJ` 的「销售漏斗看板」视图 `vewmEa1WLB`，分组字段 `CRM阶段`：Lead/MQL 紫、SQL/无效线索 橙、商机 青、成交/回流 蓝。未自造色板。
 
-## 两个必须知道的平台约束
+## 三个必须知道的平台约束
 
 1. **`text` 块高度写入后被放大 4 倍**：提交 `h=3` 回读 `12`，提交 `h=4` 回读 `16`。这是删掉页内标题的直接原因——留着会白占一整行。
-2. **飞书没有图表配色 API**：`viewModel.rules.theme` 只对 `statistics` 生效；漏斗与条形图仍用系统派发色，无法强制对齐阶段色。
+2. **图表配色只能整套换色板，不能逐段指定**。真实字段是 `viewModel.rules.<type>.colorTheme`（funnel）与 `viewModel.rules.theme.colorTheme`（column/combo/bar/line），值是色板 ID，`rainbowColorSeries@v2` 与 `dashboardEnergeticColorSeries@v2` 实测均生效。按阶段逐段指定会被服务端 schema 拒绝：`seriesRules.<分组值>`、`funnel.colorVisualMap`、`seriesRules.baseSeries.color` 一律返回 `Unrecognized key(s) in object`。
+3. **清除颜色字段必须传 `null`**：传空串会留下 `""`，传一个不含该键的对象因深合并无法删除，只有 `null` 能让键真正消失。
+4. **图表颜色由负责人本人在网页端维护，执行方不得写入任何颜色字段。** 本轮曾为验证通道临时写入色板，已全部用 `null` 清除并逐块比对零差异。
 
 ## 验证
 
