@@ -16,8 +16,9 @@
 3. [双语 Content QA 与术语表](./08_Bilingual_Content_QA_and_Glossary.md)
 4. [中文 SEO/GEO](./09_SEO_GEO_ZH.md)
 5. [英文 SEO/GEO](./10_SEO_GEO_EN.md)
-6. [视觉需求 Gate：本篇不新增图片](./11_Visual_Routing_Decision.md)
-7. [网站实施/预览工程交接](./12_Engineering_Handoff.md)
+6. [视觉需求 Gate：一张封面，正文不加无必要装饰图](./11_Visual_Routing_Decision.md)
+7. [摄影封面来源、版权与执行规格](./13_Cover_Asset_Manifest.md)
+8. [网站实施/预览工程交接](./12_Engineering_Handoff.md)
 
 ## 历史审稿与证据（只读保留）
 
@@ -35,7 +36,7 @@
 - Circle 条款只按已核版本和适用法域解释；冻结不等于撤回、追回或自动没收。
 - 不引用未经批准的 YiPex 自有牌照、实际托管安排、冻结能力或收益/到账承诺。官网 D-074 仍为 USDC-only。
 - 本篇无真实 CRM/Search Volume 证明的关键词量级或客户需求强度；不得用编辑推断伪装第一方增长数据。
-- 官网现有 `blog` Insights 类别隐藏，工程端应先预览并确认网站归档/导航/双语索引影响；本工作区不占用线上 URL，不等于已部署。
+- 官网现有 `blog` Insights 类别隐藏，封面已选定 Toronto Financial District 摄影（原图还未下载或完成裁切）；工程端应先预览并确认网站归档/导航/双语索引影响；本工作区不占用线上 URL，不等于已部署。
 
 ## 下一步
 
