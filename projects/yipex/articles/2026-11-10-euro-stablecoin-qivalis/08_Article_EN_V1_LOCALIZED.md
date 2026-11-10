@@ -1,7 +1,7 @@
 > Internal editorial status: EN V1 localized against the revised Chinese V1.1 / CONTENT_PARITY_REVIEWED / FINAL_EDITORIAL_APPROVAL_PENDING / NOT_DEPLOYED. Remove this line before publication.
 > Evidence cutoff: 10 November 2026.
 
-# Euro Stablecoins Hit New Highs as 37 European Banks Join Forces. Is Cross-Border Payments at a Turning Point?
+# Euro Stablecoins Hit New Highs as 37 European Banks Join Forces. Are Cross-Border Payments at a Turning Point?
 
 Two developments have brought Europe's euro-denominated stablecoin market back into focus. They point to progress, but they do not yet establish that paying an overseas supplier has become easier.
 
@@ -29,7 +29,7 @@ A supply record is therefore a sign of market development, not proof of a surge 
 
 The consortium's ambitions go beyond issuing another euro-denominated token. They reflect an attempt to connect the euro to new forms of issuance, distribution and settlement infrastructure.
 
-Qivalis describes a planned fully reserved, euro-denominated e-money token. Its intended business-to-business-to-everyone (B2B2X) distribution model would reach different users through eligible banks, exchanges, payment service providers and market infrastructure participants.[4]
+Qivalis describes a planned fully reserved, euro-denominated e-money token. Its intended B2B2X distribution model would reach different users through eligible banks, exchanges, payment service providers and market infrastructure participants.[4]
 
 That is not the same as 37 banks each issuing their own stablecoin. Qivalis is the prospective issuer; the consortium members are supporters and potential ecosystem participants. Which member banks will offer a customer-facing service, on what timetable and in which jurisdictions remains to be demonstrated.
 
