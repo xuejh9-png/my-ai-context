@@ -41,11 +41,13 @@ V1.1 修订聚焦**对同事可读的专业表述**与**字体一致性**：目�
 
 ## 2026-11-11 · X 深色头像与背景图（负责人批准）
 
-本次负责人提供并明确认可两个 X 渠道资产，作为已有 VI 的**深色应用示例**，不修改主 Logo 母版和现有 52 页 VI 版本：
+本轮正式确认两张 X 渠道深色视觉资产。**以下是能直接打开图片的链接，而不是 SHA-256 文字索引**：
 
-- **X 深色背景 / Banner**：`YiPex_X_Banner_Dark_2048x682.png`（2048×682），深色流线+光点+右侧英文定位；SHA-256 `60213da6e41e1df5b42512e5bed39d15b30ad969099770ff18a63aff60a3e7c2`。
-- **X 深色头像 / Avatar**：`YiPex_X_Avatar_Dark_1254x1254.png`（1254×1254），荧绿 Y + 暗绿背景；SHA-256 `237fb324ebd9912056a0edb1c923191dc4dc051a2b06c6d3f9f571477a80d779`。
+- [X 深色背景 PNG（2048 × 682）](https://drive.google.com/file/d/1aOWTteoReQ9Rv2otaxl0Q1fy-prB45cx/view?usp=drivesdk)
+- [X 深色头像 PNG（1254 × 1254）](https://drive.google.com/file/d/1nSuF1B7kUAJ-0QtEhpe3t8mWeTaqRaaR/view?usp=drivesdk)
+- [两张原图已嵌入的 VI 补充 PDF](https://drive.google.com/file/d/1W8SDATNSLyJfTKdvo40L_gpsTMJcepgN/view?usp=drivesdk)
+- [原始图片和补充 PDF 的云端文件夹](https://drive.google.com/drive/folders/1PatEV9gwSX5TEKXvjvJQo8Kq9Q1iZxe8)
 
-[官网仓库的 VI 应用登记与使用规则](https://github.com/xuejh9-png/yipex-website/blob/main/docs/brand/YiPex_X_Dark_Social_Assets_20261111.md) 已更新。
+[官网仓库的 X 深色社媒素材正式登记](https://github.com/xuejh9-png/yipex-website/blob/main/docs/brand/YiPex_X_Dark_Social_Assets_20261111.md) 记录批准范围、原始 PNG 文件大小、图像用途和可校验指纹。
 
-**同步状态**：文档已同步至 GitHub；原始 PNG 由本次会话生成的无损原样素材 ZIP 交付，**尚未实际提交至 GitHub**，禁止把文档登记误认为二进制已入库。待可访问素材 ZIP 的执行者将原始 PNG 写入 `yipex-website/docs/brand/assets/social/x/` 后，必须核验 SHA-256 并回填二进制入库状态。
+**验证状态（2026-11-11）**：两张真实 PNG 已存入当前连接的 Google Drive 且回读验证文件大小、MIME；两页 VI 补充 PDF 同样已上传。三份文件当前为私有，尚未分享给其他同事。GitHub 中已更新 VI 引用和登记，但图片二进制尚未进入 GitHub 仓库（当前连接器无法直接上传本会话原始 PNG 字节）。不要把「有图片链接」写成「已把二进制存入 GitHub」。主 VI/Logo 规范未被替换，官网未发布。
