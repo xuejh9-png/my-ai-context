@@ -37,3 +37,15 @@ V1.1 修订聚焦**对同事可读的专业表述**与**字体一致性**：目�
 ## 2026-11-10 来源更新
 
 负责人提供新的《YiPex VI Brand Guidelines V1.0》（2026.11，52 页）。本目录的[品牌视觉规范](YIPEX_BRAND_GUIDELINES_V1.0.md#09-视觉识别系统-v10-52-页补充--2026-11-10)已补充新手册的 Logo 安全空间、最小尺寸、色彩与视觉应用规则；[官网仓库工程版](https://github.com/xuejh9-png/yipex-website/blob/main/docs/brand/YiPex_VI_Brand_Guidelines_V1.0.md)也已同步。**本次 GitHub 上传的是规范 Markdown，原版 52 页 PDF 尚未上传**，留作后续二进制归档。此处不将 2026-11-03 的共享包 V1.1 与 2026-11-10 的视觉识别手册 V1.0 合并成同一版本。
+
+
+## 2026-11-11 · X 深色头像与背景图（负责人批准）
+
+本次负责人提供并明确认可两个 X 渠道资产，作为已有 VI 的**深色应用示例**，不修改主 Logo 母版和现有 52 页 VI 版本：
+
+- **X 深色背景 / Banner**：`YiPex_X_Banner_Dark_2048x682.png`（2048×682），深色流线+光点+右侧英文定位；SHA-256 `60213da6e41e1df5b42512e5bed39d15b30ad969099770ff18a63aff60a3e7c2`。
+- **X 深色头像 / Avatar**：`YiPex_X_Avatar_Dark_1254x1254.png`（1254×1254），荧绿 Y + 暗绿背景；SHA-256 `237fb324ebd9912056a0edb1c923191dc4dc051a2b06c6d3f9f571477a80d779`。
+
+[官网仓库的 VI 应用登记与使用规则](https://github.com/xuejh9-png/yipex-website/blob/main/docs/brand/YiPex_X_Dark_Social_Assets_20261111.md) 已更新。
+
+**同步状态**：文档已同步至 GitHub；原始 PNG 由本次会话生成的无损原样素材 ZIP 交付，**尚未实际提交至 GitHub**，禁止把文档登记误认为二进制已入库。待可访问素材 ZIP 的执行者将原始 PNG 写入 `yipex-website/docs/brand/assets/social/x/` 后，必须核验 SHA-256 并回填二进制入库状态。
