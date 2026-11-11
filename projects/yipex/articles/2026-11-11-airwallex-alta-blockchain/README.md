@@ -40,3 +40,12 @@
 4. 仅在所有发布包和素材 Gate 通过后移交工程，并执行 ZH/EN desktop + 360/375/390/414px mobile QA。正式发布依照现有授权机制。
 
 **注意：中文正文审批 ≠ 官网发布审批。**
+
+## 2026-11-11 上线记录（WorkBuddy）
+
+- 状态更新：**DEPLOYED_ZH_EN** —— 中英双语页面已上线 yipex.tech，线上实测 200。
+- 中文路由：`https://yipex.tech/zh/resources/blog/airwallex-ceo-alta-blockchain/`
+- 英文路由：`https://yipex.tech/resources/blog/airwallex-ceo-alta-blockchain/`
+- 代码提交：`yipex-website@dad1203`（功能 `f9f81e5`）；交接：`projects/yipex/handoffs/20261111_workbuddy_three_insights_live.md`
+- 正文：构建产物与已批准 Markdown 逐块比对全等；元数据、hreflang、BlogPosting、来源锚点均通过。
+- 偏差：本篇无独立 SEO 包，标题用已批准标题、描述按导语组织；封面建筑可见招牌字 `KOHINOOR SQUARE`（06 号文件写「无内嵌文字」，与实际不符）。

@@ -34,3 +34,11 @@
 - 本目录只用于编辑、核验与交接；提交 GitHub 不代表公司认可事实、批准正文或授权官网发布。
 - 官网对外口径仅 USDC（依据 `DECISIONS.md` D-074）；本稿 `USDC` 1 处、禁用资产/品牌词 0 处，合规底盘干净。
 - 未核对项：Visa Onchain Analytics Dashboard 原始数据页（`$694B` 采用新闻稿转述口径）。
+
+## 2026-11-11 上线记录（WorkBuddy）
+
+- 状态更新：**DEPLOYED_ZH_EN** —— 中英双语页面已上线 yipex.tech，线上实测 200。
+- 中文路由：`https://yipex.tech/zh/resources/blog/aave-morpho-onchain-credit-committed-liquidity/`
+- 英文路由：`https://yipex.tech/resources/blog/aave-morpho-onchain-credit-committed-liquidity/`
+- 代码提交：`yipex-website@dad1203`（功能 `f9f81e5`）；交接：`projects/yipex/handoffs/20261111_workbuddy_three_insights_live.md`
+- 正文：构建产物与已批准 Markdown 逐块比对全等；元数据、hreflang、BlogPosting、来源锚点均通过。

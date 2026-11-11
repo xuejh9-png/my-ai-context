@@ -32,3 +32,12 @@
 **未完成（不可绕过）**：取得原始无水印图片文件并完成 16:9 / mobile 裁切与视觉 QA；网站工程实现；ZH/EN 真实 Browser QA + 360/375/390/414px Mobile QA；最终发布和线上验证。新的 Jo Lin 原始图片 CDN 链接已经确认，但当前环境图片下载仍失败，所以状态为 `COVER_SELECTION_USER_APPROVED / BINARY_PENDING`，不能升格为 `APPROVED_PRODUCTION_ASSET`。
 
 当前不是“已上线”。不要改动已批准中文正文，也不要把搜图缩略图当成正式封面文件。下一个有素材下载/网站环境访问能力的执行者必须使用当前指定的 Jo Lin 图片完成文件获取、裁切和视觉 QA，再进入工程实现；禁止使用已被替换的建筑图。
+
+## 2026-11-11 上线记录（WorkBuddy）
+
+- 状态更新：**DEPLOYED_ZH_EN** —— 中英双语页面已上线 yipex.tech，线上实测 200。
+- 中文路由：`https://yipex.tech/zh/resources/blog/ai-code-trust-stablecoin-payment-moats/`
+- 英文路由：`https://yipex.tech/resources/blog/ai-code-trust-stablecoin-payment-moats/`
+- 代码提交：`yipex-website@dad1203`（功能 `f9f81e5`）；交接：`projects/yipex/handoffs/20261111_workbuddy_three_insights_live.md`
+- 正文：构建产物与已批准 Markdown 逐块比对全等；元数据、hreflang、BlogPosting、来源锚点均通过。
+- 偏差：CTA 正文沿用已批准编辑说明；封面屏幕含第三方图形标识（11 号文件已标注）。
