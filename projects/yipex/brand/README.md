@@ -37,3 +37,17 @@ V1.1 修订聚焦**对同事可读的专业表述**与**字体一致性**：目�
 ## 2026-11-10 来源更新
 
 负责人提供新的《YiPex VI Brand Guidelines V1.0》（2026.11，52 页）。本目录的[品牌视觉规范](YIPEX_BRAND_GUIDELINES_V1.0.md#09-视觉识别系统-v10-52-页补充--2026-11-10)已补充新手册的 Logo 安全空间、最小尺寸、色彩与视觉应用规则；[官网仓库工程版](https://github.com/xuejh9-png/yipex-website/blob/main/docs/brand/YiPex_VI_Brand_Guidelines_V1.0.md)也已同步。**本次 GitHub 上传的是规范 Markdown，原版 52 页 PDF 尚未上传**，留作后续二进制归档。此处不将 2026-11-03 的共享包 V1.1 与 2026-11-10 的视觉识别手册 V1.0 合并成同一版本。
+
+
+## 2026-11-11 · X 深色头像与背景图（负责人批准）
+
+本轮正式确认两张 X 渠道深色视觉资产。**以下是能直接打开图片的链接，而不是 SHA-256 文字索引**：
+
+- [X 深色背景 PNG（2048 × 682）](https://drive.google.com/file/d/1aOWTteoReQ9Rv2otaxl0Q1fy-prB45cx/view?usp=drivesdk)
+- [X 深色头像 PNG（1254 × 1254）](https://drive.google.com/file/d/1nSuF1B7kUAJ-0QtEhpe3t8mWeTaqRaaR/view?usp=drivesdk)
+- [两张原图已嵌入的 VI 补充 PDF](https://drive.google.com/file/d/1W8SDATNSLyJfTKdvo40L_gpsTMJcepgN/view?usp=drivesdk)
+- [原始图片和补充 PDF 的云端文件夹](https://drive.google.com/drive/folders/1PatEV9gwSX5TEKXvjvJQo8Kq9Q1iZxe8)
+
+[官网仓库的 X 深色社媒素材正式登记](https://github.com/xuejh9-png/yipex-website/blob/main/docs/brand/YiPex_X_Dark_Social_Assets_20261111.md) 记录批准范围、原始 PNG 文件大小、图像用途和可校验指纹。
+
+**验证状态（2026-11-11）**：两张真实 PNG 已存入当前连接的 Google Drive 且回读验证文件大小、MIME；两页 VI 补充 PDF 同样已上传。三份文件当前为私有，尚未分享给其他同事。GitHub 中已更新 VI 引用和登记，但图片二进制尚未进入 GitHub 仓库（当前连接器无法直接上传本会话原始 PNG 字节）。不要把「有图片链接」写成「已把二进制存入 GitHub」。主 VI/Logo 规范未被替换，官网未发布。
