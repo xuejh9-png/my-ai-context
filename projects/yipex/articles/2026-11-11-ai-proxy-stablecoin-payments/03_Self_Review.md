@@ -1,8 +1,8 @@
 # Stage 5｜ChatGPT 自审记录（2026-11-11）
 
-- 审查输入：\`01_Article_ZH_V1_SELF_REVIEWED.md\`
+- 审查输入：`01_Article_ZH_V1_SELF_REVIEWED.md`
 - 审查输出：本目录同一文件的自审后版本
-- 状态：\`SELF_REVIEWED / INDEPENDENT_REVIEW_PENDING / USER_APPROVAL_PENDING / NOT_DEPLOYED\`
+- 状态：`SELF_REVIEWED / INDEPENDENT_REVIEW_PENDING / USER_APPROVAL_PENDING / NOT_DEPLOYED`
 - 审稿范围：事实口径、逻辑、受众、合规、AI 痕迹、来源追溯、官网 D-074 约束。
 
 ## 已解决问题
@@ -41,4 +41,4 @@
 
 ## 验收结论
 
-\`EDITORIAL_SELF_REVIEW_PASS\`：达到进入独立二审的编辑条件。**不代表独立审核通过、用户批准或允许上线。**
+`EDITORIAL_SELF_REVIEW_PASS`：达到进入独立二审的编辑条件。**不代表独立审核通过、用户批准或允许上线。**
