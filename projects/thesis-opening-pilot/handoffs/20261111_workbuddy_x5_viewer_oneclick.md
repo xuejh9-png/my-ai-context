@@ -90,8 +90,10 @@ errors    : []（pageerror 与 console.error 均为空）
 
 ## 遗留与待确认
 
-1. **待负责人决定**：是否允许把含客户级数据的 27.9 MB 一键版 HTML 也入库。若允许，需同时修改
-   `PROJECT_CONTEXT.md` 的那条边界说明，并在 `README.md` 记录改动依据；本人未自行改动。
+1. **已决定（2026-11-11，负责人）**：不把含客户级数据的 27.9 MB 一键版 HTML 入库，
+   “不用，工具就够了”。`PROJECT_CONTEXT.md` 的数据边界**维持不变**；任何人需要可用文件，
+   在本地执行一次 `python3 build_oneclick.py` 重建。若日后改边界，须先取得负责人批准并同步修改
+   该条说明，不得由 AI 自行放宽。
 2. 本机存在同一仓库的两个克隆：`~/Desktop/my-ai-context`（本次操作所在，最新）与
    `~/Documents/ChatGPT/毕业论文`（partial clone + sparse-checkout 仅含 `projects/thesis-opening-pilot`，
    停在 `39ff70f`，落后于 `main`）。后者若继续被使用，需先 `git pull --ff-only`，否则会基于旧状态施工。
