@@ -115,3 +115,10 @@
 
 - 飞书后台的「测试报价单」菜单项要管理员配（事件 ID `quote_test`）；不配也能用文字口令。
 - 真实客户报价仍受 Issue #14 约束。
+
+### 11:57 已上线（SSM 实跑）
+
+负责人在 SSM 粘贴短命令后跑完七步：`服务 active`、`health {"ok":true,"service":"yipex-lead-endpoint",...}`。
+备份 `/opt/yipex/yipex-v7.3/scripts/serverless.bak-20261111035717`，回滚命令已打印。
+`health.sla.stale:true`（ageMinutes 37302）是 2026-10-16 起关闭巡检的预期状态，不是故障。
+当前线上：报价单无「有效期」、深色页眉、填费率卡只问两项百分比、新增「测试报价单」测试卡（文字口令 + 菜单事件 `quote_test`）。
