@@ -36,3 +36,77 @@
 7. `BlogPosting`, `BreadcrumbList`, canonical/hreflang, page route and CTA must be checked in actual output.
 
 **Editorial content parity is sufficient to prepare an implementation package. It does not certify production readiness.**
+
+## 2026-11-11 实际连接器读取的静态回归
+
+GitHub 读取：07/08 中文/英文正文、09/10 SEO、13 封面来源清单；本次在 ChatGPT 调用逻辑中对真实文件执行存在性/数量一致性断言，并非浏览器运行。
+
+```json
+{
+  "zhH2": 7,
+  "enH2": 7,
+  "zhRefs": 3,
+  "enRefs": 3,
+  "zhNumbers": [
+    [
+      "100",
+      true
+    ],
+    [
+      "40",
+      true
+    ],
+    [
+      "2.4 万",
+      true
+    ],
+    [
+      "2%–4.7%",
+      true
+    ],
+    [
+      "40–60",
+      true
+    ]
+  ],
+  "enNumbers": [
+    [
+      "100",
+      true
+    ],
+    [
+      "40",
+      true
+    ],
+    [
+      "24,000",
+      true
+    ],
+    [
+      "2%–4.7%",
+      true
+    ],
+    [
+      "$40–$60",
+      true
+    ]
+  ],
+  "enSources": true,
+  "zhSources": true,
+  "prohibitedPublicTerms": [],
+  "assetManifestIncludesOriginal": true,
+  "licenseUrlPresent": true,
+  "routeLocalizations": true,
+  "claimsConstrained": true,
+  "sizes": {
+    "zh": 8138,
+    "en": 22420,
+    "seoZh": 2000,
+    "seoEn": 2752,
+    "cover": 2402
+  },
+  "staticEditorialQA": "PASS"
+}
+```
+
+结果：静态编辑检查：PASS；原图尚未下载到官网代码仓库，网页构建、Logo/视觉、CTA E2E、桌面/移动浏览器、SEO 实际输出和真实上线仍 **NOT VERIFIED**。
