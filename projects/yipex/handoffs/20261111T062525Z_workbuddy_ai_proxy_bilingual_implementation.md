@@ -80,3 +80,12 @@
 
 `IMPLEMENTED / TESTED / DEPLOYED / LIVE_VERIFIED`；
 `INDEPENDENT_RECHECK = NOT_DONE`（按负责人指令发布，不声称已复核通过）。
+
+## 追加 · 2026-11-11 14:40（负责人当面修改标题）
+
+- 负责人要求「把结语两个字去掉」。已将该节标题改为「新的支付方式，考验的还是旧问题」，
+  英文去掉 `Conclusion:` 改为 `New payment rails, familiar questions`；左侧目录同步改为「新的支付方式 / New payment rails」。
+- 正文段落一字未动；`docs/20261111_HANDOFF.md` 的逐段比对仅对这两条标题加了显式白名单，其余仍逐字核对。
+- 提交：官网 `0146e8b`（实现）、`4143577`（说明追加），均已推 `main`；重新 `deploy-s3.sh --yes` 上线。
+- 线上核对：中英页面与目录均无「结语 / Conclusion:」字样；页面 200。
+- 回滚：`git revert 0146e8b` 后重建再发。
