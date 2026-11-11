@@ -34,7 +34,7 @@
 - **Suggested slug（提案，未核实路由）**：`ai-code-trust-stablecoin-payment-moats`
 - **URL**：由网站当前真实 `resources/guides/` 路由约定确定中文前缀与页面位置；**不能把提案 slug 当作已上线 URL**。
 - **Canonical / hreflang**：生成对应中文正式URL的自指 canonical；与英文互为 alternate，沿用官网 `/zh/` 与英文 `/` 的路由结构；代码实现前必须查项目现有规范。
-- **Open Graph**：OG title 可沿用 H1，OG description 沿用 Meta；图片绑定已选定的 **shared/no-text** 正式封面摄影，待取得图片文件并通过图片 QA。
+- **Open Graph**：OG title 可沿用 H1，OG description 沿用 Meta；图片使用负责人 2026-11-11 明确指定的 **Jo Lin《Laptop displaying ai integration logo on desk》**（[Unsplash 源页](https://unsplash.com/photos/laptop-displaying-ai-integration-logo-on-desk-qQrQcKqLhvs)）；图片本身有“AI INTEGRATION”英文，**并非无文字素材**，中英可共用且不能当作 YiPex 产品截图。原始图片文件/裁切/OG 仍须工程前验证，参见 [视觉规范](./11_Cover_Visual_Selection_and_Rights.md)。
 - **发布日期**：2026-11-11（文章编辑日期；正式公开日期按实际部署时记录，不得把草稿创建日伪称上线时间）。
 - **署名**：YiPex 行业洞察；公司事实和牌照不额外声明。
 
