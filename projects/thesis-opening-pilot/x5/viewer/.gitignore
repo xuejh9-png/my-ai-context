@@ -1,0 +1,4 @@
+# 构建产物含客户级逐条记录，按 PROJECT_CONTEXT.md 的数据边界不入库。
+# 见本目录 README.md「数据边界」一节。
+X5数据查看器_一键版.html
+*.tmp.html
