@@ -32,7 +32,7 @@ Public reading used for audience-language research (not new Claims):
 - **Suggested slug (unverified)**: `ai-code-trust-stablecoin-payment-moats`.
 - **URL / locale**: Implement English under the current canonical English route (site root), and Chinese under the actual `/zh/` counterpart; confirm URL patterns in the live website code before implementation.
 - **Canonical / hreflang**: Self-canonical per language and reciprocal alternates. Do not canonicalize one language to the other.
-- **OG metadata**: English H1 and meta summary; use the shared cover photograph selected in the visual manifest, once the downloaded asset and crop pass QA.
+- **OG metadata**: English H1 and meta summary; use the **Jo Lin, “Laptop displaying ai integration logo on desk”** photo ([Unsplash source](https://unsplash.com/photos/laptop-displaying-ai-integration-logo-on-desk-qQrQcKqLhvs)), explicitly selected by the content owner. The photo contains the literal text “AI INTEGRATION” on the laptop screen: it is not a text-free asset or a YiPex product screenshot. Asset binary, crops and OG QA remain pending; follow [current visual manifest](./11_Cover_Visual_Selection_and_Rights.md).
 - **Publication date**: Use actual deployment date when published, not the document draft date. Original analysis prepared November 11, 2026.
 
 ## Structure and GEO
