@@ -17,6 +17,7 @@
 5. [结果汇总与图](x5/pilot_results_20261029/)；[复现步骤](x5/REPRODUCE.md)；[代码](x5/scripts/run_policy_pilot.py)。
 6. [基础数据审计](x5/DATA_AUDIT.md)、[官方与历史交易补证](x5/EVIDENCE_FOLLOWUP.md)：历史证据，原先的停止条件已由 D-008 更新，但未核实事实仍保留。
 7. [GitHub Issue #11](https://github.com/xuejh9-png/my-ai-context/issues/11) 和 [handoffs/](handoffs/)：任务与交接。
+8. [客户级数据查看器一键版](x5/viewer/README.md)：用缓存里的三份 `.gz` 一键构建"打开即载入"的本地查看网页；产出的 HTML 含客户级逐条数据，按数据边界不入库，本地生成。
 
 四策略为随机、无短信购买概率、历史消费、预测增量；四个触达比例均完成独立测试集评价。七项单测、独立公式复算、全量确定性重跑及独立 Agent 只读审查通过；CI 未配置。原始数据和客户级预测均在仓库外缓存，未上传 GitHub。
 
