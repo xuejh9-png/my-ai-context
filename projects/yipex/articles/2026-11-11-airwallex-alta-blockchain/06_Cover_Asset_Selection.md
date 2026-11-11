@@ -1,39 +1,41 @@
-# Stage 10（并行预研）｜封面素材搜索与许可记录
+# Stage 10（并行预研）｜新封面素材搜索与许可记录
 
-日期：2026-11-11｜关联稿件：[中文 V1.2](./01_Article_ZH_V1.2_REVIEW_RESOLVED.md)
+日期：2026-11-11｜关联：[负责人批准中文正文](./01_Approved_Article_ZH.md)
 
-**状态：ONE_COVER_SELECTED / SOURCE_AND_LICENSE_CHECKED / ASSET_DOWNLOAD_AND_VISUAL_QA_PENDING / NOT_APPROVED_FOR_DEPLOYMENT**
+**状态：HERO_02_SELECTED / HERO_01_REJECTED_USER_SIMILARITY / SOURCE_LICENSE_CHECKED / ORIGINAL_FILE_NOT_IMPORTED / VISUAL_QA_PENDING / NOT_DEPLOYED**
 
-## 本轮已选封面：HERO-01
+## 已选新封面：HERO-02｜蓝色光纤微距摄影
 
-- **创作者：** Mike Hindle
-- **作品名称：** Symmetrical abstract pattern of modern skyscrapers against sky
-- **原始素材页面：** https://unsplash.com/photos/symmetrical-abstract-pattern-of-modern-skyscrapers-against-sky-TCCBk_tk3hE
-- **检索到的直接图片地址：** https://images.unsplash.com/photo-1774425316479-4de6166e7408
-- **授权依据：** 原始作品页明确标注 Free to use under the Unsplash License；https://unsplash.com/license 明示允许免费网站/商业场景使用及修改，署名非强制；受单独的商标、人物肖像及物业等第三方权利限制。
-- **建议署名：** Photo: Mike Hindle / Unsplash（可在编辑后台资产说明/图片来源处记录）
-- **图片性质：** 真实建筑摄影经镜像呈现的几何空间，不是 Alta、Airwallex 或 YiPex 办公室、区块链网络或产品实拍。严禁图注暗示其为新闻主体真实场景。
-- **用途定位：** 机构级金融基础设施的抽象视觉隐喻；不承担信息证据；适用新闻洞察 Hero。
-- **取舍理由：** 深浅灰几何网格，克制、易与 YiPex 绿/深色视觉体系形成对比；无第三方金融品牌 LOGO；在页面标题旁更稳健。
-- **不足：** 主题相关性弱于 Alta 官方事件照片；因此仅作为版权可追溯的“安全候选”，如取得 Alta 官方明确的新闻图片复用许可，可考虑换为事件相关封面。
+- **标题：** Abstract blue glowing fiber optics with bokeh effect
+- **摄影：** Kashish Lamba（Unsplash 用户 @drunkenchimp）
+- **原始作品页：** https://unsplash.com/photos/abstract-blue-glowing-fiber-optics-with-bokeh-effect-DGwunSOMMbk
+- **来源直链（原始图片 ID）：** https://images.unsplash.com/photo-1776052823208-b9d3df048e34
+- **授权：** 作品原始页面标注“Free to use under the Unsplash License”；官网政策 https://unsplash.com/license 与 https://help.unsplash.com/en/articles/2612315-can-i-use-unsplash-images-for-personal-or-commercial-projects 说明通常允许企业官网商用、改图、免署名（建议保留版权与作者信息），不得侵犯第三方商标、肖像等权利。
+- **拍摄性质：** 摄影师以光纤作为题材的真实微距摄影，蓝色亮点与纵深线条；非 AI 在本轮生成，非 Airwallex / Alta / YiPex 的设备实拍或公司资产。
+- **信息功能：** 用真实物理网络的光纤承载“支付网络、资金流与结算底层”这类抽象概念，属于题材性封面，不作为融资或技术事实证据。
+- **与旧图差异：** **完全避免高楼、金融区仰拍、几何建筑透视**；换成深蓝色网络光点及流动线条，构图差异明确。
+- **排版：** Hero 以无字照片呈现，标题和摘要在 HTML 文本层，不把中文标题烘焙入图片。建议 16:9 但需核对源图实际尺寸及保留光点主体；desktop/mobile 都应按容器裁切，不变形。
+- **语言：** shared/hero，ZH/EN 同一素材；alt ZH = “蓝色光纤与微距光点，用作金融支付网络的抽象视觉”；alt EN = “Blue fiber-optic strands and glowing points, representing financial network infrastructure in abstract form.”
+- **图源位置：** 预计 assets/shared/airwallex-alta-hero-02（最终扩展名和文件 SHA 以实际下载确认）。
+- **归属标记：** COVER_SELECTED_BY_RESEARCH；NOT_DOWNLOADED、NOT_APPROVED_ASSET。
 
-## 未采用的图源
+## 上一张封面 HERO-01：明确撤销，不再使用
 
-- 搜索到的 alta.exchange、ALTA Blockchain Labs 与本文 alta.finance 不是同一主体，**禁止混用其 Logo、图像或品牌**。
-- Fortune / Bloomberg / Getty 人物照片未确认 YiPex 再发布授权，**仅供版式参考，不入正式素材包**。
-- Alta 官方融资新闻图像可用作事实与视觉参考，但本轮未发现可证明第三方企业官网可以直接转载的明确许可；**REFERENCE_ONLY**。
+- **原图：** Mike Hindle / Unsplash，Symmetrical abstract pattern of modern skyscrapers against sky
+- **原图源：** https://unsplash.com/photos/symmetrical-abstract-pattern-of-modern-skyscrapers-against-sky-TCCBk_tk3hE
+- **撤销原因：** 负责人指出与另一篇加拿大稳定币政策文章的建筑仰拍图过于相似；已将本稿视觉路由改为“光纤与数字基础设施”。HERO-01 不得传给 Codex 当作备用。
 
-## 建议实施规格（需视觉 QA）
+## 检索排除
 
-- **素材类型：** shared 无文字摄影，可同时用于中文和英文页面；不在图片上烘焙中英文字。
-- **初始裁切：** 宽屏封面优先 16:9；主体几何中心保留完整，具体根据原图实际尺寸确定，不得强拉伸。
-- **标题排布：** 正文标题在网页 DOM 中展示，不直接写进图片，便于 ZH/EN 响应式适配与 SEO。
-- **色彩：** 不改变原始摄影真实性；如需叠加 YiPex 深色遮罩，须在浏览器真实渲染中检查对比度。
-- **替代文本建议：** “对称的现代高层建筑外立面，象征金融基础设施的多层结构”（英文：Symmetrical modern skyscraper facades as an abstract representation of financial infrastructure）。
-- **Material Placement Map：** zh/article hero → HERO-01；en/article hero → HERO-01。OG/social 不自动沿用未经单独裁切 QA 的图。
-- **正式使用前 Gate：** 下载原图并验尺寸、长宽比、画质、合适裁切、图片来源保存；验证 ZH/EN 桌面与 360/375/390/414px 显示；确认不存在引发事件误认的图注；记录最终本地资产路径和文件 SHA。
-- **本轮资产交付限制：** 仅核验了第三方原始作品页与公共授权条款，**尚未将原始图像字节提交进 GitHub**；不得标记为已发布或 Asset QA APPROVED。
+- Getty / Unsplash+ 付费图：未采购许可，不能当作免费官网素材。
+- 技术资讯站转载照片：有图片不等于有再次商用授权。
+- 空中云汇、Alta 官网相关图片：可供事实参考，但本轮未验证独立转载授权。
+- 服务器机柜图：题材可行，但过度泛科技，且企业新闻文章重复使用率可能更高。
 
-## 文字与视觉关系
+## 正式使用的未完成事项
 
-本图不证明 Alta、Airwallex、融资金额、受监管资质、结算范围或交易安全性。其作用是区隔文章章节入口，不用于暗示 YiPex 与 Alta 存在合作关系。
+- 本轮曾尝试通过图片主机直链获取原图，但运行环境无法完成实际下载；**不得伪称文件已进入仓库**。
+- 素材入库时检查尺寸、是否含 Unsplash OPENGRAPH 预览 Logo、色偏/水印、裁切损失、画质、横幅宽度。
+- 完成 Visual QA（ZH/EN desktop + 360/375/390/414px mobile），再将状态改为 APPROVED ASSET。
+- 图片仅作为概念性配图，不能暗示 Alta 使用光纤传输资金、该图片是 Alta 自有机房，也不能暗示 YiPex 与 Alta 合作。
+
