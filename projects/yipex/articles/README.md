@@ -6,7 +6,7 @@
 
 | 日期 | 选题 | 状态 | 入口 |
 | --- | --- | --- | --- |
-| 2026-11-11 | 从 Aave 到 Morpho，链上信贷正在补上传统银行的哪块拼图？ | `ZH_V1.1_ADJUDICATED_CANDIDATE / USER_APPROVAL_PENDING / NOT_DEPLOYED` | [Aave–Morpho 链上信贷研究](./2026-11-11-aave-morpho-onchain-credit/README.md) |
+| 2026-11-11 | 从 Aave 到 Morpho，链上信贷正在补上传统银行的哪块拼图？ | `ZH_V1.1_APPROVED / EN_V1_LOCALIZED / SEO_GEO_PREPARED / COVER_SOURCE_SELECTED / ASSET_QA_PENDING / NOT_DEPLOYED` | [Aave–Morpho 链上信贷研究](./2026-11-11-aave-morpho-onchain-credit/README.md) |
 | 2026-11-11 | AI 可以复制代码，却复制不了信任：稳定币支付的竞争壁垒是什么？ | `ZH_V1_INDEPENDENT_REVIEWED / REVISION_REQUIRED / USER_APPROVAL_PENDING / NOT_DEPLOYED` | [AI、DeFi 护城河与支付信任研究](./2026-11-11-ai-defi-payment-trust/README.md) |
 | 2026-11-11 | 去年还在质疑稳定币，如今却亲自下场造链：空中云汇 CEO 为什么变了？ | ZH_V1.1_INDEPENDENT_REVIEWED / REVISION_REQUIRED / USER_APPROVAL_PENDING / NOT_DEPLOYED | [空中云汇与 Alta 研究](./2026-11-11-airwallex-alta-blockchain/README.md) |
 | 2026-11-11 | AI 模型的地下代理生意，为什么开始使用稳定币？ | `ZH_V1_SELF_REVIEWED / INDEPENDENT_REVIEWED / REVISION_REQUIRED / USER_APPROVAL_PENDING / NOT_DEPLOYED` | [AI 代理与稳定币研究](./2026-11-11-ai-proxy-stablecoin-payments/README.md) |
