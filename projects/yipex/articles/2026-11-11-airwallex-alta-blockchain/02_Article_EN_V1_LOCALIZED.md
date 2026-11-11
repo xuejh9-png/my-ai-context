@@ -1,8 +1,8 @@
-# From Stablecoin Skeptic to Blockchain Co-Founder: Why Is Airwallex CEO Jack Zhang Backing Alta?
+# From Stablecoin Skeptic to Blockchain Co-Founder: Why Airwallex CEO Jack Zhang Is Backing Alta
 
 > YiPex Industry Insights | English localization of the approved Chinese V1.2 | November 11, 2026
 >
-> Editorial status: EN_LOCALIZATION_CANDIDATE / BILINGUAL_QA_PENDING / NOT_DEPLOYED. The approved Chinese version remains the source of truth for facts, numerical claims and qualifications. References [1]–[9] are listed at the end.
+> Editorial status: EN_LOCALIZED / BILINGUAL_CONTENT_QA_PASSED_2026-11-11 / FOCUSED_SOURCE_RECHECK_PENDING / NOT_DEPLOYED. The approved Chinese version remains the source of truth for facts, numerical claims and qualifications. References [1]–[9] are listed at the end.
 
 In June 2025, Jack Zhang, co-founder and CEO of Airwallex, questioned whether stablecoins could actually reduce the end-to-end cost of business payments. Consider a company sending US dollars to a supplier that ultimately needs euros in a bank account. Once the sender purchases stablecoins and the recipient converts and withdraws them, why should the entire route necessarily be cheaper than an established foreign-exchange network? Zhang also publicly challenged claims that cryptocurrencies had solved meaningful real-world problems.[1][2]
 
