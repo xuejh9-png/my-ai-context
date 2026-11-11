@@ -2,7 +2,7 @@
 
 - 选题来源：TechFlow 2026-11-11，核心思想由 Multicoin Capital 2026-11-10 原文核对。
 - 文章类型：YiPex 行业洞察，面向企业付款决策者与支付行业读者。
-- 当前状态：`ZH_V1.1_APPROVED / EN_V1_LOCALIZED_AND_PARITY_REVIEWED / SEO_GEO_PREPARED / COVER_SOURCE_SELECTED / ASSET_QA_PENDING / NOT_DEPLOYED`。
+- 当前状态：`ZH_V1.1_APPROVED / EN_V1_LOCALIZED_AND_PARITY_REVIEWED / SEO_GEO_PREPARED / COVER_SELECTION_USER_APPROVED / BINARY_PENDING / ASSET_QA_PENDING / NOT_DEPLOYED`。
 - 本目录是**私有编辑审稿资产**；不代表已批准发布，不进入官网代码。
 
 ## 文件入口
@@ -27,8 +27,8 @@
 
 负责人当前聊天明确批准 **中文 V1.1**，对应固定 blob `f11a308c587a68981e5059c5421028259fa793f7`。英文完整本地化 V1 已提交并完成编辑级 Content Parity / Claims / Numbers 检查；ZH/EN SEO/GEO 包分别完成，包含查询假设与实际搜索证据的等级说明。
 
-**封面已实际搜索并选定一张**：Cai Fang，*Modern glass building reflecting dark shadows*（Unsplash 免费许可；[摄影原始页](https://unsplash.com/photos/modern-glass-building-reflecting-dark-shadows-sq3xy_x0dcA)）。已记录来源、摄影师、授权、推荐比例、ZH/EN shared 映射与移动裁切要求。
+**封面已按负责人最新明确选择替换**：Jo Lin，*Laptop displaying ai integration logo on desk*（[Unsplash 图片页](https://unsplash.com/photos/laptop-displaying-ai-integration-logo-on-desk-qQrQcKqLhvs)）。旧 Cai Fang 建筑图已经取消，不再是本篇候选；现行来源、授权、带有“AI INTEGRATION”画面的风险说明与中英裁切规则详见 [封面选择记录](./11_Cover_Visual_Selection_and_Rights.md)。
 
-**未完成（不可绕过）**：取得原始无水印图片文件并完成 16:9 / mobile 裁切与视觉 QA；网站工程实现；ZH/EN 真实 Browser QA + 360/375/390/414px Mobile QA；最终发布和线上验证。由于原始图片 CDN 下载未成功，当前仅是 `COVER_SOURCE_SELECTED`，不能升格为 `APPROVED_PRODUCTION_ASSET`。
+**未完成（不可绕过）**：取得原始无水印图片文件并完成 16:9 / mobile 裁切与视觉 QA；网站工程实现；ZH/EN 真实 Browser QA + 360/375/390/414px Mobile QA；最终发布和线上验证。新的 Jo Lin 原始图片 CDN 链接已经确认，但当前环境图片下载仍失败，所以状态为 `COVER_SELECTION_USER_APPROVED / BINARY_PENDING`，不能升格为 `APPROVED_PRODUCTION_ASSET`。
 
-当前不是“已上线”。不要改动已批准中文正文，也不要把搜图缩略图当成正式封面文件。下一个有素材下载/网站环境访问能力的执行者先完成图片文件和视觉 QA，再进入工程实现。
+当前不是“已上线”。不要改动已批准中文正文，也不要把搜图缩略图当成正式封面文件。下一个有素材下载/网站环境访问能力的执行者必须使用当前指定的 Jo Lin 图片完成文件获取、裁切和视觉 QA，再进入工程实现；禁止使用已被替换的建筑图。
