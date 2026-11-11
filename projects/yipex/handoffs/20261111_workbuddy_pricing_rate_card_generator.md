@@ -55,3 +55,28 @@
 撤销重复实现时用了 `git reset --hard`，把一个**未提交**的 `README.md` 改动一起抹掉了（HEAD 与 main 的 README 内容一致，影响面小但确属不可逆）。
 同一操作还恢复了一个未提交的删除（`docs/brand/YiPex_VI_Brand_Guidelines_V1.0.md`）。
 **以后清场只用 `git rm`/`git checkout <commit> -- <path>`，不许 `reset --hard`。**
+
+---
+
+## 11:38 实施｜深色页眉落到出单模板（负责人当场答「要」）
+
+**提交**：`yipex-website` `d85f4f1`（已在 **main**；分支 `design/pricing-dark-template` 同点）。
+
+### 改了什么
+
+1. `scripts/serverless/quote-template.html` 页眉改为 VI Dark Field：`#0D2119`→`#143427` 112° 渐变、满幅出血（负边距）、字标反白、右上 `PRICING PROPOSAL` 浅色 `#E5F0DD` + 品牌绿点、叠加 orbital 图形层（`class="header-field"`）。表格、价格、条款一字未改。
+2. 四份样张改用 `buildView()` 按同一份数据重新导出（html/pdf/png），**与新模板渲染 4/4 逐字节一致**；PDF 各 1 页；PNG 1157×1638。
+3. **补回字标 `aria-label="YiPex" role="img"`**：PR #16 的样张把它丢了，原有断言「左上角是官方图形商标」当场失败——不是放宽断言，是修回标记。
+4. `quote-view-selftest.mjs` 新增 5 条页眉断言（图形层 / `#0D2119` / 反白 / 浅色标题+绿点 / 不再出现 `#7f8a83`）。
+5. 文档：`QUOTE-1.0.md` 视觉标准改为深色口径，并补「样张必须能由模板逐字节复现」的判定办法；`quote-template.md` 同步；顺手修正 `QUOTE-1.0.md` 里指向不存在的 `prototypes/pricing-1.0/index.html`。
+
+### 验证
+
+- 四套自测：`74 + 81 + 51 + 71 = 277` 项，0 失败。
+- 样张一致性：4/4 逐字节（`buildView()` + 模板 == 仓库里的 html）。
+- 版面：四份 PDF 均 1 页；PNG 目检页眉/表格/条款/页脚完整。
+
+### 边界
+
+- 本地工作副本 `/Users/c0437/Desktop/yipex网页设计/yipex-v7.3` 仍在 `feat/ai-crm-voice-intake`（落后 main），打开本地 `prototypes/pricing-1.0` 看到的还是**白底旧样张**；要看得切到 main。
+- 真实客户出单仍受 Issue #14 约束（只发合成演示客户）。
