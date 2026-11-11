@@ -2,7 +2,7 @@
 
 - 选题来源：TechFlow 2026-11-11，核心思想由 Multicoin Capital 2026-11-10 原文核对。
 - 文章类型：YiPex 行业洞察，面向企业付款决策者与支付行业读者。
-- 当前状态：`ZH_V1.1_ADJUDICATED_CANDIDATE / USER_APPROVAL_PENDING / NOT_DEPLOYED`。
+- 当前状态：`ZH_V1.1_APPROVED / EN_V1_LOCALIZED_AND_PARITY_REVIEWED / SEO_GEO_PREPARED / COVER_SOURCE_SELECTED / ASSET_QA_PENDING / NOT_DEPLOYED`。
 - 本目录是**私有编辑审稿资产**；不代表已批准发布，不进入官网代码。
 
 ## 文件入口
@@ -12,13 +12,23 @@
 3. [ChatGPT 自审报告](./03_Self_Review.md)
 4. [WorkBuddy 独立二审意见](./04_Independent_Review_2nd.md)（`CONDITIONAL_PASS`：2 BLOCKER / 4 MAJOR / 7 MINOR）
 5. [ChatGPT 裁决记录与外部复核](./05_Review_Adjudication.md)（二审问题逐项裁决、补证与保留风险）
+6. [中文正文批准记录](./06_ZH_Approval_Record.md)（锁定批准版内容 SHA）
+7. [英文正式本地化 V1](./07_Approved_Article_EN_V1.md)
+8. [中英文正文一致性 QA](./08_Bilingual_Content_Parity_QA.md)
+9. [中文 SEO / GEO 发布包](./09_SEO_GEO_ZH.md)
+10. [英文 SEO / GEO 发布包](./10_SEO_GEO_EN.md)
+11. [封面实搜结果、原始出处与 License / Visual Spec](./11_Cover_Visual_Selection_and_Rights.md)
 
 ## 主要结论
 
 软件可以加速生成，但企业支付仍依赖客户关系、真实可调度资金、经授权的数据与风险判断，以及可检验的端到端交付。分销、资本和专有数据是 Multicoin 的 **DeFi 投资框架**；"信任"**不是原文列出的第四道护城河**——但原文在解释三道壁垒为何难以复制时写了 "earning trust"，BIS WP1385 的结论句也把 "trust in intermediaries" 与流动性、法币通道、监管合规并列。本文是把这两处被夹在过程里的表述，放到 B2B 采购场景中展开（二审 B-01 已指出：V1 把它写成"编辑的进一步归纳"，低估了自己的证据基础）。
 
-## 当前进度与下一步
+## 2026-11-11 当前状态与下一步
 
-2026-11-11 已完成 ChatGPT 独立二审后的裁决与 V1.1 修订：保留原已确认标题，补 Multicoin / BIS 信任证据，恢复 BIS 资本管制结论，增加有来源且附边界的行业数字，更新 FATF、作者与编辑观点区分。对币安事件只采用官方截至 11 月 3 日的阶段性披露，不采用未独立核实的 3% 净流出说法。
+负责人当前聊天明确批准 **中文 V1.1**，对应固定 blob `f11a308c587a68981e5059c5421028259fa793f7`。英文完整本地化 V1 已提交并完成编辑级 Content Parity / Claims / Numbers 检查；ZH/EN SEO/GEO 包分别完成，包含查询假设与实际搜索证据的等级说明。
 
-**等待负责人明确批准中文 V1.1**。批准前不进入英文本地化、ZH/EN SEO/GEO、视觉资产、官网代码与生产发布。审批后才根据 SOP 进行 Search-before-Create；没有准备用于发布的视觉素材，也没有执行浏览器及移动端 QA。
+**封面已实际搜索并选定一张**：Cai Fang，*Modern glass building reflecting dark shadows*（Unsplash 免费许可；[摄影原始页](https://unsplash.com/photos/modern-glass-building-reflecting-dark-shadows-sq3xy_x0dcA)）。已记录来源、摄影师、授权、推荐比例、ZH/EN shared 映射与移动裁切要求。
+
+**未完成（不可绕过）**：取得原始无水印图片文件并完成 16:9 / mobile 裁切与视觉 QA；网站工程实现；ZH/EN 真实 Browser QA + 360/375/390/414px Mobile QA；最终发布和线上验证。由于原始图片 CDN 下载未成功，当前仅是 `COVER_SOURCE_SELECTED`，不能升格为 `APPROVED_PRODUCTION_ASSET`。
+
+当前不是“已上线”。不要改动已批准中文正文，也不要把搜图缩略图当成正式封面文件。下一个有素材下载/网站环境访问能力的执行者先完成图片文件和视觉 QA，再进入工程实现。
