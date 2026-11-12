@@ -1,46 +1,48 @@
-# Visual Need & Routing Decision｜稳定币供应与企业付款
+# Stage 10–11｜视觉决策与素材来源 QA V2（2026-11-12）
 
-- 日期：2026-11-12
-- 输入：已批准中文源、英文完成本地化、ZH/EN SEO/GEO草案
-- 当前状态：`VISUAL_NEED_DECIDED / HERO_PHOTO_SOURCE_SELECTED / ASSET_QA_PENDING / NOT_DEPLOYED`
+- 文章：稳定币供应收缩与企业跨境付款，中文版 V1.1 已获负责人批准，英文完成本地化
+- 任务：封面必须先搜索真实商用素材，做视觉与授权审查，再进入工程
+- 当前状态：`SOURCE_VISUALLY_REVIEWED / LICENSE_VERIFIED / ORIGINAL_BINARY_NOT_STAGED / PRODUCTION_ASSET_GATE_BLOCKED`
+- 不是“已正式批准生产图片”，因为图片原件尚未进入仓库，也没有通过站点内的实际裁切、浏览器与移动端QA
 
-## 阅读价值判断
+## 阅读目标 / Visual Need
 
-本篇的主要难点是将全球稳定币供应指标与企业具体跨境付款区分开。核心解释已由完整文字完成；不需要为了装饰而制作复杂的币价K线图，不使用未经许可的Glassnode图表截图。本文只选择一张真实的国际贸易港口照片作为Hero，以在首屏明确读者：这不是币价预测，而是贸易企业如何完成支付与结算。
+文章讨论的是跨境贸易企业如何从稳定币收款进入兑换与目标货币付款，不是市场币价预测。推荐采用贸易港口的真实航拍照片，避免虚构产品 UI、K线、概念币或通道截图。封面是建立真实场景的唯一主视觉；现阶段不再额外制作装饰性机制图。
 
-附加流程/信息图**暂不制作**。若未来用户反馈“三层流动性”难懂，可后续单独设计简洁、可双语复用的结构图；必须先有明确的阅读目的与视觉规格。
+## 首选真实照片（本轮经过原始作品页与预览核对）
 
-## 搜索优先及封面选择
+- **摄影师**：Tom Fisk
+- **作品**：*Top-view Photography of Cargo Ship With Intermodal Containers*
+- **Pexels ID**：`3057963`
+- **照片原始页面**：https://www.pexels.com/photo/top-view-photography-of-cargo-ship-with-intermodal-containers-3057963/
+- **Pexels 原始下载源**：https://images.pexels.com/photos/3057963/pexels-photo-3057963.jpeg?cs=srgb&dl=pexels-tomfisk-3057963.jpg&fm=jpg
+- **授权说明**：https://www.pexels.com/license/
+- **照片描述**：货轮、集装箱堆放与码头机械的高角度俯拍；画面上下有深色海水、红蓝集装箱与工业线条，直接匹配国际贸易主题
+- **照片非产品事实**：此港口与画面中组织不被主张为YiPex服务国家、合作方、客户、清算通道或交易案例
+- **预览QA（人工浏览器图片检查）**：主体清晰，色块分层明确，风格比此前选择的散乱港口仓库照片更集中；在当前可见缩略图下未发现突出的大号商标，但**不等于原尺寸细节的全面品牌风险检查**
+- **许可QA**：Pexels 明确允许免费商业网站与博客使用、修改，署名非必需；明确禁止暗示画面中的人或品牌背书；不得把照片并入YiPex商标
 
-**首选素材（SOURCE SELECTED，尚非APPROVED PRODUCTION ASSET）**
+## 旧候选保留作备选，不做静默覆盖
 
-- 来源：Pexels / 摄影师 Diego F. Parra
-- 作品名：*Aerial View of Containers and Machinery in a Port*
-- 原始作品页：https://www.pexels.com/photo/aerial-view-of-containers-and-machinery-in-a-port-24244234/
-- Pexels图片标识：`24244234`
-- 原始尺寸：7360 × 4912；原始长宽比例约1.498，Hero需独立构图裁切检查
-- 可追溯下载地址：https://images.pexels.com/photos/24244234/pexels-photo-24244234.jpeg?cs=srgb&dl=pexels-diego-f-parra-33199-24244234.jpg&fm=jpg
-- 授权来源：https://www.pexels.com/license/ （允许免费商业用途、修改、在博客展示，署名非必须；不得暗示图片中的品牌/人支持或认可YiPex）
-- 自然场景：码头、物流机械、集装箱与贸易物流；任何外部品牌、货物或地点都不意味着是YiPex的客户、伙伴、通道或覆盖国家
-- 使用原因：直接匹配本文贸易/跨境供应商付款读者；真实照片比AI生成的虚构企业屏幕或币价大盘更可信
-- 图片中的部分集装箱可能有第三方品牌标识，**正式发布前必须裁切/检查显著Logo及暗示商业背书的风险**；不能直接当官方合作案例
-- 语言映射：`shared`，不把任何中文或英文长标题烙印到图里；标题用网页真实文本层实现
+- Diego F. Parra / Pexels `24244234`：https://www.pexels.com/photo/aerial-view-of-containers-and-machinery-in-a-port-24244234/
+- 切换原因：原图可辨识第三方航运品牌、画面货柜与吊机零散，作为专业金融科技首屏的视觉聚焦较弱。此素材仍有图库商用许可，但暂降级为`REFERENCE_ONLY`。
+- 新闻数据来源图表：不使用 Glassnode 数据图像截图，因为本篇不需要额外图表，且未取得图像再利用许可。
 
-## 备选素材（REFERENCE ONLY）
+## 视觉规格（已冻结意图，实际图片文件仍需工程QA）
 
-1. Pexels / Rafael Rodrigues，*Cargo Containers at Busy Shipping Port*：https://www.pexels.com/photo/cargo-containers-at-busy-shipping-port-36652829/ 。尺寸6240×4160，主画面大号集装箱品牌标志过于显眼，商业品牌背书误解风险更高，暂不选择。
-2. Pexels / Jakub Zerdzicki，*Stock Trader Analyzing Market Data on Screen*：https://www.pexels.com/photo/stock-trader-analyzing-market-data-on-screen-36755611/ 。尺寸3100×1744，适合市场价格新闻而非供应商支付场景，当前主题不选。
+- 作用：作为单张共享Hero/OG摄影封面，不是正文事实证据。
+- 语言：`shared`，无任何烙印中文或英文文字；H1、摘要、正文都在可访问的网页文字层。
+- 中文ALT：“俯拍集装箱货轮和港口装卸设施，展示国际贸易物流场景”
+- 英文ALT：“Overhead view of a container ship and port cranes in an international trade setting”
+- 构图：照片适配现有官网Blog Hero/OG的尺寸规范；建议按现有模板生成适当长宽比的裁切版本。不能凭空指定未经验证的尺寸或者把图片整体拉伸变形。
+- 手机端：必须分别核对 360、375、390、414px 的中文/英文布局、主体不被过度裁切、文字不压图、图边界与相邻内容对齐。
+- 色彩：沿用照片自然色彩及站点已有VI；不添加伪造YiPex工作台 UI、不对第三方码头植入Logo。
+- 内容安全：图中如有不可避免的第三方公司商标，不能暗示背书，可通过重新裁切或换图解决，不能未经授权删除现实标志造成误导。
+- 页面标识/署名：可在图片说明或来源明细保留“Photo: Tom Fisk / Pexels”，并注明不构成业务合作关系。
+- 生产文件与归档：实际图片下载后按网站既有资源目录和命名规则存储；计算 SHA256、记录尺寸和字节数、截图对比中文英文首屏。
 
-## Visual Spec / QA待办
+## 尚未通过的硬门槛
 
-- 选定照片时保留真实构图，不增加虚构YiPex产品界面，不制作误导性代币、客户或通道图。
-- 目标区域：沿用官网既有博客Hero容器（不要硬造新尺寸）；桌面图片不压迫H1，移动端可主动更换object-position。
-- 评估建议长宽比16:9的Hero/OG变体，使用合理裁切和图片压缩；不得在未验证画面时承诺正式可用。
-- 双语：共用无文字素材；alt分别本地化，例如中文“国际货运码头的集装箱与装卸设备”，英文“Shipping containers and cargo-handling equipment at an international freight port”。
-- Photo/asset rights：已核实Pexels平台许可；具体第三方商标与场景关系仍需人工检查。
-- 真正的`APPROVED_ASSET`必须满足：原始图片可下载、文件已放在官网受控资源目录、尺寸与清晰度达到站点标准、品牌风险已复核、中文英文和360–414px移动预览已检查。
-- 目前没有将图片二进制上传至GitHub；因此**不可声称Asset Pack已完成或Codex可以直接按资产路径实施**。
+本执行环境无法从 Pexels 将图片原始二进制直接下载到当前容器，也不能据此声称“生产图已落 GitHub”。因此当前仅完成真实来源、许可与预览构图层面的审查。
 
-## 结论
-
-首选封面已经从真实许可图库筛选，符合“Search-before-Create”。当前仍为`ASSET_SOURCE_SELECTED / FILE_STAGING_PENDING / RIGHTS_CONTEXT_REVIEW_PENDING`；正式页面视觉需继续走Approved Asset Gate。
+必须由可联网的 Codex / WorkBuddy 在官网代码仓库中完成：下载原图 → 检查原尺寸/品牌→按既有Hero规范裁剪优化 → 落库 → 构建 → 双语桌面+360/375/390/414px手机QA → 回传文件SHA与截图。以上任何步骤缺证据，均保留`ASSET_QA_PENDING`且不得部署。
