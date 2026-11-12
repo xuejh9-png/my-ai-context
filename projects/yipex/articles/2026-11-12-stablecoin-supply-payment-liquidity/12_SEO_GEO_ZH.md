@@ -18,7 +18,7 @@
 | Category | 行业洞察 / Insights，待按官网实际分类契约确认 |
 | Date published | **不预填**。只有真实上线后才能写正式发布时间 |
 | Date modified | 由真实修改历史和页面生成逻辑决定，不得假造 |
-| Cover | Pexels 24244234 实拍候选，仅源照片已筛选，文件尚未落库与QA |
+| Cover | Pexels 3057963（Tom Fisk）真实航拍已检索并核实许可；仍待下载、裁切、落库、响应式QA |
 | Canonical | 计划指向实际中文文章自身URL；英文指向英文自身URL |
 | Hreflang | 计划 `zh-CN` ↔ `en`，站点现有实现规则待工程验证 |
 
