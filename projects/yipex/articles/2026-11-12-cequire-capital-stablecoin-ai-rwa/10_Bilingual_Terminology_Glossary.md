@@ -1,7 +1,7 @@
 # Bilingual Terminology Glossary｜Cequire $100M: Stablecoins, AI Payments & RWA
 
-**Source of truth:** User-approved Chinese V1.1 (\`08_Approved_Article_ZH.md\`), frozen from the exact body of \`07_Article_ZH_V1.1_REVISED_PENDING_APPROVAL.md\`.  
-**English article:** \`09_Article_EN_V1_LOCALIZED.md\`.  
+**Source of truth:** User-approved Chinese V1.1 (`08_Approved_Article_ZH.md`), frozen from the exact body of `07_Article_ZH_V1.1_REVISED_PENDING_APPROVAL.md`.  
+**English article:** `09_Article_EN_V1_LOCALIZED.md`.  
 **Status:** TERM_MAPPING_VERIFIED / NO_NEW_PRODUCT_CLAIMS / NOT_DEPLOYED.
 
 | 中文源术语 | 约定英文 | 避免的误译或额外承诺 |
