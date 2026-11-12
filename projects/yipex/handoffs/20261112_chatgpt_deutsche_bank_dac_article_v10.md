@@ -1,0 +1,39 @@
+# 2026-11-12｜德意志银行数字资产托管文章中文 V1.0 自审提交
+
+## 本轮授权与目标
+负责人在已确认标题与 Stage 2–3 之后明确要求“下一步，然后自审之后上github”。执行范围：完整中文正文、自审、证据包与 GitHub 存档；**不是中文源正文批准、网站正式发布或部署授权**。
+
+## Context revision pinned
+- 开工读取 my-ai-context/main：c3cc9ec506904296b3e2b250bef653d797dda8cd。
+- 开工阅读：projects/yipex/AGENTS.md、DECISIONS.md（特别 D-074）、PROJECT_CONTEXT.md、CURRENT_STATUS.md、WORKING_HABITS.md；仓库根 SYNC_PROTOCOL.md；历史编辑稿与文章索引。
+- 相邻仓库：yipex-website 和 yipex-growth 只读检查仓库元信息及现行内容协作边界，本轮不修改其代码，也不主张本机已同步。
+
+## 本轮修改与提交
+仓库：xuejh9-png/my-ai-context，分支：main。
+
+- 完整中文正文：projects/yipex/articles/2026-11-12-deutsche-bank-digital-asset-custody/01_Article_ZH_V1.0_SELF_REVIEWED.md — commit e943b0491c9e8220098fe7dda7a442082ee0e21b。
+- Evidence Pack：同目录 02_Evidence_Pack.md — commit 1099dcfb56a1f17912fe736f140e9d2f486b3065。
+- ChatGPT 自审：同目录 03_Self_Review.md — commit 9a99d1a5b5c098b314dc2890636ec0152af19209。
+- 文章目录入口：同目录 README.md — commit 53b646f08f8ef516ddce7c95dcbed8e92109388c。
+- 文章总索引：projects/yipex/articles/README.md — commit cc582b022b02e54a526c0e526ae9c4fdaab9a06a。
+
+## 真实验证
+- 本轮使用 GitHub fetch_file 逐条回读正文、Evidence Pack、自审、目录入口和总索引：**五项文件均存在**，总索引路径可定位文章。
+- 正文 SHA（blob）：e9300edbf6c0b52b55b2fe60490a11f4a250216e。
+- 静态检测正文：标题完全匹配已批准标题；3,883 个汉字；6 个 H2；来源 URL 5 条；USDT、Tether、泰达、CNY、HKD 在正文中均 0 命中；NOT_DEPLOYED 状态存在。
+- 外部信息：2026-09-16 德意志银行一手公告及 DAC 官方产品页；2026-11-11 Reuters 与 The Block 上线及备忘录报道。PANews 原链接直接抓取失败，已作为研究入口而非正文独家论据。
+- 本轮未运行本机 Git 命令、Mac 环境、Python 工厂测试、网站构建、浏览器 QA、移动端 QA；**这些不在本轮编辑存档的验收范围**，并非 PASS。
+- 本次核验的是 GitHub 远端文件内容，不是网站上线状态。
+
+## 审稿状态与遗留问题
+- **已做**：中文完整正文和作者自审；5 个文件的真实远端回读。
+- **独立二审未做**：下一步需 DeepSeek 或其他独立审稿方批评；作者自审不代替独立审核。
+- **用户确认未做**：中文正文尚未获得负责人最终批准。
+- **后续发布链未做**：英文 Localization、双语 SEO/GEO、视觉素材、Codex 工程实现、浏览器与 Mobile QA、正式部署全部未执行。
+- **事实不确定性**：付费客户数量、托管金额、处理量、合同法律细节及代币化 MMF 上线日未披露；DAC 官网仍有未来时态文案，而 Reuters 已确认上线。
+- **业务判断未验证**：CRM/销售未核实企业客户是否高频关注银行托管议题。
+
+## 下一动作与回滚
+- 下一动作：独立二审并反馈具体问题 → ChatGPT 证据裁决及修订 → 负责人批准正文 → 后续 SOP。
+- 回滚：若需撤回本轮内容提交，应核实当前远端状态及有无他人后续修订，使用普通 Git revert 或新增修正提交，**不强推、不删除别人的记录**。
+- 网站生产：NOT_DEPLOYED；不存在本轮需要执行的生产回滚。
