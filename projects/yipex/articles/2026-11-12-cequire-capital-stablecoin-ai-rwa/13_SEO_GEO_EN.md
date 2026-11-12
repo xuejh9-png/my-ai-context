@@ -29,7 +29,7 @@ Qualitative reference set (2026-11-12): Cequire/Zawya https://www.zawya.com/en/p
 | Category | \`blog\` / Insights (existing website content system) |
 | Shared semantic slug | \`cequire-100m-stablecoin-ai-rwa\` (must be checked against current source tree again before implementation) |
 | **Proposed EN URL** | \`https://yipex.tech/resources/blog/cequire-100m-stablecoin-ai-rwa/\` (**planned; NOT a live page**) |
-| HTML \`<title>\` | Cequire's $100M Bet: Stablecoins, AI Payments & RWA \\| YiPex |
+| HTML \`<title>\` | Cequire's $100M Bet: Stablecoins, AI Payments & RWA \| YiPex |
 | Visible H1 | **A $100 Million Bet on the Future: Stablecoins, AI Payments—Who Will Win Next?** (exact approved EN headline) |
 | Meta description | Cequire plans $100M across stablecoins, AI payments and RWA. Explore Visa, Circle, x402 and tokenized funds to see where real revenue and profit may accrue. |
 | OG/Twitter title | Prefer SEO title; no contradiction with visible headline |
