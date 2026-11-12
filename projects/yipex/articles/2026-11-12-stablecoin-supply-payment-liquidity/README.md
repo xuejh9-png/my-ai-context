@@ -4,7 +4,7 @@
 
 **日期**：2026-11-12
 
-**状态**：`ZH_V1.1_USER_APPROVED / EN_V1_LOCALIZED / BILINGUAL_EDITORIAL_QA_PASS / SEO_GEO_PREPARED / HERO_SOURCE_SELECTED / ASSET_QA_PENDING / NOT_DEPLOYED`
+**状态**：`ZH_V1.1_USER_APPROVED / EN_V1_LOCALIZED / BILINGUAL_EDITORIAL_QA_PASS / SEO_GEO_PREPARED / HERO_SOURCE_RESELECTED / IMPLEMENTATION_ISSUE_OPEN / ASSET_QA_PENDING / NOT_DEPLOYED`
 
 | 文件 | 用途 |
 | --- | --- |
@@ -23,6 +23,12 @@
 | [13_SEO_GEO_EN.md](./13_SEO_GEO_EN.md) | 英文SEO/GEO草案（关键词H1假设） |
 | [14_Visual_Routing_Decision.md](./14_Visual_Routing_Decision.md) | Hero照片已检索选定，尚未落库与视觉验收 |
 | [15_Source_License_And_Placement_Manifest.md](./15_Source_License_And_Placement_Manifest.md) | 来源授权、双语共享视觉和待实施映射 |
+| [16_Codex_Implementation_Package.md](./16_Codex_Implementation_Package.md) | 不改写批准中英正文的官网实施任务包（等待素材落库） |
+| [17_Visual_And_Browser_QA_Gate.md](./17_Visual_And_Browser_QA_Gate.md) | 正式图片+双语浏览器+360/375/390/414px移动端QA硬门槛 |
+
+**工程交接**：[yipex-website Issue #18](https://github.com/xuejh9-png/yipex-website/issues/18)，要求先完成新封面真实下载/落库、站内预览与双语移动端QA；尚未提交网站实现，也未授权生产部署。
+
+**当前首选封面**：Tom Fisk / [Pexels #3057963](https://www.pexels.com/photo/top-view-photography-of-cargo-ship-with-intermodal-containers-3057963/)（已核实照片页及平台许可、原图文件仍待落库），原Diego F. Parra #24244234保留备选。
 
 **流程**：中文V1自审 → DeepSeek二审PASS → ChatGPT裁决V1.1 → **负责人明确批准中文** → **完成英文专业本地化和双语编辑QA** → **ZH/EN SEO/GEO草案已形成** → **检索并选定Pexels真实封面来源** → 待完成正式图片落库与视觉/品牌QA → 官网工程、浏览器和移动端QA → 另行遵守发布授权。
 
