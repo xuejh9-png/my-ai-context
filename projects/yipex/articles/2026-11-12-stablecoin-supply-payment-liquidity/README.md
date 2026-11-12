@@ -4,7 +4,7 @@
 
 **日期**：2026-11-12
 
-**状态**：`ZH_V1.1_INDEPENDENT_REVIEWED_PASS / CHATGPT_ADJUDICATED / USER_APPROVAL_PENDING / NOT_DEPLOYED`
+**状态**：`ZH_V1.1_USER_APPROVED / EN_V1_LOCALIZED / BILINGUAL_EDITORIAL_QA_PASS / SEO_GEO_PREPARED / HERO_SOURCE_SELECTED / ASSET_QA_PENDING / NOT_DEPLOYED`
 
 | 文件 | 用途 |
 | --- | --- |
@@ -15,7 +15,15 @@
 | [05_DeepSeek_Independent_Review.md](./05_DeepSeek_Independent_Review.md) | DeepSeek 独立二审意见（PASS，无阻断项，建议补反向传导） |
 | [06_Article_ZH_V1_1_REVISED.md](./06_Article_ZH_V1_1_REVISED.md) | **当前中文候选定稿 V1.1，等待负责人审批**；V1原稿保持不动 |
 | [07_Editorial_Adjudication.md](./07_Editorial_Adjudication.md) | ChatGPT逐条裁决、补充核实与回归记录 |
+| [08_Approved_Article_ZH.md](./08_Approved_Article_ZH.md) | **负责人明确批准并冻结的中文源V1.1** |
+| [09_Approved_Article_EN.md](./09_Approved_Article_EN.md) | 完整英文专业本地化稿；编辑级双语一致性通过 |
+| [10_Bilingual_Terminology_Glossary.md](./10_Bilingual_Terminology_Glossary.md) | 术语、数字、风险声明的双语锁定表 |
+| [11_Bilingual_Content_QA.md](./11_Bilingual_Content_QA.md) | 中英文事实一致性与边界检查 |
+| [12_SEO_GEO_ZH.md](./12_SEO_GEO_ZH.md) | 中文SEO/GEO草案（关键词H1假设） |
+| [13_SEO_GEO_EN.md](./13_SEO_GEO_EN.md) | 英文SEO/GEO草案（关键词H1假设） |
+| [14_Visual_Routing_Decision.md](./14_Visual_Routing_Decision.md) | Hero照片已检索选定，尚未落库与视觉验收 |
+| [15_Source_License_And_Placement_Manifest.md](./15_Source_License_And_Placement_Manifest.md) | 来源授权、双语共享视觉和待实施映射 |
 
-**流程**：中文V1自审完成 → DeepSeek独立二审已完成（PASS） → ChatGPT已完成裁决与V1.1修订 → **负责人中文正文批准（待完成）** → 英文本地化与双语QA → SEO/GEO → 视觉 → 网站实现与双语浏览器QA。
+**流程**：中文V1自审 → DeepSeek二审PASS → ChatGPT裁决V1.1 → **负责人明确批准中文** → **完成英文专业本地化和双语编辑QA** → **ZH/EN SEO/GEO草案已形成** → **检索并选定Pexels真实封面来源** → 待完成正式图片落库与视觉/品牌QA → 官网工程、浏览器和移动端QA → 另行遵守发布授权。
 
 本目录只存内部研究稿。GitHub有稿 ≠ 审稿完成 ≠ 正式官网发布。当前官网公开内容仅可展示USDC；未取得订单级流动性与实际报价的验证，不主张任何YiPex特定成交表现。
