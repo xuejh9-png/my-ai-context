@@ -29,7 +29,7 @@
 | [05_DeepSeek_Independent_Review.md](./05_DeepSeek_Independent_Review.md) | DeepSeek 二审原文（历史BLOCKED结论） |
 | [06_Review_Adjudication.md](./06_Review_Adjudication.md) | ChatGPT逐项裁决：接受、部分接受、拒绝及证据，含二审事实纠偏 |
 
-**阶段门禁**：负责人于2026-11-12明确批准中文 V1.1；以 [08_Approved_Article_ZH.md](./08_Approved_Article_ZH.md) 冻结事实、Claims及论证。ChatGPT以其为唯一来源完成 [09_Article_EN_V1_LOCALIZED.md](./09_Article_EN_V1_LOCALIZED.md)，并记录 [11_Bilingual_Content_QA.md](./11_Bilingual_Content_QA.md) 内容一致性 PASS。**Stage 9 中英文SEO/GEO文档已准备并通过静态QA（18/18）**，查询词仍属未经GSC/搜索量验证的编辑假设。下一Gate为 **Stage 10：Visual Need & Routing（尚未开始）**。未修改官网源码、未构建、未部署；`NOT_DEPLOYED`。
+**阶段门禁**：负责人于2026-11-12明确批准中文 V1.1；以 [08_Approved_Article_ZH.md](./08_Approved_Article_ZH.md) 冻结事实、Claims及论证。ChatGPT以其为唯一来源完成 [09_Article_EN_V1_LOCALIZED.md](./09_Article_EN_V1_LOCALIZED.md)，并记录 [11_Bilingual_Content_QA.md](./11_Bilingual_Content_QA.md) 内容一致性 PASS。**Stage 9 中英文SEO/GEO文档已准备并通过静态QA（18/18）**，查询词仍属未经GSC/搜索量验证的编辑假设。**Stage 10 Visual Need & Routing 已通过并选定真实摄影来源；Stage 11 生产素材图片本体仍待下载、裁切与实际Visual QA；Stage 12 工程执行任务书已准备，官网Agent可接手但不得跳过Stage 11资产门禁。**未修改官网源码、未构建、未部署；`NOT_DEPLOYED`。
 
 **公开限制**：不新增YiPex的AI支付、RWA或具体通道承诺；正式官网只展示USDC的既有批准口径（D-074）继续适用。
 
