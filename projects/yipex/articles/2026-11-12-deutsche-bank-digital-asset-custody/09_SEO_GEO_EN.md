@@ -29,7 +29,7 @@ All of these keywords are **editorial query hypotheses**. Public reporting estab
 | --- | --- |
 | Title tag | Deutsche Bank Digital Asset Custody: Stablecoins & Risks | YiPex |
 | H1 — approved verbatim | Banks Are Starting to Custody Stablecoins for Clients. What Has Deutsche Bank Actually Launched? |
-| Meta description | Deutsche Bank's digital asset custody service is live for paying clients. Understand USDC custody, private-key controls and why custody differs from cross-border payments. |
+| Meta description | Deutsche Bank's digital asset custody is live for paying clients. Explore USDC wallet controls and why custody differs from deposits and payouts. |
 | OG title | Deutsche Bank Is Now Custodying Stablecoins. What Changed? |
 | OG description | Institutional custody, wallet controls, tokenized-fund plans and the treasury risks businesses still need to manage. |
 | Proposed slug (not created/reserved) | deutsche-bank-digital-asset-custody-stablecoin |
