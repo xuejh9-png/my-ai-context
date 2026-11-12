@@ -4,7 +4,7 @@
 
 **日期**：2026-11-12
 
-**状态**：`ZH_V1.1_USER_APPROVED / EN_V1_LOCALIZED / BILINGUAL_EDITORIAL_QA_PASS / SEO_GEO_PREPARED / HERO_SOURCE_RESELECTED / IMPLEMENTATION_ISSUE_OPEN / ASSET_QA_PENDING / NOT_DEPLOYED`
+**状态**：`ZH_APPROVED / EN_LOCALIZED / BILINGUAL_PARITY_CHECKED / SEO_GEO_IMPLEMENTED_IN_DRAFT / REAL_PEXELS_REMOTE_HERO_EMBEDDED / WEBSITE_PR_19_DRAFT / LOCAL_IMAGE_ASSET_PENDING / BUILD_BROWSER_QA_NOT_RUN / NOT_DEPLOYED`
 
 | 文件 | 用途 |
 | --- | --- |
@@ -31,5 +31,8 @@
 **当前首选封面**：Tom Fisk / [Pexels #3057963](https://www.pexels.com/photo/top-view-photography-of-cargo-ship-with-intermodal-containers-3057963/)（已核实照片页及平台许可、原图文件仍待落库），原Diego F. Parra #24244234保留备选。
 
 **流程**：中文V1自审 → DeepSeek二审PASS → ChatGPT裁决V1.1 → **负责人明确批准中文** → **完成英文专业本地化和双语编辑QA** → **ZH/EN SEO/GEO草案已形成** → **检索并选定Pexels真实封面来源** → 待完成正式图片落库与视觉/品牌QA → 官网工程、浏览器和移动端QA → 另行遵守发布授权。
+
+
+**GitHub实施进展（2026-11-12，后续用户要求完成封面与上GitHub）**：官网源码已经在 [Draft PR #19](https://github.com/xuejh9-png/yipex-website/pull/19) 提交；新封面使用 **Pexels Tom Fisk #3057963 的真实照片URL**，在文章Hero、资源卡和OG/Schema元数据中引用，**未使用官网仓库现成图片**。原图二进制未能在本执行环境下载到本地Git仓库，因此是外部图片引用而非本地落库；静态回归检查中英文各58/58内容项、7个H2与4条引用通过，但网站构建、移动端真实浏览器QA、生产部署均未执行。正式发布依旧BLOCKED。
 
 本目录只存内部研究稿。GitHub有稿 ≠ 审稿完成 ≠ 正式官网发布。当前官网公开内容仅可展示USDC；未取得订单级流动性与实际报价的验证，不主张任何YiPex特定成交表现。
