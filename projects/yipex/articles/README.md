@@ -6,6 +6,7 @@
 
 | 日期 | 选题 | 状态 | 入口 |
 | --- | --- | --- | --- |
+| 2026-11-12 | 银行也开始替客户保管稳定币了：德意志银行这次迈出了哪一步？ | `ZH_V1_SELF_REVIEWED / INDEPENDENT_REVIEW_PENDING / USER_APPROVAL_PENDING / NOT_DEPLOYED` | [德意志银行数字资产托管研究](./2026-11-12-deutsche-bank-digital-asset-custody/README.md) |
 | 2026-11-12 | 30天减少142亿美元稳定币：市场资金正在撤离，企业跨境支付会受影响吗？ | `ZH_V1_SELF_REVIEWED / INDEPENDENT_REVIEW_PENDING / USER_APPROVAL_PENDING / NOT_DEPLOYED` | [稳定币供应收缩与企业跨境支付](./2026-11-12-stablecoin-supply-payment-liquidity/README.md) |
 | 2026-11-11 | 从 Aave 到 Morpho，链上信贷正在补上传统银行的哪块拼图？ | `ZH_V1.1_APPROVED / EN_V1_LOCALIZED / SEO_GEO_PREPARED / COVER_SOURCE_SELECTED / ASSET_QA_PENDING / NOT_DEPLOYED` | [Aave–Morpho 链上信贷研究](./2026-11-11-aave-morpho-onchain-credit/README.md) |
 | 2026-11-11 | AI 可以复制代码，却复制不了信任：稳定币支付的竞争壁垒是什么？ | `ZH_V1_INDEPENDENT_REVIEWED / REVISION_REQUIRED / USER_APPROVAL_PENDING / NOT_DEPLOYED` | [AI、DeFi 护城河与支付信任研究](./2026-11-11-ai-defi-payment-trust/README.md) |
