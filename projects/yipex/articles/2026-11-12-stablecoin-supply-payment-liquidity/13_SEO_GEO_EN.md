@@ -15,7 +15,7 @@
 | Proposed English URL | `/resources/blog/stablecoin-supply-contraction-business-payments/` |
 | Category | Insights / Blog; confirm existing site contract |
 | Date published | **Unset** until actual release; never use the drafting date as a fake publication timestamp |
-| OG image | Source selected: Pexels 24244234, actual crop and website placement pending |
+| OG image | Source selected: Pexels 3057963 (Tom Fisk), verified source/license; binary asset and responsive QA pending |
 | Canonical | Self-reference at the actual production English URL |
 | Hreflang | `en` with counterpart `zh-CN` after both actual pages exist |
 
