@@ -9,7 +9,7 @@
 | Field | Proposed value |
 | --- | --- |
 | Article H1 | Stablecoin Supply Fell $14.2 Billion in 30 Days. Are Cross-Border Business Payments at Risk? |
-| SEO title | Stablecoin Supply Down $14.2B: What It Means for Business Payments \\| YiPex |
+| SEO title | Stablecoin Supply Down $14.2B: What It Means for Business Payments | YiPex |
 | Meta description | Glassnode reported a $14.2B net contraction in stablecoin supply over 30 days. Learn when lower liquidity could affect USDC conversion, payout quotes and cross-border supplier payments. |
 | Slug (proposed) | `stablecoin-supply-contraction-business-payments` |
 | Proposed English URL | `/resources/blog/stablecoin-supply-contraction-business-payments/` |
