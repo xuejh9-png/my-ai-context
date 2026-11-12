@@ -1,4 +1,4 @@
-# MEGA AI 推理市场｜中英文内容与 SEO/GEO 发布包
+# MEGA AI 推理市场｜双语文章与封面已齐备 · 工程接收包
 
 **已确定标题：**《AI 算力也能提前预订、转手交易？MEGA 想做一门新生意》
 
@@ -18,9 +18,22 @@
 - [11_SEO_GEO_ZH.md](./11_SEO_GEO_ZH.md)：中文搜索意图、关键词假设、Meta/Title、URL、FAQ 候选、Schema 和内链方案。
 - [12_SEO_GEO_EN.md](./12_SEO_GEO_EN.md)：独立英文 Query/Title/Meta/GEO、Schema、内链及路由方案。
 - [13_SEO_GEO_QA_and_Implementation_Gates.md](./13_SEO_GEO_QA_and_Implementation_Gates.md)：静态内容 QA、保留风险与工程门禁；不是线上页面验证。
+- [14_Visual_Need_and_Routing.md](./14_Visual_Need_and_Routing.md)：封面视觉用途判断、版式、语言资产归属与“不做正文图”的决策。
+- [15_Source_Rights_and_Asset_Manifest.md](./15_Source_Rights_and_Asset_Manifest.md)：Brett Sayles / Pexels 摄影来源、许可证、版权边界与图片二进制 Git SHA。
+- [16_Visual_QA_and_Placement_Map.md](./16_Visual_QA_and_Placement_Map.md)：两版 Hero/OG/列表卡的资产放置映射和待工程浏览器 QA。
+- [17_Codex_Implementation_Package.md](./17_Codex_Implementation_Package.md)：**交给工程即可执行**的双语内容、SEO、实体图像、CTA 隔离、构建及验收指令。
+- [18_Engineering_Preflight_and_Release_QA.md](./18_Engineering_Preflight_and_Release_QA.md)：完整交付清单和工程真实验收待办。
 
-**状态：** `ZH_SOURCE_APPROVED / EN_LOCALIZED / BILINGUAL_CONTENT_QA_PASSED / SEO_GEO_PREPARED / VISUAL_PENDING / NOT_DEPLOYED`。
+**状态：** `ZH_APPROVED / EN_CONTENT_QA_PASSED / SEO_GEO_PREPARED / COVER_BINARY_STAGED / READY_FOR_ENGINEERING / NOT_DEPLOYED`。
 
-**下一步：** Stage 9 的中英文 SEO/GEO 发布提案与静态 QA 已完成，尚未实际注册路由、生成网页或校验真实 SEO 流量。进入 Stage 10 Visual Routing / 真实封面来源与许可核验。官方白皮书仍未逐条一手核查；本次没有修改冻结正文、官网源码或部署。
+**下一步：** 内容/二审/英文/双语 QA/双语 SEO-GEO/封面筛选与实拍许可核验/实体 JPG 入 GitHub/视觉映射/工程实施指令都已完成，当前 **READY_FOR_ENGINEERING**。工程需实施站点路由、复制实体图片、执行中英桌面与移动浏览器 QA，获得负责人发布授权后才可部署。已批准中文和英文均未改写；官方 MEGA 白皮书全文未直接逐段核对的事实限制继续有效；当前仍 **NOT_DEPLOYED**。
 
 **新闻来源：** TechFlow 2026-11-12 https://www.techflowpost.com/article/35307 ；Bankless 2026-11-11 https://www.bankless.com/read/mega-s-30m-bet-on-inference-markets 。
+
+## 已选定封面预览
+
+![MEGA 文章封面 · 数据中心真实机架摄影](./assets/shared/server-racks-hero.jpg)
+
+- [Hero JPEG（1800×1013）](./assets/shared/server-racks-hero.jpg)
+- [OG JPEG（1200×630）](./assets/shared/og-1200x630.jpg)
+- 摄影：Brett Sayles / [Pexels #4508751](https://www.pexels.com/photo/server-racks-on-data-center-4508751/)；[Pexels License](https://www.pexels.com/legal-pages/license/)。为行业编辑性示意，并非 MEGA 设施或 YiPex 合作伙伴。与站内另一篇 AI 文章复用同源照片，已记录在素材 Manifest。
