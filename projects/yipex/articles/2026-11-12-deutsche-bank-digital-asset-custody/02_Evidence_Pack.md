@@ -58,3 +58,10 @@
 - [S5] PANews（用户研究交接来源）：https://www.panewslab.com/zh/articles/01a1cb5b-df82-76d6-80e5-7a8728bd6e82
 
 [S5] 本轮直接抓取未成功（Cache miss），不使用无法核实的独家细节。并未定位到德银 11 月 11 日官方完整新闻稿的稳定公开链接；上线事实由 [S2][S4] 交叉确认。
+
+## 七、二审后补充证据（2026-11-12）
+
+- [S6] Reuters 2026-10-16：德意志银行企业银行联席主管表示，德国启动后计划于 2027 年扩展至亚洲金融中心。属于管理层公开计划，不代表扩张已实现或当地获批：https://www.reuters.com/business/finance/deutsche-bank-prepares-crypto-custody-launch-targets-asia-growth-2026-10-16/
+- Reuters 转载核对：https://www.marketscreener.com/news/deutsche-bank-prepares-crypto-custody-launch-targets-asia-growth-ce785cdadb8ffe27
+- 本轮重查 https://digitalassets.db.com/ 跳转到暂不可用提示，与二审时的记录存在访问状态差异。相关风险措施仍有 [S1] 德银官方公告支持。
+- V1.1 仅添加 S6 相关计划，现有上线、资产支持、MoU、风险边界未改变。完整审查见 05_Review_Adjudication_V1.1.md。
