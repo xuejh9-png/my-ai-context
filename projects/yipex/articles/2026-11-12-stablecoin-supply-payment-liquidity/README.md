@@ -11,6 +11,7 @@
 | [01_Article_ZH_V1_SELF_REVIEWED.md](./01_Article_ZH_V1_SELF_REVIEWED.md) | 完整中文源正文V1（自审后） |
 | [02_Evidence_Pack.md](./02_Evidence_Pack.md) | 新闻一手来源、统计边界、商业场景与产品公开边界 |
 | [03_Self_Review.md](./03_Self_Review.md) | ChatGPT自审、已修正问题、二审重点 |
+| [04_Independent_Review_Package.md](./04_Independent_Review_Package.md) | 独立二审审稿包（已备，未执行） |
 
 **流程**：中文V1自审完成 → DeepSeek独立二审（待执行） → ChatGPT裁决与修订 → 负责人中文正文批准 → 英文本地化与双语QA → SEO/GEO → 视觉 → 网站实现与双语浏览器QA。
 
