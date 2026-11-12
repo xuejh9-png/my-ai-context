@@ -3,9 +3,9 @@
 Date: 2026-11-12 (Asia/Singapore)  
 **Status:** CONTENT_PARITY_QA_PASS / EDITORIAL_LOCALIZATION_REVIEWED / SEO_GEO_NOT_STARTED / NOT_DEPLOYED  
 **Authorized source:** User approved Chinese V1.1 in the current conversation.  
-**Chinese frozen article:** \`08_Approved_Article_ZH.md\`  
-**English localization:** \`09_Article_EN_V1_LOCALIZED.md\`  
-**Terminology glossary:** \`10_Bilingual_Terminology_Glossary.md\`
+**Chinese frozen article:** `08_Approved_Article_ZH.md`  
+**English localization:** `09_Article_EN_V1_LOCALIZED.md`  
+**Terminology glossary:** `10_Bilingual_Terminology_Glossary.md`
 
 ## 1. What was tested
 
@@ -68,8 +68,9 @@ Date: 2026-11-12 (Asia/Singapore)
 | Source URL parity | ZH 17 / EN 17; same URLs, PASS |
 | English draft approximate tokenized word count | 3325 (mechanical token approximation, not publication KPI) |
 | Banned branded-asset terms in English | 0, PASS |
-| Approved Chinese content source blob | \`5b27f0b3b8feb4515b744932c55a56db0e13b2b8\` |
-| English first localization content blob | \`e34e87e534e2e773ca0c1748b8848a30fc7ae99b\` |
+| Approved Chinese content source blob | `5b27f0b3b8feb4515b744932c55a56db0e13b2b8` |
+| English localization initial blob before QA-status update | `e34e87e534e2e773ca0c1748b8848a30fc7ae99b` |
+| English current final blob after QA-status update | `0f1a31ed410c9ebf516c7e716f10efb27f906323` |
 | Browser/SEO/asset/e2e QA | NOT_RUN |
 | Production publication | NOT_DEPLOYED |
 
