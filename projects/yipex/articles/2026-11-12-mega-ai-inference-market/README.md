@@ -1,4 +1,4 @@
-# MEGA AI 推理市场｜中英文正文已完成内容 QA
+# MEGA AI 推理市场｜中英文内容与 SEO/GEO 发布包
 
 **已确定标题：**《AI 算力也能提前预订、转手交易？MEGA 想做一门新生意》
 
@@ -15,9 +15,12 @@
 - [08_ZH_Approval_Record.md](./08_ZH_Approval_Record.md)：负责人批准中文 V1.1 的记录及冻结源 blob SHA。
 - [09_Article_EN_V1_LOCALIZED.md](./09_Article_EN_V1_LOCALIZED.md)：完整英文专业本地化 V1.0，约 3,867 词；未擅增商业事实。
 - [10_Bilingual_Content_QA_and_Glossary.md](./10_Bilingual_Content_QA_and_Glossary.md)：双语内容、数字、术语、引用及事实边界逐项 QA；Content Gate PASSED。
+- [11_SEO_GEO_ZH.md](./11_SEO_GEO_ZH.md)：中文搜索意图、关键词假设、Meta/Title、URL、FAQ 候选、Schema 和内链方案。
+- [12_SEO_GEO_EN.md](./12_SEO_GEO_EN.md)：独立英文 Query/Title/Meta/GEO、Schema、内链及路由方案。
+- [13_SEO_GEO_QA_and_Implementation_Gates.md](./13_SEO_GEO_QA_and_Implementation_Gates.md)：静态内容 QA、保留风险与工程门禁；不是线上页面验证。
 
-**状态：** `ZH_SOURCE_APPROVED / EN_LOCALIZED / BILINGUAL_CONTENT_QA_PASSED / SEO_GEO_PENDING / NOT_DEPLOYED`。
+**状态：** `ZH_SOURCE_APPROVED / EN_LOCALIZED / BILINGUAL_CONTENT_QA_PASSED / SEO_GEO_PREPARED / VISUAL_PENDING / NOT_DEPLOYED`。
 
-**下一步：** 中文审批、英文专业本地化及内容层双语 QA 已完成。下一阶段分别研究 ZH/EN SEO/GEO 关键词、Meta、FAQ 与落地页表达；之后进入视觉任务路由。MEGA 官方白皮书全文尚未成功逐条一手审计，仍需按原稿限定。当前仅为私有文章研究区，未修改官网正式页面、源码或执行部署。
+**下一步：** Stage 9 的中英文 SEO/GEO 发布提案与静态 QA 已完成，尚未实际注册路由、生成网页或校验真实 SEO 流量。进入 Stage 10 Visual Routing / 真实封面来源与许可核验。官方白皮书仍未逐条一手核查；本次没有修改冻结正文、官网源码或部署。
 
 **新闻来源：** TechFlow 2026-11-12 https://www.techflowpost.com/article/35307 ；Bankless 2026-11-11 https://www.bankless.com/read/mega-s-30m-bet-on-inference-markets 。
