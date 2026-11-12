@@ -94,3 +94,33 @@
 - 仍待核实的行业事实：规模、客户数、合同法律权益和市场准入；必要时以一手更新修正。
 - 下一步：ZH/EN 分别开展 SEO/GEO 和可引用内容结构，不改变已批准的中文源事实和英文语义。
 - 回滚：任何后续修改应使用普通 Git revert 或新的修订提交；先核实远端与其他协作者后续编辑，不强推、不覆盖。
+
+---
+
+## 2026-11-12 追加：Stage 9 ZH/EN SEO/GEO 编辑方案与规则 QA
+
+**本阶段权限和输入**：负责人连续指令“继续”，承接上一阶段 Stage 8 的下一项工作；仅允许制作 SEO/GEO 发布配置和 GitHub 协作记录，不自动授权新增官网页面或对外发布。
+
+**Context revision pinned**：开工读取 my-ai-context/main HEAD `d26b6350daaab0fedf4590a453e114cc1118d5ad`。读取本文中英批准稿与 Stage 8 双语 QA；网站仓库的 AGENTS、src/pages.mjs、src/content/resources.mjs、src/content/products.mjs 及现有 Article 数据结构只读检查。
+
+### 新增文件与实际 GitHub 提交
+- `projects/yipex/articles/2026-11-12-deutsche-bank-digital-asset-custody/08_SEO_GEO_ZH.md`：commit `34dfe2efb425c49a8eee42ccc7470fe636f34391`。
+- `09_SEO_GEO_EN.md`：初始 commit `e4266c8623426c5952b260adb956d7e98b52862d`，优化英文 Meta 后 commit `3303366fc4f2f7c8bb9adc628a2b7fb21e1cf636`。
+- `10_SEO_GEO_QA.md`：commit `97f52457538d6b28cd885990bdd9cdb6a42d7d24`。
+- 当前文章目录 README 状态：commit `decee191f4c50e2fe317538f2da2520fd9aa7540`。
+- 文章总索引状态：commit `db0ee3415705006b67aaff800d731979b74a3f12`。
+
+### 事实与搜索规则
+- H1 均等于已批准相应语种标题；原文 6 个 H2 在两个 SEO/GEO 包内逐字保留。
+- 相同建议 slug（尚未创建）：`deutsche-bank-digital-asset-custody-stablecoin`，ZH `/zh/resources/blog/.../`，EN `/resources/blog/.../`；正式路由和 canonical 仍未实施。
+- ZH SEO Title 31 字符/Meta 65 字符；EN Title 56 字符/Meta 经初稿 171 压缩至 145 字符，未改变事实主张。
+- 两语正文 [1]–[5] 源 URL 同号完全一致。只有批准稿来源和风险限制可用于对外文案。
+- Google 官方 2026-05/06 已弃用 FAQ rich result；两份文档均避免过时 FAQPage 做法。Google 官方 AI 搜索建议以原始分析和基础 SEO 为主，未引入多余 llms.txt 或伪造 AI 可见性指征。
+- 禁用 USDT、Tether、泰达、CNY、HKD 在拟公开 Title/Meta 中零命中；QA 文件内列示禁用术语作为检查说明，不构成网页内容。
+
+### 验收与风险
+- **已跑**：GitHub 读取中英正文和新 SEO 文件后执行标题、H2、slug、URL、一致性及元数据禁用术语静态比对，PASS。详细报告在 10_SEO_GEO_QA.md。
+- **未跑**：本地网站构建、浏览器、真实新 URL、站点地图、Schema 实际渲染、Rich Results Test、Search Console、索引收录及生产部署；这些一律 NOT VERIFIED。
+- **SEO 数据缺口**：无实际搜索量/CPC/排名与业务归因，关键词均为研究假设，不宣称 SEO 见效。
+- **下一 Gate**：Visual Need & Routing → 素材来源/授权/VI 审查 → 工程实现及真实 QA，且继续遵守编辑与正式发布边界。
+- **回滚**：新增文件可通过普通 git revert 对应提交撤回，并将目录索引做追溯修订；禁止强推、覆盖他人更新。站点未部署，不存在本轮生产环境回滚。
