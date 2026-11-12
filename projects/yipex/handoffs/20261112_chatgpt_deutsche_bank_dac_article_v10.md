@@ -37,3 +37,32 @@
 - 下一动作：独立二审并反馈具体问题 → ChatGPT 证据裁决及修订 → 负责人批准正文 → 后续 SOP。
 - 回滚：若需撤回本轮内容提交，应核实当前远端状态及有无他人后续修订，使用普通 Git revert 或新增修正提交，**不强推、不删除别人的记录**。
 - 网站生产：NOT_DEPLOYED；不存在本轮需要执行的生产回滚。
+
+---
+
+## 2026-11-12 追加：DeepSeek 二审 PASS → ChatGPT 裁决 → 中文 V1.1
+
+### 上下文与范围
+- 本阶段读取 my-ai-context/main 远端 HEAD：b0068c56a9d8a5e4b440087722ea4bb810fa232b（裁决前检索到的远端版本）。
+- 仅修订私有文章编辑候选稿。DeepSeek 二审由 WorkBuddy 保存为 04_DeepSeek_Independent_Review.md，结果 PASS，无阻断/必改项；用户指令是“二审好了继续”，并不是“正文已批准”。
+- 未进入英文、SEO/GEO、视觉、官网工程及生产部署。D-074 USDC-only 仍有效。
+
+### 变更提交
+- 新增 V1.1 正文：projects/yipex/articles/2026-11-12-deutsche-bank-digital-asset-custody/01_Article_ZH_V1.1_REVIEW_RESOLVED.md，提交 53e3b137e193a349ee13e59d6ca7ac6286d31f38。
+- 新增裁决记录：05_Review_Adjudication_V1.1.md，提交 615c2e6a3559a250c52fefc10778f6dbe0fae207。
+- 补充 Evidence Pack 2027 亚洲拓展计划及网页访问状态差异，提交 89b3b5f3ec880aba0c642607f32c3050ea3b7baa。
+- 更新文章目录 README，提交 a0dc317ec05a2734c72f60236ff9f58cb4b00c38。
+- 更新文章总索引，仅替换本稿状态，提交 e3217343bcada30e22481076fceb52cade1b2bee。
+
+### 裁决要点
+- 采纳可选的 2027 亚洲市场扩展计划，引用 Reuters 2026-10-16 报道，明确不是已落地或监管批准。
+- EURAU 继续使用官方笼统分类，不擅自解释成黄金挂钩代币。
+- 保留托管/结算及四类风险分析，不修改 YiPex 产品与监管事实。
+- 对 DeepSeek 声称“来源真实可访问”的表述做来源访问差异记录；本轮 digitalassets.db.com 返回暂不可用，官方 9 月公告和 Reuters 等可核对来源仍支持核心事实。
+
+### 校验与未完成
+- 提交前静态检查：V1.1 中文 4,015 汉字，6 个 H2，[1]–[5] 来源均引用并列出，YiPex 公开禁用资产术语扫描 0 命中；与 V1.0 差异限于状态、2027 段落和新增引用。
+- 本轮对 GitHub 远端的逐文件回读将于此交接写入后执行；若有失败应如实报告，不得假称部署。
+- 未完成：负责人对中文 V1.1 正文明确批准、English Localization、双语 QA、SEO/GEO、视觉、Browser/Mobile QA、正式上线。
+- 当前状态：ZH_V1.1_REVIEW_RESOLVED / USER_APPROVAL_PENDING / NOT_DEPLOYED。
+- 回滚：先对照最新远端确认没有他人后续修改，再通过普通 Git revert 或新增修订提交恢复文章目录与索引；保留审计历史，不强推。
