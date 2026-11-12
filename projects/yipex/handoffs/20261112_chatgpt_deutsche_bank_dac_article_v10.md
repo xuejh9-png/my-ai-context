@@ -66,3 +66,31 @@
 - 未完成：负责人对中文 V1.1 正文明确批准、English Localization、双语 QA、SEO/GEO、视觉、Browser/Mobile QA、正式上线。
 - 当前状态：ZH_V1.1_REVIEW_RESOLVED / USER_APPROVAL_PENDING / NOT_DEPLOYED。
 - 回滚：先对照最新远端确认没有他人后续修改，再通过普通 Git revert 或新增修订提交恢复文章目录与索引；保留审计历史，不强推。
+---
+
+## 2026-11-12 追加：负责人批准中文 V1.1 → 英文本地化与双语内容 QA
+
+### 负责人批准与冻结
+- 负责人当前消息明确：德意志银行文章中文 V1.1 正文通过，按 YiPex SOP 进入英文专业本地化与双语内容 QA，完成后同步 GitHub。
+- 开始时读取 my-ai-context/main：f4c2a5069b92f6c4f529193876105b2bb584e895。
+- 中文冻结路径 `projects/yipex/articles/2026-11-12-deutsche-bank-digital-asset-custody/01_Approved_Article_ZH.md`；仅调整文首审批元信息并更正引用数量，正文与 `01_Article_ZH_V1.1_REVIEW_RESOLVED.md` 完全一致；提交 `0c358897646973bc75340d0066657c70b7fd818f`。
+
+### 本轮新增文件与提交
+- 英文正式本地化稿 `02_Article_EN_V1_LOCALIZED.md`：`c6b5926ec15d4606bfcbfba1657cc6b6840f2d6e`。
+- 双语术语表 `07_Bilingual_Terminology_Glossary.md`：`b2834fe1673d262cfc4989a2dccba6b427425c53`。
+- 双语内容 QA `06_Bilingual_Content_QA.md`：`04236f70667a24e10041fcde2727fe270b53593f`。
+- 文章 README 状态更新：`55f34ef3ec5f53654f70fb5194b6666cb353ebbd`。
+- 文章总索引状态更新：`eb6892e06938d670234263dd83841ec0e60c1e9c`。
+
+### 静态与语义验收
+- 英文词数约 2,466；ZH/EN 6/6 个 H2；五条编号来源 URL 逐号完全一致；PANews 原始研究线索保留。
+- 9 项独立程序化双语检查（托管与付款区别、风险类型、年份计划、假设金额、来源映射、合作禁区等）最终 9/9 PASS；最初一个大小写严格匹配的假阴性修正后重跑通过，不修改内容绕过风险。
+- 双语人工编辑对照见 QA 文件：保持五种德银初期资产列示、11 月 11 日初期付费客户上线、基金仍在探索、2027 亚洲仅属计划、100 万 USDC 只是假设、四类风险及资产保管与法币支付分离。
+- 英文正文 USDT/Tether/泰达/CNY/HKD 0 命中；没有扩大 YiPex 的实际国家、币种、支付渠道、托管架构或商业承诺；D-074 不变。
+
+### 状态与下一步
+- 本轮完成：`ZH_SOURCE_APPROVED / EN_LOCALIZED / BILINGUAL_CONTENT_QA_PASSED`。
+- 尚未执行：各语种 SEO/GEO、视觉素材与许可、官网代码实施、桌面/移动端浏览器 QA、正式部署。`NOT_DEPLOYED`；未把 GitHub 内容存档说成网站上线。
+- 仍待核实的行业事实：规模、客户数、合同法律权益和市场准入；必要时以一手更新修正。
+- 下一步：ZH/EN 分别开展 SEO/GEO 和可引用内容结构，不改变已批准的中文源事实和英文语义。
+- 回滚：任何后续修改应使用普通 Git revert 或新的修订提交；先核实远端与其他协作者后续编辑，不强推、不覆盖。
