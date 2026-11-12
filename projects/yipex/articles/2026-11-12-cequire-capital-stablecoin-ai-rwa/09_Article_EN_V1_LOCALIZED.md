@@ -1,6 +1,6 @@
 # A $100 Million Bet on the Future: Stablecoins, AI Payments—Who Will Win Next?
 
-> Approved-source English localization V1.0 | 2026-11-12 | LOCALIZATION_COMPLETE / BILINGUAL_QA_PENDING / NOT_DEPLOYED. This English edition is derived exclusively from the user-approved Chinese V1.1. It has not been published to the YiPex website. References [1]–[11] correspond to the sources listed below.
+> Approved-source English localization V1.0 | 2026-11-12 | EN_LOCALIZED / BILINGUAL_CONTENT_QA_PASS / EDITORIAL_APPROVED / NOT_DEPLOYED. This English edition is derived exclusively from the user-approved Chinese V1.1. It has not been published to the YiPex website. References [1]–[11] correspond to the sources listed below.
 
 For a payments company seeking revenue today, the proposition is straightforward: help a customer complete a transaction, then charge for the service. Betting on the next generation of financial infrastructure is far less simple. Will payment instructions come from AI agents? Could companies hold part of their idle cash in tokenized funds? And which institutions will ultimately handle clearing and settlement?
 
