@@ -2,7 +2,7 @@
 
 **已确认标题**：《银行也开始替客户保管稳定币了：德意志银行这次迈出了哪一步？》
 
-**当前状态**：`ZH_SOURCE_APPROVED / EN_LOCALIZED / BILINGUAL_CONTENT_QA_PASSED / SEO_GEO_PENDING / NOT_DEPLOYED`
+**当前状态**：`ZH_SOURCE_APPROVED / EN_LOCALIZED / BILINGUAL_CONTENT_QA_PASSED / SEO_GEO_PACK_QA_PASSED / VISUAL_PENDING / NOT_DEPLOYED`
 
 ## 已批准中文与英文本地化
 
@@ -22,7 +22,12 @@
 
 ## 下一 Gate
 
-按 YiPex SOP，开始 **ZH/EN SEO/GEO（分别研究各语种查询与标题、Meta、H1/H2、FAQ/Schema）**。内容 Gate 通过并不代表网站实施/浏览器 QA/正式发布已完成。
+Stage 9 SEO/GEO 双语发布配置已准备并完成文档 QA：
+- [08_SEO_GEO_ZH.md](./08_SEO_GEO_ZH.md)：中文查询意图、Title/Meta/H1、GEO 事实锚点、hreflang 和工程规范。
+- [09_SEO_GEO_EN.md](./09_SEO_GEO_EN.md)：英文独立查询研究及相同业务边界的发布配置。
+- [10_SEO_GEO_QA.md](./10_SEO_GEO_QA.md)：来源稿对照、规则更新及静态验收证据。
+
+**下一 Gate**：Visual Need & Routing → 真实封面素材检索与版权/VI 适配 → 工程实现与 QA；以上新增文件只是提案，不代表路由存在、Google 索引或官网上线。
 
 **公开口径**：YiPex 仅对外展示 USDC（D-074）。第三方德银托管及资产信息不能转化成 YiPex 产品承诺。独立媒体事实若出现更新，应再做事实复核。
 
