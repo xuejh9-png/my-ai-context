@@ -2,7 +2,7 @@
 
 > YiPex Insights | English localization of the approved Chinese source | 16 November 2026
 >
-> Editorial status: EN_V1_LOCALIZED / BILINGUAL_QA_PENDING / NOT_DEPLOYED. Source of record: \`04_Article_ZH_V2_EDITORIAL.md\` (blob SHA \`61d71c4f8e91a3718cbe28e7b511874e52397775\`). References [1]–[5] identify the primary sources used by the approved article. This is a localization of a regulatory analysis, not a legal opinion or an announcement of YiPex's ability to operate in Türkiye.
+> Editorial status: EN_V1_LOCALIZED / BILINGUAL_CONTENT_QA_PASS / NOT_DEPLOYED. Source of record: \`04_Article_ZH_V2_EDITORIAL.md\` (blob SHA \`61d71c4f8e91a3718cbe28e7b511874e52397775\`). References [1]–[5] identify the primary sources used by the approved article. This is a localization of a regulatory analysis, not a legal opinion or an announcement of YiPex's ability to operate in Türkiye.
 
 When a country begins licensing crypto-asset trading platforms, does that mean the stablecoins traded on those platforms are already subject to a comprehensive regulatory framework?
 
@@ -14,7 +14,7 @@ To understand the FSB's findings, it helps to separate **the authorization of se
 
 ## 1. What Does Licensing a Crypto Platform Actually Cover?
 
-This regulatory debate concerns a substantial market. According to the FSB report, Türkiye's annual crypto-asset trading volume was close to **US$200 billion in 2025**. The authorities reported more than **7.1 million crypto-asset accounts**, associated with approximately **5.3 million account holders or entities**.[1] These figures describe the broader crypto-asset market. **They are not stablecoin transaction volumes, stablecoin payment volumes, or a count of distinct stablecoin users.**
+This regulatory debate concerns a substantial market. According to the FSB report, Türkiye's annual crypto-asset trading volume was close to **US$200 billion in 2025**. The authorities reported more than **7.1 million crypto-asset accounts**, corresponding to approximately **5.3 million entities**.[1] These figures describe the broader crypto-asset market. **They are not stablecoin transaction volumes, stablecoin payment volumes, or a count of distinct stablecoin users.**
 
 Türkiye's regulatory reforms predate the FSB review. In July 2024, amendments to capital markets legislation brought crypto-asset service providers under the oversight of the Capital Markets Board (CMB). On 13 March 2025, the CMB announced two implementing communiqués addressing requirements that include establishment and operating authorization, internal controls, risk management, audits, trading activities, custody, and capital adequacy.[4]
 
