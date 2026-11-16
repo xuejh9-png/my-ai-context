@@ -1,0 +1,21 @@
+# YiPex / Circle × Tazapay｜2026-11-16 双语文章与工程交接
+
+- **开工 Context revision pinned**：`b11a113004b35818a33e548d348d780089f2caa0`；开工 website 源码 HEAD：`161112c0f15eefb548484116afa50294e007899b`；后续 Agent 开工前重新核对，不能认为永远最新。
+- **批准**：用户 2026-11-16「批准继续」，批准上轮中文 V1.2 正文及继续后续发布准备工作。
+- **实际写入**：冻结中文正文、英文全文、本地化 QA、中英文 SEO/GEO、封面来源/权利审查、素材映射、工程实施任务书、README 更新。
+- **工单**：[yipex-website #20](https://github.com/xuejh9-png/yipex-website/issues/20)；工程尚未实现、未部署。
+- **本轮内容文件回读 Git blob SHA**：
+  - `05_Approved_Article_ZH.md` — `f9f968b097e1dcd31d43eb853fc9d3ed8e25e8f5` (10367 chars)
+  - `06_Approved_Article_EN.md` — `37f6a7615b09998507c3077964162941467ec558` (26845 chars)
+  - `07_Bilingual_Content_QA_and_Glossary.md` — `7676b900a0213b1e9f429b56bf891da46ca263ec` (2527 chars)
+  - `08_SEO_GEO_ZH.md` — `9f63dee32d9cfa8be31addffc356063b9c58d7db` (2833 chars)
+  - `09_SEO_GEO_EN.md` — `1ee5e4123b883ee35cb4abbce077849ad67d0137` (5289 chars)
+  - `10_Visual_Asset_and_Source_License_Manifest.md` — `bcfeda8e9bfddc0d045928f6e3bf515551c47d32` (2614 chars)
+  - `11_Material_Placement_Map.md` — `e53cbd62dc669c69c2ea0424d4a2bdb01ea44242` (783 chars)
+  - `12_Engineering_Implementation_Package.md` — `61bbcab8c9dc47001b36987782f69f26467dfbad` (4165 chars)
+  - `README.md` — `9a511f86a2ba569a4568e42914157ff2f9bcfbc9` (1692 chars)
+- **实际静态回读 QA**：ZH/EN H2 6/6；H3 15/15；来源编号各 1,2,3,4,5,6,7,8；正文 D-074 禁用词 0 命中；双语 SEO 存在；未擅自添加 FAQ；资料下载阻塞据实记录。
+- **当前状态**：`ZH_APPROVED / EN_LOCALIZED / BILINGUAL_CONTENT_GATE_PASS / SEO_PREPARED / HERO_SOURCE_SELECTED / ASSET_PENDING / ISSUE_OPEN / NOT_DEPLOYED`。
+- **未完成**：原图高清字节下载、压缩图/正式裁切、素材视觉验收、官网代码实现、构建/回归/浏览器真实截图、移动端 360/375/390/414px、CTA 健康检查、部署与真实线上索引。
+- **关键风险**：源图的 Unsplash 许可与页面已查，但本环境 DNS 下载失败；未获得本地图像。旧公开页面的搜索引擎缓存有旧币种内容，新文章的发布及目标内链必须通过 D-074 全站公开产物复核；不能伪报已清理。
+- **证据与回滚**：目前只修改上下文仓库，`yipex-website` 源码没有任何由本轮产生的提交或线上部署。撤销本轮新增文档可用普通 `git revert` 指定提交，不强推，也不覆盖旧中文二审文件。发布必须待执行 Agent 按 Issue 真实完成后回填源码 SHA 和完整测试输出。
