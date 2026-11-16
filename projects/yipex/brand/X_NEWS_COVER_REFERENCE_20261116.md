@@ -8,7 +8,8 @@
 - **原始 PNG（实际云端文件，需相应 Google Drive 权限）**：[YiPex_X_Brazil_Stablecoin_Editorial_20261116_STYLE_REFERENCE_ONLY.png](https://drive.google.com/file/d/1eXWC3IBno3A_kZN2MxeUuPEBjF2SdnU8/view?usp=drivesdk)
 - Drive 文件 ID：`1eXWC3IBno3A_kZN2MxeUuPEBjF2SdnU8`；连接器已确认图片上传成功，并回读元数据：`image/png`、`2,082,892 bytes`、未共享。
 - 原始会话输出尺寸：**1672 × 941**，16:9 近似比例；本地 SHA-256：`2633f64712ced8fa2d53bb19e88bcbf38aef39c902a9b9d1963950a5bea5f8fc`。
-- **存储边界**：GitHub 存在**此图的资产登记、链接、策划与 QA 规范**；原 PNG 字节存于 Google Drive，**没有上传到 GitHub 仓库**。请勿把这项记录写成“GitHub 已收录原 PNG”。Drive 目前为私有，仅有权限的团队成员能打开。
+- **GitHub 原图无损封装**：[原 PNG 嵌入式 SVG（1672 × 941）](assets/20261116_brazil_stablecoin_cover_STYLE_REFERENCE_ONLY.svg)；GitHub Git blob `8a1509236797b11465e5e11020c87849d6b39bcf`，GitHub 提交 `6c39146cf074ef69a679247b614e7fe2438500e8`。该 SVG 使用 `<image href="data:image/png;base64,...">` **无损封装原 PNG 字节**，不是独立的 `.png` 仓库文件。已通过 GitHub blob 回读核对嵌入内容长度和 PNG 签名；**未执行浏览器渲染 QA**。
+- **存储边界**：GitHub 现同时保存**此图的可读取无损 SVG 封装、资产登记、策划与 QA 规范**；Google Drive 保留原生 PNG 文件且目前为私有，仅有权限的团队成员能访问。不得把 SVG 封装误称为“GitHub 已存独立 PNG 文件”或“正式发布图已审核”。
 
 ## 原新闻与配文语境
 
