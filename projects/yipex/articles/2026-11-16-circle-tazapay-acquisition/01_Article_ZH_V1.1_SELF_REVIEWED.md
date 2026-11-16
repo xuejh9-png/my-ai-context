@@ -288,7 +288,7 @@ Circle 拟收购 Tazapay，并不意味着稳定币跨境支付的问题已经�
 
 [3] Circle，2026-04-08，*Circle Launches CPN Managed Payments, a Full-Stack Platform for Seamless Stablecoin Settlement*。https://www.circle.com/pressroom/circle-launches-cpn-managed-payments-a-full-stack-platform-for-seamless-stablecoin-settlement
 
-[4] Circle / SEC，2026-11-04，*Circle Reports Third Quarter 2026 Results*；Q3 末 CPN 年化 TPV 413 亿美元。10 月 30 日超过 580 亿美元的运行规模来自同期财报电话会管理层发言，非全年累计支付量。https://www.sec.gov/Archives/edgar/data/1876042/000187604226000309/finalq3epr-110326.htm
+[4] Circle / SEC，2026-11-04，*Circle Reports Third Quarter 2026 Results*；Q3 末 CPN 年化 TPV 413 亿美元：https://www.sec.gov/Archives/edgar/data/1876042/000187604226000309/finalq3epr-110326.htm 。10 月 30 日超过 580 亿美元的年化运行规模来自 Circle 官方《Q3 2026 Earnings Call Transcript》（11 月 4 日管理层发言，第 3–4 页），非全年累计支付量：https://s206.q4cdn.com/265218871/files/doc_earnings/2026/q3/transcript/Q326-Earnings-Transcript.pdf 。
 
 [5] Circle Help Center，*Circle Payments Network (CPN) Fiat Payouts overview*；CPN 网络的 OFI/BFI 角色、机构结算与当地货币付款。https://help.circle.com/support/en/circle-payments-network-cpn-fiat-payouts-overview?id=kb_article_view&sysparm_article=KB0010510
 
