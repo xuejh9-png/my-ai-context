@@ -1,5 +1,7 @@
 # YiPex — Current Status
 
+> **2026-11-16 · X 原生冷启动试运营 V1.1（DOCUMENTED / PILOT READY / NOT_PUBLISHED）**：根据负责人本轮明确反馈，纠正将 X 当官网洞察二次分发的误读；当前执行入口为 [X 冷启动运营执行方案 V1.1](YIPEX_X_COLD_START_OPERATIONS_20261116_V1.1.md)。按 P0 支付 SaaS/PSP/Fintech 生态合作方、P1 企业支付用户、P2 圈层节点找人，优先真实 X 讨论与回复式增长，再视证据制作 Quote/原生内容；官网每日至少四篇洞察仅为可选研究资产，不形成 X 日更配额。计划 11/16–12/13 四周人工试运营，预算平均 45–60 分钟/工作日；首周建立 30–40 个观察账号并核对主页/咨询承接。D-066 人工最终发布、D-070 工作台转稿规则、D-074 官网 USDC-only 边界保持不变；**没有真实 X 互动、发布或有效 Lead 验证**。V1.0 保留为历史参考。[V1.0 历史参考](YIPEX_X_INBOUND_DISTRIBUTION_PLAYBOOK_20261116_V1.0.md)。
+
 > **2026-11-06 · 工作台已回退至本聊天交付版（ROLLBACK_VERIFIED / NOT_DEPLOYED）**：负责人要求恢复`ede8395`，新普通提交`f87441bbf52f1f76f7711b0d62e75971b98cf074`的完整Git树与目标完全相同。后续8提交保留历史；本机App0.7.2/策略1.8正常打开，现有10篇文章、正式三表、研究/选择记录、配置均未回退或改写。752项与回退前801项同一2个失败ID；未付费生成、未发布。新版批次候选与旧策略不兼容，仍保留档案，界面提示重新生成。后续自动修订/保留/标题选择功能已按负责人要求撤销，不按历史交接继续施工。详见[本轮交接](handoffs/20261106_codex_restore_ede8395.md)。
 
 > **2026-11-03 · VI 共享资料 V1.1（文档发布 / 素材内容不变）**：按负责人反馈调整提示词式语气，PDF 改为正式品牌手册章节，字体对齐官网实际 `Inter → 系统字体 → PingFang SC / Microsoft YaHei` 回退；PDF 和 HTML 加入负责人提供的真实官网字体截图作视觉基准，Word 指定 PingFang SC。资料库入口 [brand/README.md](brand/README.md) 已同步；PDF 9 页、Word 4 页、ZIP 13 个条目，61 条资产路径未变。此次仅修改 GitHub 文档和会话交付文件，未更改官网源码/部署。详见 [交接记录](handoffs/20261103_chatgpt_vi_brandkit_v11_typography_editorial.md)。
