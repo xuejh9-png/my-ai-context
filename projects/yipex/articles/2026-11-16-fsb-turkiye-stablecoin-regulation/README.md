@@ -6,7 +6,7 @@
 
 **日期：**2026-11-16
 
-**当前状态：** `ZH_SOURCE_APPROVED / EN_V1_LOCALIZED / BILINGUAL_CONTENT_QA_PASS / SEO_GEO_PENDING / NOT_DEPLOYED`
+**当前状态：** `ZH_SOURCE_APPROVED / EN_V1_LOCALIZED / BILINGUAL_CONTENT_QA_PASS / SEO_GEO_BILINGUAL_PACKAGE_PREPARED / STATIC_QA_PASS / VISUAL_ASSET_PENDING / NOT_DEPLOYED`
 
 **负责人审批：** 本轮对话明确「通过下一步」，批准中文 V2（blob SHA `61d71c4f8e91a3718cbe28e7b511874e52397775`），授权进入英文专业本地化和双语内容 QA。**该批准不扩展为官网上线授权**。详情见 [07中文批准记录](./07_ZH_Source_Approval_Record.md)。
 
@@ -22,6 +22,10 @@
 8. [08｜英文专业本地化正式文本 V1](./08_Article_EN_V1_LOCALIZED.md)
 9. [09｜双语内容一致性 QA 与本篇术语表](./09_Bilingual_Content_QA_and_Glossary.md)
 
+- [10｜中文独立 SEO/GEO 发布包](./10_SEO_GEO_ZH.md)
+- [11｜英文独立 SEO/GEO 发布包](./11_SEO_GEO_EN.md)
+- [12｜双语 SEO/GEO 发布包静态 QA（19/19）](./12_Stage9_SEO_GEO_QA.md)
+
 ## 当前完成范围
 
 - **ZH V2 已批准**，以源文件 blob SHA 冻结事实、数字、边界和论证。旧文件保留作为原始审批底稿，文件正文原有“待批准”头部是当时的历史状态，由后续 07 批准记录正式覆盖。
@@ -32,6 +36,8 @@
 
 ## 下一步（尚未执行）
 
-**Stage 9：分别开展ZH与EN真实Query / Keyword研究，完成两个独立的SEO/GEO发布包**（含各语言Title/H1、Meta、Heading/FAQ、内链、引用/Schema等；不得把中文查询机械翻译成英文查询）。随后才进入Visual Need & Routing、图片版权和视觉 QA、Implementation、Bilingual Browser QA、Mobile Layout QA；任何正式部署仍须依已批准工作流和授权执行。
+**Stage 10：Visual Need & Routing**。首先确定该文章是否真的需要视觉，以及封面能否采用来源和授权明确的现成素材；完成Rights QA与ZH/EN及移动端检查，批准封面和OG资产之后，再组装交给工程的正式包。不能为了有图而随意生成，也不能在未批准前指定SEO包中的OG图为真实资产。
 
-**未完成/不得写作已完成：** 实际搜索需求验证、双语SEO/GEO、视觉素材、工程构建、浏览器QA、手机端QA、官网部署。当前状态始终为 `NOT_DEPLOYED`。
+**特别说明：**SEO/GEO包完成只代表元数据与检索呈现建议已准备；中文长尾词未获真实搜索量验证，英文有相关搜索结果证据但没有精确关键词流量，GSC、转化、有效Lead等仍`NOT VERIFIED`。本轮未改变两份已批准正文，未修改官网源码或上线。
+
+**未完成：**素材版权与视觉QA、工程构建、浏览器QA、手机端QA、官网部署。当前仍为`NOT_DEPLOYED`。
