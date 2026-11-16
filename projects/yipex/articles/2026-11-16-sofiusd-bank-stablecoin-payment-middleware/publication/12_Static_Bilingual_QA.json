@@ -1,0 +1,29 @@
+{
+  "task": "YiPex SoFiUSD Polygon publication 2026-11-16",
+  "source": "approved Chinese V1.1; English reviewed for claim parity",
+  "static_qa": "PASS",
+  "static_qa_run": "python qa_static.py on final bilingual candidates and four local SVG source files",
+  "checks": {
+    "six_sections_each": true,
+    "nine_sources_each": true,
+    "restricted_terms_zero": true,
+    "verified_numbers_bilingual": true,
+    "svg_xml_well_formed": true,
+    "public_candidates_internal_note_free": true
+  },
+  "cover_override": {
+    "new_photo": "Rafael Rodrigues Pexels #36652829",
+    "repo_text_search_no_duplicate": true,
+    "image_binary_available": false,
+    "source_photo_dedup_verified": false,
+    "hero_og_crop_verified": false,
+    "old_visuals_prohibited": true
+  },
+  "engineering": {
+    "site_build": "NOT RUN",
+    "browser_qa": "NOT RUN",
+    "mobile_qa": "NOT RUN",
+    "production_deployment": "NOT RUN"
+  },
+  "note": "Static QA is on local source package; GitHub file transfer will be verified separately; no production assertions."
+}
