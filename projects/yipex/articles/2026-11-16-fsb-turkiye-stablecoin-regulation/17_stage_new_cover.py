@@ -91,7 +91,9 @@ def main() -> None:
         raise SystemExit(f"Source version changed: dimensions {im.size}, expected {EXPECTED_SIZE}")
     check_duplicate(im, raw_digest, asset_root, destination)
     destination.mkdir(parents=True, exist_ok=True)
-    originals = destination / "original-commons.jpg"
+    provenance_dir = root / "docs" / "editorial" / SLUG
+    provenance_dir.mkdir(parents=True, exist_ok=True)
+    originals = provenance_dir / "original-commons.jpg"
     originals.write_bytes(raw)
 
     outputs = [
@@ -109,7 +111,7 @@ def main() -> None:
         "rights_notes": "The photo depicts Istanbul, not the FSB, CMB, TCMB or YiPex premises.",
         "required_next_gate": "Visual QA and bilingual browser/mobile QA; manual commit only after review"
     }
-    (destination / "source-provenance.json").write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    (provenance_dir / "source-provenance.json").write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(json.dumps(report, indent=2, ensure_ascii=False))
     print("STAGED, NOT APPROVED: inspect all crops before committing/publishing.")
 
