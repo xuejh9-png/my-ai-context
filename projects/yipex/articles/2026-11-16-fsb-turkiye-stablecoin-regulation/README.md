@@ -1,32 +1,37 @@
 # FSB土耳其稳定币监管同行评估｜YiPex文章研究
 
-**标题：**《加密平台开始持牌，稳定币监管却还留着空白？FSB 点出土耳其的关键问题》
+**中文标题：**《加密平台开始持牌，稳定币监管却还留着空白？FSB 点出土耳其的关键问题》
+
+**英文标题：** *Crypto Platforms Are Moving Toward Licensing. Why Does Türkiye Still Have a Stablecoin Regulatory Gap?*
 
 **日期：**2026-11-16
 
-**当前状态：** `ZH_V2_EDITORIAL_REVISED / SELF_REVIEW_DONE / INDEPENDENT_REVIEW_DONE(CONDITIONAL_PASS) / ADJUDICATION_DONE / USER_APPROVAL_PENDING / NOT_DEPLOYED`
+**当前状态：** `ZH_SOURCE_APPROVED / EN_V1_LOCALIZED / BILINGUAL_CONTENT_QA_PASS / SEO_GEO_PENDING / NOT_DEPLOYED`
 
-**授权说明：** 负责人「批准继续」用于本轮中文修订、审稿裁决及GitHub交接，**不等于批准中文定稿或授权英文、SEO、视觉、网站发布**。GitHub提交不代表官网上线。
+**负责人审批：** 本轮对话明确「通过下一步」，批准中文 V2（blob SHA `61d71c4f8e91a3718cbe28e7b511874e52397775`），授权进入英文专业本地化和双语内容 QA。**该批准不扩展为官网上线授权**。详情见 [07中文批准记录](./07_ZH_Source_Approval_Record.md)。
 
-## 文件与证据
+## 文件索引
 
-1. [01｜原始中文V1（只读历史基线）](./01_Article_ZH_V1_DRAFT.md)
-2. [02｜Evidence Pack（原稿阶段来源与边界）](./02_Evidence_Pack.md)
-3. [03｜DeepSeek独立二审（CONDITIONAL_PASS）](./03_Independent_Review_2nd.md)
-4. [04｜中文V2编辑修订稿（当前待批准稿）](./04_Article_ZH_V2_EDITORIAL.md)
-5. [05｜ChatGPT逐项裁决（M1–M5和6项MINOR）](./05_ChatGPT_Adjudication.md)
-6. [06｜ChatGPT补充自审（真实执行顺序记录）](./06_ChatGPT_Self_Review.md)
+1. [01｜原始中文 V1（历史基线）](./01_Article_ZH_V1_DRAFT.md)
+2. [02｜Evidence Pack（原稿来源与边界）](./02_Evidence_Pack.md)
+3. [03｜DeepSeek 独立二审（CONDITIONAL_PASS）](./03_Independent_Review_2nd.md)
+4. [04｜获批准的中文 V2 源正文](./04_Article_ZH_V2_EDITORIAL.md)
+5. [05｜ChatGPT 逐项裁决](./05_ChatGPT_Adjudication.md)
+6. [06｜ChatGPT 补充自审](./06_ChatGPT_Self_Review.md)
+7. [07｜负责人中文源正文批准记录](./07_ZH_Source_Approval_Record.md)
+8. [08｜英文专业本地化正式文本 V1](./08_Article_EN_V1_LOCALIZED.md)
+9. [09｜双语内容一致性 QA 与本篇术语表](./09_Bilingual_Content_QA_and_Glossary.md)
 
-## 进展
+## 当前完成范围
 
-- 独立二审已核验5个来源，提出5项必须修改及6项可选优化；本次M1–M5均完成定点修订。
-- 修订稿补入2021支付规则与电子货币分类关系、FSB维持外币稳定币境内支付防护的建议，以及2025年整体加密资产交易额/账户量级。
-- 删除多余元话语、重复总结；保留监管事实、发行机制、跨境风险与企业核验问答。
-- 根据FSB报告第6页，第1节近2,000亿美元属于**整体加密资产**市场，不是稳定币支付市场；不引用transactions分母不清的17%。
-- 未更改原V1和原Evidence Pack；未新增公司土耳其持牌、支付通道或商业承诺。保留官网USDC-only的品牌展示约束。
+- **ZH V2 已批准**，以源文件 blob SHA 冻结事实、数字、边界和论证。旧文件保留作为原始审批底稿，文件正文原有“待批准”头部是当时的历史状态，由后续 07 批准记录正式覆盖。
+- **EN V1 已本地化**：完整正文，保留六大章节、FAQ、五份一手来源；采用专业B2B Fintech语境写法，不擅自新增YiPex事实。
+- **双语 Content Parity QA PASS**：中英文监管主体、FSB建议/法律效力、电子货币潜在路径、市场规模与账户统计口径、限制性表达、CTA目标（本篇无引导性产品CTA）保持一致。17项文本/边界检查17/17 PASS；详见09。
+- **特别边界**：FSB报告2026-11-11发布，但资料中监管改革进展主要截至2026-08；近2000亿美元是加密资产整体年度交易额，不是稳定币支付交易额。禁止把CASP许可理解为发行方受全面监管或国内支付已放开。
+- **对外展示**：遵守当前D-074，仅USDC可作为官网对外具体稳定币品牌展示；本篇没有出现任何具体稳定币品牌。不声称YiPex持有土耳其许可或当地特定支付通道。
 
-## 审批门槛与下一步
+## 下一步（尚未执行）
 
-**现在等待负责人终审中文V2。** 只有明确批准中文源正文，才可冻结Claims、进行英文Localization和双语内容QA；其后才是中英文SEO/GEO、视觉决策、工程和真实浏览器/移动端验收。任何新实施规则或发布前重要监管变化均需再核对，不能把FSB建议误当生效法规。
+**Stage 9：分别开展ZH与EN真实Query / Keyword研究，完成两个独立的SEO/GEO发布包**（含各语言Title/H1、Meta、Heading/FAQ、内链、引用/Schema等；不得把中文查询机械翻译成英文查询）。随后才进入Visual Need & Routing、图片版权和视觉 QA、Implementation、Bilingual Browser QA、Mobile Layout QA；任何正式部署仍须依已批准工作流和授权执行。
 
-**当前未执行：** 英文、SEO/GEO、素材、Codex实现、浏览器QA、部署。状态为`NOT_DEPLOYED`。
+**未完成/不得写作已完成：** 实际搜索需求验证、双语SEO/GEO、视觉素材、工程构建、浏览器QA、手机端QA、官网部署。当前状态始终为 `NOT_DEPLOYED`。
