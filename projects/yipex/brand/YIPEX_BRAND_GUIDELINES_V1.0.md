@@ -24,6 +24,17 @@ YiPex 官网以暖白与淡绿为基础，配合深墨绿模块与亮绿色标�
 
 使用时应直接调用现有官方原始 SVG，保留字形、颜色、比例和必要留白。**2026-11-10 收录的 52 页《YiPex Brand Guidelines V1.0》进一步规定：完整字标最小宽度 120 CSS px；Y 图标最小宽度 24 CSS px；Logo 四周最小安全空间为实际字标高度 H 的 0.5H。**不同终端与实际印刷的最终可读性仍需按具体介质核验。
 
+## 2026-11-16 · YiPex AI 图像品牌 VI 强制规则
+
+**凡涉及 YiPex 的图像必须严格遵循现行 VI。** 无论 X、官网、公众号、LinkedIn、商务 Deck/PDF 或销售资料，图中如出现 YiPex/YIPEX 名称、完整 Logo、Y 图标、品牌头像、徽记、专属辅助图形或产品视觉，都必须使用官方品牌资产，不得由 AI 绘制、拼写、模仿、重组或自行变更标识。
+
+- 浅底完整字标：[官方 logo.svg](https://github.com/xuejh9-png/yipex-website/blob/main/public/assets/logo.svg)，**绿色 Y + 深色其余字母**；深底完整字标：[官方 logo-white.svg](https://github.com/xuejh9-png/yipex-website/blob/main/public/assets/logo-white.svg)，**全部白色**，不可拼接成绿 Y + 白字。
+- 小尺寸品牌标志用[官方 favicon.svg](https://github.com/xuejh9-png/yipex-website/blob/main/public/assets/favicon.svg)或特定渠道已批准的头像原图；禁止普通文字 Y、生成式假 Logo、随机硬币或通用功能图标冒充 YiPex 官方图标。
+- 标准字标约 4.95:1 等比缩放；完整标志最小 120 CSS px、Y 图标最小 24 CSS px；字标四周安全空间至少实际高度 H 的 0.5H。按 VI 选择背景、品牌色、字体、对比度；非品牌功能图标应统一线宽、大小及图形语法。
+- **生产流程**：先确认图是否需要品牌 → 从官方仓库取得准确 SVG/批准头像原图 → AI 只制作不含品牌标识的新闻/场景/概念层 → 用确定性排版后期叠加真实 Logo、Y 图标与核实文字 → 核对原件、形状、色彩、比例、尺寸、安全区及 X 缩略图。
+- **硬门槛**：品牌要素不一致、没有官方文件、AI 自造标志或无法验证时，记为 `BRAND_QA_BLOCKED`，不得进入 `PUBLISH_READY`；不以整体视觉评分、负责人对风格的认可或新闻内容通过抵消失败。
+- 品牌 VI 审核**不代替**事实、合规公开口径、版权、产品截图隐私或发布授权审核。此处不另造新 VI，也不改变现有新闻运营/工作台流程。
+
 ## 03 色彩系统
 
 ### 基础样式：`src/styles/site.css`
