@@ -39,6 +39,12 @@ V1.1 修订聚焦**对同事可读的专业表述**与**字体一致性**：目�
 负责人提供新的《YiPex VI Brand Guidelines V1.0》（2026.11，52 页）。本目录的[品牌视觉规范](YIPEX_BRAND_GUIDELINES_V1.0.md#09-视觉识别系统-v10-52-页补充--2026-11-10)已补充新手册的 Logo 安全空间、最小尺寸、色彩与视觉应用规则；[官网仓库工程版](https://github.com/xuejh9-png/yipex-website/blob/main/docs/brand/YiPex_VI_Brand_Guidelines_V1.0.md)也已同步。**本次 GitHub 上传的是规范 Markdown，原版 52 页 PDF 尚未上传**，留作后续二进制归档。此处不将 2026-11-03 的共享包 V1.1 与 2026-11-10 的视觉识别手册 V1.0 合并成同一版本。
 
 
+## 2026-11-16 · X 新闻解释型封面样张与策划规约
+
+- [巴西监管言论：已保留风格参考 + 原始 PNG 私有 Drive 链接 + 事实/商标待改项](X_NEWS_COVER_REFERENCE_20261116.md)。**GitHub 登记的是索引，非原 PNG 二进制**；样张不可直接视为发布级素材。
+- [X 新闻视觉策划 / Future Skill Spec V1.0](../YIPEX_X_NEWS_VISUAL_PLANNING_SKILL_SPEC_20261116_V1.0.md)：新闻事实 → 一图主张 → 信息拓扑 → 参考设计 → ChatGPT 生图 → 视觉 QA；Skill 候选只作为规划参考，尚未安装。
+- [X 新闻驱动内容运营战略 V1.6](../YIPEX_X_NEWS_LED_BUSINESS_EDITORIAL_20261116_V1.6.md) 是当前社交新闻执行入口。当前 VI 与官网 Logo 仍为视觉权威；此样张不取代既有品牌规范。
+
 ## 2026-11-11 · X 深色头像与背景图（负责人批准）
 
 本轮正式确认两张 X 渠道深色视觉资产。**以下是能直接打开图片的链接，而不是 SHA-256 文字索引**：
