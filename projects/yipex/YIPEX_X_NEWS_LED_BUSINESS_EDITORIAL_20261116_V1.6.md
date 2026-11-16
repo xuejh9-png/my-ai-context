@@ -81,7 +81,7 @@
 
 **负责人已确认的新要求**：对本轮生成的“巴西稳定币监管言论”新闻封面评价“效果还可以，可以保留”，要求上 GitHub，并让 Skill/工具重点支持**生成图片前的视觉策划**。这仅批准保留风格样张和策略调整；不表示图内的事实/品牌标识已通过正式发布审核。
 
-**[唯一完整执行规约：X 新闻视觉策划 Skill Spec V1.0](YIPEX_X_NEWS_VISUAL_PLANNING_SKILL_SPEC_20261116_V1.0.md)**；**[已保留的巴西样张及原 PNG 链接](brand/X_NEWS_COVER_REFERENCE_20261116.md)**。不要把此节和规约再各自维护成两份独立矛盾的 Prompt。
+**[唯一完整执行规约：X 新闻视觉策划 Skill Spec V1.0](YIPEX_X_NEWS_VISUAL_PLANNING_SKILL_SPEC_20261116_V1.0.md)**；**[已保留的巴西样张、原 PNG 链接及 GitHub 无损封装](brand/X_NEWS_COVER_REFERENCE_20261116.md)**。不要把此节和规约再各自维护成两份独立矛盾的 Prompt。
 
 需要图时，按以下最小闭环推进（由 ChatGPT 在当前对话负责，负责人仅审核成品）：
 
