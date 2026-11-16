@@ -6,6 +6,7 @@
 
 | 日期 | 选题 | 状态 | 入口 |
 | --- | --- | --- | --- |
+| 2026-11-16 | Circle 拟收购 Tazapay：稳定币支付的下一场竞争，不只在链上 | `ZH_V1.1_SELF_REVIEWED / DEEPSEEK_REVIEW_PENDING / USER_APPROVAL_PENDING / NOT_DEPLOYED` | [Circle × Tazapay 收购战略与支付链路研究](./2026-11-16-circle-tazapay-acquisition/README.md) |
 | 2026-11-16 | 银行自己都发行稳定币了，为什么还需要支付中台？ | `ZH_V1_SELF_REVIEWED / DEEPSEEK_REVIEW_PENDING / USER_APPROVAL_PENDING / NOT_DEPLOYED` | [SoFiUSD × Polygon：银行发行与支付中台](./2026-11-16-sofiusd-bank-stablecoin-payment-middleware/README.md) |
 | 2026-11-16 | 加密平台开始持牌，稳定币监管却还留着空白？FSB 点出土耳其的关键问题 | `ZH_V1_DRAFT / SELF_REVIEW_PENDING / USER_APPROVAL_PENDING / NOT_DEPLOYED` | [FSB土耳其稳定币监管研究](./2026-11-16-fsb-turkiye-stablecoin-regulation/README.md) |
 | 2026-11-16 | Circle 支付网络年化交易额突破 580 亿美元，稳定币跨境支付的“最后一公里”谁来做？ | `ZH_V1_SELF_REVIEWED / INDEPENDENT_REVIEW_PENDING / USER_APPROVAL_PENDING / NOT_DEPLOYED` | [Circle CPN 最后一公里研究](./2026-11-16-circle-cpn-last-mile/README.md) |
