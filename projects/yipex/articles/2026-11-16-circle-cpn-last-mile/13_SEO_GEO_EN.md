@@ -44,7 +44,7 @@ The content is intended to be a credible research answer. **Do not claim top-10 
 | EN URL, proposed | `https://yipex.tech/resources/blog/circle-cpn-58b-cross-border-payments-last-mile/` |
 | SEO title | **Circle Payments Network: $58B Run Rate & Last-Mile Payouts | YiPex** |
 | H1 | **Circle's Payments Network Exceeds $58 Billion in Annualized Volume. Who Delivers the Last Mile of Stablecoin Cross-Border Payments?** (preserve the approved H1) |
-| Meta description | **CPN surpassed $58B in annualized payment volume, not cumulative payments. Explore OFI/BFI roles, local fiat payouts, all-in costs and Circle's proposed Tazapay acquisition.** |
+| Meta description | **CPN topped $58B in annualized volume—not cumulative payments. Learn how OFIs, BFIs, local payouts and Circle's planned Tazapay deal fit together.** |
 | OG / social title | **Circle CPN Tops $58B Annualized: Who Delivers the Last Mile?** |
 | OG description | Same scope as the English meta, without implying annual realized volume, active customer count, or a closed acquisition |
 | Language | `en` |
