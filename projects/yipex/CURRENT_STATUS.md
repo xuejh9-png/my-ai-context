@@ -1,5 +1,7 @@
 # YiPex — Current Status
 
+> **2026-11-16 · X 内容驱动策略 V1.4（DOCUMENTED / PILOT READY / BUSINESS EFFECT NOT VERIFIED）**：负责人根据领导反馈明确纠偏：X 独立原创主帖须占主页主帖 **超过50%**；如当日发3条，则至少2条为 YiPex 自制新闻观点/解释图解/业务机制帖。可信媒体 Quote 可附 YiPex 判断但不用于凑独立原创主帖；Reply/Repost 降为辅助动作。**保留 YiPex 工作台每日新闻搜索 → 核查 → 适用时官网 Insights + X 差异化原生内容**，无需新建工作台或修改现有功能。V1.3 的 Reply45%/Quote30%/Repost10%/Owned15% 工时配比停止作为本轮主策略，V1.3 留档。D-066 人工最终发布、D-070 既有两类英文草稿及 D-074 USDC-only 对外口径不变。仅发布 X 战略文档，不代表真实 X 发布、官网上线或业务效果已验证。当前入口：[X 内容驱动运营战略 V1.4](YIPEX_X_CONTENT_LED_OPERATIONS_20261116_V1.4.md)。
+
 > **2026-11-16 · X 人工运营战略 V1.3（DOCUMENTED / CHAT-FIRST / PILOT READY / NOT PUBLISHED BY THIS UPDATE）**：负责人确认不再强行原创泛观点、新闻摘要和每日转官网文章。新两周试运营以 **Reply 45% / Quote 30% / Repost 10% / YiPex 自有内容 15%** 作为周度工作投入时间的**暂行假设**，取代 V1.2 的 3:7；不按发帖数量凑配额。X 自有内容只在真实已批准成就、产品/场景或精选官网文章值得转发时出现。**对话即全部执行界面**：ChatGPT 直接提供少量经核验的真实 X 原帖链接及可复制英文评论/Quote 文案，负责人点开、复制、人工发布；Repost 仅提供链接，无附加文案。无独立任务包、额外工作台、逐项表单审批或付费 API。D-066/D-070/D-074 不变；没有由此次文档更新产生真实帖子、咨询/Lead 或商业效果验收。当前入口：[X 冷启动运营战略 V1.3](YIPEX_X_COLD_START_OPERATIONS_20261116_V1.3.md)，V1.2/V1.1/V1.0 仅供历史追溯。
 
 
