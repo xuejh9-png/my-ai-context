@@ -1,6 +1,6 @@
-# YiPex｜海外线上主动获客 × 内容入站双线增长战略 V1.1
+# YiPex｜海外线上主动获客 × 内容入站双线增长战略 V1.0（2026-11-16 执行修订）
 
-> 2026-11-16｜**V1.1 当日修订：Stripe 式个性化触达首轮执行方案**｜状态：PILOT STRATEGY / 准备核验，尚未发送  
+> 2026-11-16｜**当日执行修订：Stripe 式个性化触达首轮执行方案**｜状态：PILOT STRATEGY / 准备核验，尚未发送  
 > 本文记录 2026-11-16 用户明确讨论并认可的双线方向及可执行研究方案；**不是新增对外产品承诺、国家准入审批、自动群发许可、CRM 工程需求或已实现商业成果**。  
 > Owner：增长负责人本人负责第一次线上接触及需求判断；需要报价、产品、技术、合规审核时再协同相关同事。  
 > 关联：[YiPex X 原生获客与分发实战方案](YIPEX_X_INBOUND_DISTRIBUTION_PLAYBOOK_20261116_V1.0.md) ｜ [已发布决策](DECISIONS.md) ｜ [官网留资实现说明](https://github.com/xuejh9-png/yipex-website/blob/main/LEAD_INTAKE.md)
@@ -127,7 +127,7 @@
 - **无需在候选发现时做完整 KYB/KYT/交易审查**，但不能以增长名义忽略明显制裁红线、违法业务或当地外汇管理；涉及付款方案必须由有权限团队确认业务路径后推进。
 - 发送前检查本地/目标市场法律及发信权限。**美国商业邮件**可参考 [FTC CAN-SPAM](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business)（B2B 不豁免）；**英国 B2B** 规则按主体类别区分，参考 [ICO B2B Marketing](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/business-to-business-marketing/)；不能把任一国规则直接套到安哥拉/加纳。
 - 发件域名基础认证、投诉率、发送规则参考 [Google Email Sender Guidelines](https://support.google.com/mail/answer/81126)；避免购入名单、误导标题与不可靠送信量。
-- LinkedIn 明确限制未经授权的自动抓取和自动发送：[官方帮助](https://www.linkedin.com/help/linkedin/answer/a1341387/prohibition-of-scraping-software)。首轮**手工个性化触达**，不开发群发机器人、不购买陌生名单。
+- LinkedIn 明确限制未经授权的自动抓取和自动发送：[官方帮助](https://www.linkedin.com/help/linkedin/answer/a1341387/prohibition-of-scraping-software)。LinkedIn 首轮**手工逐条私信**；邮件仅允许机器人对已逐行批准的记录小批量分发，不采购陌生名单或不受控群发。
 - 发信方需真实身份、适当退出方式，记录拒收并停发。**给公司外联发出邮件需经营者实际执行与相应公司授权**，本资料仅提供可人工审核的草稿。
 
 ## 8. 不能把什么当作“完成”
