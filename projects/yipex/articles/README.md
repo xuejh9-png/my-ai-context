@@ -6,6 +6,7 @@
 
 | 日期 | 选题 | 状态 | 入口 |
 | --- | --- | --- | --- |
+| 2026-11-16 | Circle 支付网络年化交易额突破 580 亿美元，稳定币跨境支付的“最后一公里”谁来做？ | `ZH_V1_SELF_REVIEWED / INDEPENDENT_REVIEW_PENDING / USER_APPROVAL_PENDING / NOT_DEPLOYED` | [Circle CPN 最后一公里研究](./2026-11-16-circle-cpn-last-mile/README.md) |
 | 2026-11-12 | AI 算力也能提前预订、转手交易？MEGA 想做一门新生意 | `ZH_APPROVED / EN_QA_PASS / SEO_GEO_READY / DEPLOYED / LIVE_VERIFIED` | [MEGA 推理市场与远期容量研究](./2026-11-12-mega-ai-inference-market/README.md) |
 | 2026-11-12 | 银行也开始替客户保管稳定币了：德意志银行这次迈出了哪一步？ | `ZH_SOURCE_APPROVED / EN_LOCALIZED / DEPLOYED / LIVE_VERIFIED / COVER_RISK_NOTE` | [德意志银行数字资产托管研究](./2026-11-12-deutsche-bank-digital-asset-custody/README.md) |
 | 2026-11-12 | 30天减少142亿美元稳定币：市场资金正在撤离，企业跨境支付会受影响吗？ | `ZH_APPROVED / EN_LOCALIZED / DEPLOYED / LIVE_VERIFIED` | [稳定币供应收缩与企业跨境支付](./2026-11-12-stablecoin-supply-payment-liquidity/README.md) |
