@@ -6,7 +6,7 @@
 
 **日期：**2026-11-16
 
-**当前状态：** `ZH_SOURCE_APPROVED / EN_V1_LOCALIZED / BILINGUAL_CONTENT_QA_PASS / SEO_GEO_BILINGUAL_PACKAGE_PREPARED / STATIC_QA_PASS / VISUAL_ASSET_PENDING / NOT_DEPLOYED`
+**当前状态：** `ZH_SOURCE_APPROVED / EN_V1_LOCALIZED / BILINGUAL_CONTENT_QA_PASS / SEO_GEO_BILINGUAL_PACKAGE_PREPARED / STATIC_QA_PASS / COVER_SOURCE_SELECTED / RIGHTS_VERIFIED / IMAGE_BINARY_PENDING / ENGINEERING_ISSUE_OPEN / NOT_DEPLOYED`
 
 **负责人审批：** 本轮对话明确「通过下一步」，批准中文 V2（blob SHA `61d71c4f8e91a3718cbe28e7b511874e52397775`），授权进入英文专业本地化和双语内容 QA。**该批准不扩展为官网上线授权**。详情见 [07中文批准记录](./07_ZH_Source_Approval_Record.md)。
 
@@ -34,10 +34,20 @@
 - **特别边界**：FSB报告2026-11-11发布，但资料中监管改革进展主要截至2026-08；近2000亿美元是加密资产整体年度交易额，不是稳定币支付交易额。禁止把CASP许可理解为发行方受全面监管或国内支付已放开。
 - **对外展示**：遵守当前D-074，仅USDC可作为官网对外具体稳定币品牌展示；本篇没有出现任何具体稳定币品牌。不声称YiPex持有土耳其许可或当地特定支付通道。
 
-## 下一步（尚未执行）
+## Stage 10–12｜全新封面已选，GitHub 工程交接已建立
 
-**Stage 10：Visual Need & Routing**。首先确定该文章是否真的需要视觉，以及封面能否采用来源和授权明确的现成素材；完成Rights QA与ZH/EN及移动端检查，批准封面和OG资产之后，再组装交给工程的正式包。不能为了有图而随意生成，也不能在未批准前指定SEO包中的OG图为真实资产。
+- [13｜视觉必要性与新素材去重决策](./13_Visual_Routing_Decision.md)
+- [14｜Wikimedia CC0 原始来源与版权记录](./14_Source_License_Manifest.md)
+- [15｜ZH/EN/OG/卡片素材映射](./15_Material_Placement_Map.md)
+- [16｜图片下载/去重/裁切操作说明](./16_Cover_Asset_Staging.md)
+- [17｜可执行的新封面处理脚本](./17_stage_new_cover.py)
+- [18｜Codex 双语工程实施 Prompt](./18_Codex_Implementation_Prompt.md)
+- [19｜真实构建/浏览器/移动端/发布QA清单](./19_Release_QA_Checklist.md)
+- **[20｜统一发布入口（请从这里交给工程Agent）](./20_Publishing_Entry.md)**
+- **[官网 GitHub 工程 Issue #22](https://github.com/xuejh9-png/yipex-website/issues/22)**
 
-**特别说明：**SEO/GEO包完成只代表元数据与检索呈现建议已准备；中文长尾词未获真实搜索量验证，英文有相关搜索结果证据但没有精确关键词流量，GSC、转化、有效Lead等仍`NOT VERIFIED`。本轮未改变两份已批准正文，未修改官网源码或上线。
+**选定新封面：**Wikimedia Commons [Historical peninsula and modern skyline of Istanbul](https://commons.wikimedia.org/wiki/File:Historical_peninsula_and_modern_skyline_of_Istanbul.jpg)，摄影者 Hunanuk，CC0 1.0。和已读取的主要官网文章封面来源没有发现同图，但**未做全量hash级排重**，所以工程脚本会在下载后进行SHA256/dHash去重；不能只看文件名。
 
-**未完成：**素材版权与视觉QA、工程构建、浏览器QA、手机端QA、官网部署。当前仍为`NOT_DEPLOYED`。
+**状态分层：**编辑与双语SEO/GEO已经完成并上传GitHub；照片来源和许可已核对；**原照片及加工后的三张实际二进制图片仍未被此环境下载/上传，网站代码未实现、未构建、未Browser QA、未上线**。相应运行步骤已写入脚本/Issue，绝不误记`ASSET_READY`、`VISUAL_QA_PASS`或`DEPLOYED`。
+
+**下一步实际执行：**Codex/工程Agent按 Issue #22 下载唯一指定素材 → 去重/裁切/版权视觉QA → 在官网仓库实现双语页面 → 建站与浏览器+移动端验收 → GitHub提交 → 再按现有生产发布审批流程上线。未经实际结果不能写入已上线状态。
