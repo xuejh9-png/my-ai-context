@@ -3,13 +3,14 @@
 **选定标题**：景顺稳定币储备基金上链：传统金融正在如何重构稳定币储备管理？
 
 **日期**：2026-11-17  
-**文章状态**：`ZH_V1_SELF_REVIEWED / GITHUB_STAGED / USER_APPROVAL_PENDING / INDEPENDENT_REVIEW_PENDING / NOT_DEPLOYED`
+**文章状态**：`ZH_V1_SELF_REVIEWED / GITHUB_STAGED / INDEPENDENT_REVIEW_PASS_WITH_MINOR_EDITS / USER_APPROVAL_PENDING / NOT_DEPLOYED`
 
 ## 本轮工作产出
 
 - [完整中文正文 V1（自审后候选稿）](01_Article_ZH_V1_SELF_REVIEWED.md)
 - [Evidence Pack / 已确认事实与待验证事项](02_Evidence_Pack.md)
 - [ChatGPT 自审记录](03_Self_Review.md)
+- [独立二审意见（4 项 P1 / 7 项 P2）](04_Independent_Review_2nd.md)
 
 ## 内容定位
 
