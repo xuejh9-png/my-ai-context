@@ -1,0 +1,4 @@
+interface:
+  display_name: "高级海报"
+  short_description: "将真实照片改造成 3:4 复古杂志级英文诗意半调印刷海报"
+  default_prompt: "使用 $advanced-poster 将我上传的照片制作成一张高级复古印刷海报，保留原图姿态、主体穿插大字、顶部英文短诗和 ORIGINAL 原图角标。"
