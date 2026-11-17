@@ -6,6 +6,7 @@
 
 | 日期 | 选题 | 状态 | 入口 |
 | --- | --- | --- | --- |
+| 2026-11-17 | USDC 能直接换成现金了？Solflare 接入速汇金，稳定币出金正在发生什么变化？ | `ZH_V1_SELF_REVIEWED / INDEPENDENT_REVIEW_PENDING / USER_APPROVAL_PENDING / NOT_DEPLOYED` | [Solflare × MoneyGram：USDC 现金出金研究](./2026-11-17-solflare-moneygram-usdc-cashout/README.md) |
 | 2026-11-16 | Circle 拟收购 Tazapay：稳定币支付的下一场竞争，不只在链上 | `ZH_V1.2_EDITORIAL_REVISED / TARGETED_QA_PASS_WITH_OPEN_ITEMS / USER_APPROVAL_PENDING / NOT_DEPLOYED` | [Circle × Tazapay 收购战略与支付链路研究](./2026-11-16-circle-tazapay-acquisition/README.md) |
 | 2026-11-16 | 银行自己都发行稳定币了，为什么还需要支付中台？ | `ZH_V1.1_OWNER_APPROVED / EN_LOCALIZED / SEO_GEO_READY / NEW_COVER_IMAGE_PENDING / IMPLEMENTATION_PENDING / NOT_DEPLOYED` | [SoFiUSD × Polygon：银行发行与支付中台](./2026-11-16-sofiusd-bank-stablecoin-payment-middleware/README.md) |
 | 2026-11-16 | 加密平台开始持牌，稳定币监管却还留着空白？FSB 点出土耳其的关键问题 | `ZH_SOURCE_APPROVED / EN_V1_LOCALIZED / BILINGUAL_CONTENT_QA_PASS / SEO_GEO_BILINGUAL_PACKAGE_PREPARED / STATIC_QA_PASS / COVER_SOURCE_SELECTED / RIGHTS_VERIFIED / IMAGE_BINARY_PENDING / ENGINEERING_ISSUE_OPEN / NOT_DEPLOYED` | [FSB土耳其稳定币监管研究](./2026-11-16-fsb-turkiye-stablecoin-regulation/README.md) |
