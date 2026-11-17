@@ -40,3 +40,15 @@
 
 - 下一步：独立二审 → ChatGPT 逐项裁决 → 负责人明确中文正文批准 → EN 本地化与双语 QA。
 - 回滚：在 GitHub 使用普通后续提交删除本次唯一目录、handoff（若已入 main）及对应索引行；也可对独立 PR 的合并提交执行 GitHub revert。**禁止强推、不触及官网生产。**
+
+
+## 主分支交付核验补充（2026-11-17）
+
+- PR #15： https://github.com/xuejh9-png/my-ai-context/pull/15 ，GitHub 返回 `merged=true`。
+- 合并提交：`458be34c1878d0270292668305b91639fb195438`。
+- 文章共享总索引另行增量更新提交：`b4f6de23bc3743bdd51243a08d0d43d2d64aa629`。
+- 自审中发现引用审计文字将“文末参考来源[4]”误记为“正文引用[4]”，已以独立提交 `7b2a3fa91638cc93388bc5f2892766dd90a5f67d` 纠正；**正文未改变**。
+- 主分支实际回读确认：正文、Evidence Pack、自审、独立二审包、README 均存在；文章正文 blob 仍为 `a3e9fa62af2405e4a14117e4ef466378c101ea38`；索引包含本篇文章路径。
+- GitHub 真实测试只涵盖文档存在、内容静态检查与引用核对；**DeepSeek 独立审核、工程测试和生产发布均未执行**。
+
+**最终状态：** `GITHUB_MAIN_VERIFIED / ZH_V1_SELF_REVIEWED / INDEPENDENT_REVIEW_PENDING / USER_APPROVAL_PENDING / NOT_DEPLOYED`。
