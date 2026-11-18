@@ -1,12 +1,15 @@
 # Current Status — Personal Portfolio
 
-更新：2026-11-18
+更新：2026-11-18 · **ACTIVE: V1.1 / PORT-002**
 
-- [VERIFIED] 私有 Context Hub 中已建立个人作品集的独立项目背景及首个任务包。
-- [PROPOSED] V0.1 交互框架待 Astra 施工与用户体验验收。
-- [NOT VERIFIED] 目前无本项目的可运行代码、截图或线上演示；不得声称已有成品。
-- [OPEN] 专用源码仓库尚未选择或创建；Astra 需要检查其本地工作区并单独建立，不得复用 公司项目 网站仓库。
-- [DEFERRED] 真实履历/案例材料、角色形象、配音、正式发布、分析埋点与可量化增长成效。
+- [VERIFIED] V0.1 文档及验收标准已归档于 `archive/V0.1/`，原 `tasks/PORT-001/` 和 GitHub 历史保留。
+- [VERIFIED] V1.1 最新视觉任务及其验收标准位于 `tasks/PORT-002-V1.1/`。
+- [USER-REPORTED / NOT INDEPENDENTLY VERIFIED] Astra 已展示此前的视觉效果，用户称其非常惊艳，但过于旅游/塑料/儿童化。该 Demo 的真实源码、分支、渲染与运行记录尚未在当前 Context Hub 中验证。
+- [PENDING] V1.1 新视觉效果展示和负责人审核。
+- [PRESERVED] 单路线、自动/自由导览、角色暂停与对白、项目侧面板、继续旅程、终点面试邀请的交互要求继续有效。
+- [DEFERRED] 正式数字人形象、真实简历/项目数据、公开部署、付费采购、访客分析。
+- [NOT AUTHORIZED] 大规模重构或替换旧源码、未经确认使用商业素材、在 公司项目 仓库改代码、正式发布。
 
-下一任务：`tasks/PORT-001/BRIEF.md`。
-完成时在 `handoffs/` 下新建追加式文件，注明所用 Context commit、源码 commit、真实测试证据、遗留问题与下一轮决定项。
+当前下一步：Astra 从 `tasks/PORT-002-V1.1/BRIEF.md` 开始，只交付一个新的成熟建筑电影感场景可观看预览，说明如何保留既有交互工作。不用先回答/填入简历内容。
+
+发布任何成果时，记录真实代码 revision、实际测试（未跑即 NOT RUN）、是否只是概念图以及未完成项。
