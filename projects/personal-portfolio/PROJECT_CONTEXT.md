@@ -1,3 +1,7 @@
+> **最新实际项目任务（2026-11-20，D-PORT-015 / PORT-004）：** 已纠正 Resume v1.5 的原 Gate A 局部精修方案，**先制作整岛裸山和完整路网供负责人验收，再独立挑选/微调树/石/台阶/站点，先统一画风后拼装到同一座岛**。概念图仅作风格与空间关系参考，不逐像素复制；原视觉缺陷与 Mage 漫游过慢仍为 P0。最新完整文档 [R1](https://github.com/xuejh9-png/portfolio-island/blob/work/resume-v1.5-asset-first-visual-mobility/docs/RESUME_V1_5_TERRAIN_FIRST_R1.md)、[Codex 启动](https://github.com/xuejh9-png/portfolio-island/blob/work/resume-v1.5-asset-first-visual-mobility/docs/CODEX_RESUME_V1_5_START.md)、[PORT-004 Issue #2](https://github.com/xuejh9-png/portfolio-island/issues/2)。v1.4 以下说明为历史基线，执行优先级以 D-PORT-015 和 R1 为准。**仅任务文档已上传，工程未开工、未验收、未上线。**
+
+---
+
 # 个人 3D 交互作品集｜项目背景与最新实施方向
 
 **当前版本计划：Resume v1.4（PORT-003 / D-PORT-014），极简自主探索的完整 3D 小岛。** v1.3 已发布，已被负责人认可为美术基线；独立新增 v1.4 工作分支，不覆盖 v1.3。
