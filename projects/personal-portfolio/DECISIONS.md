@@ -2,6 +2,21 @@
 
 ## 当前有效决策
 
+### D-PORT-012｜2026-11-20｜改选 KayKit FREE 最左紫帽法师 Mage，免费模型导入 Blender 后先看人物
+
+- **负责人明确选择：** 已在 KayKit Adventurers **FREE 五人**截图中选定**最左边紫帽法师 Mage**，要求把官方地址及具体操作步骤上传到 GitHub。**本决策替代 D-PORT-011 选择 DeepSeek-chan / 长裙鲸鱼娘的要求**；历史不删除，后续不得把鲸鱼娘列作本阶段待做模型。
+- **来源和零成本：** 官方 https://kaylousberg.itch.io/kaykit-adventurers ，下载页 https://kaylousberg.itch.io/kaykit-adventurers/purchase → No thanks → **Free 2.0**（5 个角色）；官方免费动画 https://kaylousberg.itch.io/kaykit-character-animations → **Free 1.1**。原生 .blend 为付费 SOURCE 档，但免费 .gltf/.fbx 可在 Blender 导入后另存项目工作 .blend，**无需采购**。
+- **授权与身份：** 官方对人物和免费动画声明 CC0 1.0，可个人/商业使用，不要求署名；保留 Kay Lousberg、许可、版本及变更记录，尊重作者不要转售未改动资产/冒充原创的请求。未来担任 AI 导游的是**小法师 Mage**，不是 DeepSeek 官方面孔；其 AI 讲解实际实现状况仍要单独说明。
+- **现阶段 G2-A 的唯一交付：** 下载**真实 Free 2.0 Mage**（不得未经说明以 1.0 旧档替换）、保留文件哈希/许可，Blender 实际导入并验证骨骼/材质；独立网页可旋转/缩放/复位，看正侧背、45°与近脸；能播放的待机/走路动作可展示，但不能以 Rigged 推断已具备动画。眨眼/注视没有实测证据前不得声称可用。
+- **阶段停止线不变：** 交出可操作模型查看入口、实机截图、真实代码与资产版本/测试结果，标记 **READY_FOR_REVIEW / WAITING_FOR_OWNER**，**负责人亲自确认人物后才进入 G2-B**。未确认前不启动导游/讲解、海水、第一段集成、扩岛，不重做本人、小龙娘或鲸鱼娘。
+- **后续路线保留：** G2-B 让 Mage 做作品集 AI 导游，用第三人称讲述负责人的真实判断、AI 协助与验证结果；与已认可 G1 的码头 → 经历 01、既定 Ultra Water 海水目标集成。第一段再确认后才 G3 四站与山顶邮筒。不得虚构履历或宣称已接实时 AI。
+- **实施位置：** 工程 `xuejh9-png/portfolio-island` · 分支 `rebuild/asset-first-v3` · [完整操作步骤](https://github.com/xuejh9-png/portfolio-island/blob/rebuild/asset-first-v3/docs/KAYKIT_MAGE_FREE2_MODEL_WORKFLOW.md) · [当前 G2 要求](https://github.com/xuejh9-png/portfolio-island/blob/rebuild/asset-first-v3/docs/NEXT_STAGE_CHARACTERS_WATER.md) · [施工 #1](https://github.com/xuejh9-png/portfolio-island/issues/1) · [总任务 #19](https://github.com/xuejh9-png/my-ai-context/issues/19)。
+- **当前事实状态：** 本次只核实官方公开页面、选择与任务发布；本会话未下载 Free 2.0 ZIP、没有 Blender/动作/网页实机验收、没有部署。不能把任务上传等同于模型完成。
+
+## 历史决策
+
+> D-PORT-011 及更早要求按原文保留，仅在与 D-PORT-012 冲突处失效。
+
 ### D-PORT-011｜2026-11-19｜先检阅现成 DeepSeek 鲸鱼娘，人物确认后再做导游
 
 - **来源与批准：** 负责人明确选择第二候选 `tegnike/deepseek-chan-vrm`，要求修改 GitHub 第二步“生成人物 3D”并上传；随后明确“先看人物 3D，确定后再做其他事情”，并接受长裙鲸鱼娘、无需按照本人形象。以下任务更新已获批准。
@@ -17,7 +32,7 @@
 
 执行细则：[当前第二步要求](https://github.com/xuejh9-png/portfolio-island/blob/rebuild/asset-first-v3/docs/NEXT_STAGE_CHARACTERS_WATER.md)。
 
-## 历史决策
+### 更早历史决策（D-PORT-010 及之前）
 
 以下保留批准记录与选型过程；与当前范围冲突的部分由 D-PORT-011 替代。
 

@@ -1,20 +1,16 @@
 # 个人履历小岛 · 当前状态
 
-2026-11-19 · PORT-003 · **G2-A：先交选定鲸鱼娘的真实 3D 查看版，人物确认后再做其他事情。**
-当前批准决策：[D-PORT-011](DECISIONS.md)。
+2026-11-20 · PORT-003 · **D-PORT-012 / G2-A：改选官方免费 KayKit Mage 紫帽法师，先验收真实模型，确认后再继续。**
 
-| 项目 | 当前状态与证据 |
-| --- | --- |
-| 选择与顺序 | **VERIFIED**：负责人选择第二候选 DeepSeek-chan VRM，接受长裙、不要求本人还原；明确先看模型、确认后再继续。 |
-| 当前人物工作 | **待实施**：获取现成模型、独立网页旋转/缩放、正侧背与近脸检阅。当前没有本轮下载或运行证据。 |
-| 人物验收 | **尚未提交评审 / 未确认**：模型查看版交付后需负责人明确确认，不能将选型或技术检查当验收。 |
-| G1 第一段 | **VERIFIED（文件存在）**：接手 SHA `4b612e299181c8634cb753306a39639558692e89` 已有 Blender 源、海岸 GLB、网页和验收记录；本轮运行表现 **NOT VERIFIED**，未重新执行。 |
-| 后续导游与水效 | **WAITING_FOR_MODEL_APPROVAL**：人物确认后才做带路、第三人称讲解、海水与第一段集成；当前不并行施工。 |
-| 真实内容 | 四段经历、成果和联系方式待本人确认，先明确占位。 |
-| G3 / 公开发布 | 第一段体验确认后再扩岛；具体公开用途另核模型许可。**NOT_DEPLOYED（本轮）**，线上 SHA **UNKNOWN**。 |
+| 项目 | 状态与证据 |
+|---|---|
+| 最新选择 | **VERIFIED（用户决定）**：FREE 五人图最左紫帽 Mage，取代此前 DeepSeek-chan 鲸鱼娘。现阶段不重新生成角色。 |
+| 模型来源 | **VERIFIED（公开官网页面）**：Adventurers Free 2.0、5 个免费角色、FBX/glTF、CC0；免费动作 Free 1.1。并非已下载验证 ZIP 内文件。 |
+| G2-A 当前工作 | **待实施 / NOT VERIFIED**：下载真实 Mage → Blender 导入 → 360°旋转缩放网页查看器 → 正侧背/近脸检阅；实际骨架/动作/眨眼待核。 |
+| 人工验收 | **WAITING_FOR_MODEL_PREVIEW**：人物已选但未见到可运行真实预览，不能标记外观已验收。预览交付后 READY_FOR_REVIEW / WAITING_FOR_OWNER。 |
+| G1 第一段 | **历史报告已认可**：真实 Blender、GLB、网页、记录存在；本轮不重跑、不重建海岸。 |
+| G2-B / G3 | **WAITING_FOR_OWNER**：导游/第三人称讲解/海水和第一段集成、扩岛均在人物确认之后。 |
+| 部署 | 本轮 **NOT_DEPLOYED**；线上 SHA 未验证，不做实况保证。 |
 
-## 接手入口
-
-[施工任务 #1](https://github.com/xuejh9-png/portfolio-island/issues/1) · [当前完整要求](https://github.com/xuejh9-png/portfolio-island/blob/rebuild/asset-first-v3/docs/NEXT_STAGE_CHARACTERS_WATER.md) · [Codex 续作指令](https://github.com/xuejh9-png/portfolio-island/blob/rebuild/asset-first-v3/docs/CODEX_V3_START.md) · [总任务 #19](https://github.com/xuejh9-png/my-ai-context/issues/19) · [本次交接](handoffs/20261119_chatgpt_deepseek_guide_task.md)
-
-历史定妆、失败截图、旧原型与修复草稿保留；当前不再按三人制作或角色水效并行的旧要求执行。
+## 入口
+[Free 2.0 官方模型](https://kaylousberg.itch.io/kaykit-adventurers) · [官方免费动画](https://kaylousberg.itch.io/kaykit-character-animations) · [Astra 完整操作指南](https://github.com/xuejh9-png/portfolio-island/blob/rebuild/asset-first-v3/docs/KAYKIT_MAGE_FREE2_MODEL_WORKFLOW.md) · [工程 #1](https://github.com/xuejh9-png/portfolio-island/issues/1) · [PORT-003 #19](https://github.com/xuejh9-png/my-ai-context/issues/19) · [详细阶段规范](https://github.com/xuejh9-png/portfolio-island/blob/rebuild/asset-first-v3/docs/NEXT_STAGE_CHARACTERS_WATER.md)。

@@ -1,28 +1,19 @@
-# PORT-003｜第二步：先看现成 DeepSeek 鲸鱼娘真实 3D
+# PORT-003 / V3 G2-A｜免费 KayKit Mage 法师：先交真实 3D 查看版
 
-2026-11-19 · 批准决策：[D-PORT-011](../../DECISIONS.md)
-沿用原任务编号与目录，V2.0 路径为历史沿用，当前执行 V3 G2-A。
+2026-11-20 · [当前决策 D-PORT-012](../../DECISIONS.md) · 旧 V2.0 目录名只作沿用
 
-**现在只给负责人交选定鲸鱼娘的真实 3D 查看版。负责人确认人物后，再做带路、讲解、海水和场景集成。**
+**负责人选定 KayKit Adventurers 的 FREE 五人图最左侧紫帽 Mage。取代 D-PORT-011 的 DeepSeek-chan 鲸鱼娘；人物确认后再做其他事的顺序不变。**
 
-## 当前交付
+## 本轮交付
+1. 从 https://kaylousberg.itch.io/kaykit-adventurers 选择 **Free 2.0 $0**，取得真实免费 Mage 模型；必要动画从 https://kaylousberg.itch.io/kaykit-character-animations 下载 **Free 1.1**。留下载时间、实际文件目录和 SHA256、作者/许可/版本；CC0 允许使用。官方免费档并不附带其付费原生 .blend，直接导入 glTF/FBX 并另存本项目 .blend。
+2. **在 Blender 真正导入并检视**头、脸、紫帽、四肢、材质/atlas、Armature，不在新任务里从零建人物、拆头重造手或付费买模型。检查真实 Idle/Walk 动作与骨架是否兼容；无原生眨眼要诚实说明，不得凭 Rigged 推断可走或会眨眼。
+3. **交真实独立网页模型查看器**，旋转 360°、缩放/复位、正侧背/45°、近脸和全身，附运行入口、实机截图、浏览器/被测源码 SHA、版本/许可与已知问题。
+4. **交付之后明确等待负责人视觉确认**：`READY_FOR_REVIEW / WAITING_FOR_OWNER`。未获确认前不做带路、讲解、海水、第一段集成或扩岛。
 
-直接复用 [tegnike/deepseek-chan-vrm](https://github.com/tegnike/deepseek-chan-vrm) 的 VRM 和可编辑源，在独立网页中显示真实模型，支持旋转、拉近、正侧背/45°、全身与近脸检查。附可打开入口、实机截图、来源/许可、实际版本、运行方式与已知问题。
+**[具体每一步的操作与故障/验收分支：工程仓库 KAYKIT_MAGE_FREE2_MODEL_WORKFLOW.md](https://github.com/xuejh9-png/portfolio-island/blob/rebuild/asset-first-v3/docs/KAYKIT_MAGE_FREE2_MODEL_WORKFLOW.md)。** Astra / Codex 先读此文档执行，不再依据旧 DeepSeek 选型。
 
-**长裙鲸鱼娘完全可以，负责人不要求按照本人形象。** 不重做本人角色或小龙娘，不强制短腿比例、三人齐备、多视图或生成服务。只修正展示必要的导入/材质问题；完整行走、讲解和复杂物理不作为当前门槛。
+## 后续保留但当前不执行
+角色确认后，G2-B 让 Mage 做 AI 导游，第三人称讲述负责人的真实判断和 AI 协作；接入已经认可的 G1 “码头→经历 01”与既定海水浪花效果。该体验获确认后才扩 G3 四站小岛与山顶联系邮筒。缺失实际履历与效果数据用占位，不能虚构。旧模型/失败图片与验收材料保留历史。
 
-交付后标记 `READY_FOR_REVIEW / WAITING_FOR_OWNER`，**等待负责人明确确认**。提出人物问题时先修查看版再展示；没有反馈、模型加载成功或构建通过均不能替代确认。当前不转去并行做其他模块。
-
-## 确认后才启动的后续任务
-
-G2-B：让鲸鱼娘担任 AI 导游，以第三人称介绍负责人及人机协作，完成最小动作、带路、到站讲解、阅读返回，同时继续已定海水任务并集成已认可“码头 → 经历 01”。按“问题 → 人的判断 → AI 协助 → 验证与结果”组织真实内容，缺资料则占位；首版文案/字幕即可，不默认增加实时问答或语音。
-
-G2-B 第一段体验再获确认后才进入 G3 扩岛、四站真实内容与山顶红邮筒。现有 G1 和历史资料保留，当前不重建海岸。
-
-## 执行依据与边界
-
-- 仓库：`xuejh9-png/portfolio-island`；分支：`rebuild/asset-first-v3`；目录：`asset-first-v3/`。
-- **[完整执行规范](https://github.com/xuejh9-png/portfolio-island/blob/rebuild/asset-first-v3/docs/NEXT_STAGE_CHARACTERS_WATER.md)** · [续作指令](https://github.com/xuejh9-png/portfolio-island/blob/rebuild/asset-first-v3/docs/CODEX_V3_START.md)。
-- [施工 #1](https://github.com/xuejh9-png/portfolio-island/issues/1)；[PORT-003 总任务 #19](https://github.com/xuejh9-png/my-ai-context/issues/19)。
-
-上游 CC BY-NC-SA 4.0，保留署名、来源、许可和修改说明，按具体用途核对公开使用条件；粉丝形象不代表 DeepSeek 官方或已接 API。当前仅发布任务，模型待获取与检阅，其他会话未自动启动，网站未由本次公开部署。旧两张概念图、暂停、三人重建及角色水效并行顺序均已被 D-PORT-011 覆盖，历史从 Git 可追溯。
+## 工程与状态
+`xuejh9-png/portfolio-island` · `rebuild/asset-first-v3` · `asset-first-v3/` · [工程 #1](https://github.com/xuejh9-png/portfolio-island/issues/1) · [总任务 #19](https://github.com/xuejh9-png/my-ai-context/issues/19)。不改 G1 源码或海岸，不买模型，不公开部署。本轮仅提交任务，模型下载、Blender、动作、浏览器均尚待实测，**NOT VERIFIED / NOT_DEPLOYED**。
