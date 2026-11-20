@@ -1,3 +1,5 @@
+> **2026-11-20 最新 R2 / D-PORT-016：** 负责人查看了单独资产预览，只认可「岩石 A／风蚀原岩」的材质与轮廓；松树 A/B、奶油式石阶、玩具站台退回。作品集是自然海岸岛，**不使用松树/针叶林**，改为风吹阔叶海岸树、低矮灌木、草、风化岩石，不能因为岛屿自动变椰岛。可立即开始独立免费素材审计与 Blender 同光照资产评审，**不可跳过 Gate A 地形及 Gate B 风格的双重人工批准就整岛拼装**。最新 [R2 资产清单与 Codex 执行标准](https://github.com/xuejh9-png/portfolio-island/blob/work/resume-v1.5-asset-first-visual-mobility/docs/RESUME_V1_5_COASTAL_ASSETS_R2.md)、[已更新工程 Issue #2](https://github.com/xuejh9-png/portfolio-island/issues/2)。只更新任务/规范，尚未在本会话实际下载或完成模型改造。下方 R1 / v1.4 内容仅作无冲突的历史参考。
+
 > **2026-11-20 最新 PORT-004 / D-PORT-015：Resume v1.5 任务方案已改为整座裸山+道路先行→独立素材风格统一→同一全岛布景。** 已更新 [工程 Issue #2](https://github.com/xuejh9-png/portfolio-island/issues/2)、[唯一 Codex 启动指令](https://github.com/xuejh9-png/portfolio-island/blob/work/resume-v1.5-asset-first-visual-mobility/docs/CODEX_RESUME_V1_5_START.md) 和 [R1 完整规范](https://github.com/xuejh9-png/portfolio-island/blob/work/resume-v1.5-asset-first-visual-mobility/docs/RESUME_V1_5_TERRAIN_FIRST_R1.md)。**当前仅文档/Issue 已修改，Gate A 裸岛尚未执行，未进行 Blender/浏览器实机新验收，更未发布 v1.5。** 本文件以下 v1.4 内容保留作为旧阶段历史，并非当前施工入口。
 
 ---
