@@ -1,3 +1,13 @@
+## D-PORT-016｜2026-11-20｜海岛资产风格 R2：去松树，冻结风蚀岩石 A，独立模型验收
+
+- **负责人明确否决：** 单独模组截图中的两棵松树、过度圆润的玩具石阶、叠层蛋糕式经历站台与海岛不统一；唯一认可的自然材质方向是岩石 A「风蚀原岩」。当前岛**不使用松树/伞冠松/针叶林**，也不自动替换为椰树/棕榈。目标是自然风化海岸、受海风塑形的阔叶海岸树、低矮灌木、岩缝草、明快但不过度卡通的场景，与已定版紫帽 Mage 共存。
+- **免费来源和许可：** 优先 Poly Haven 官方 CC0 的 Island Tree 01/02/03、Shrub 03、Grass Bermuda 01、Coast Rocks 03/05、Stone Pathway 和现有 Old Sandstone 02；真实已有/新候选与下载状态分开记录。Quaternius/Kenney 低模风不再作为主景首选。
+- **实施顺序：** 保留 D-PORT-015 的整岛裸地形 → 独立素材风格 → 同岛拼装，但本轮明确允许**先行独立素材研究、下载与 Blender 资产联系表/微调**，不因此推断 Gate A 已获批。**整岛布景（Gate C）仍需 Gate A 地形和 Gate B 风格双门槛都通过**，Codex 自检不能代替负责人美术审批。
+- **已提交工程规范：** [R2 最新资产指令](https://github.com/xuejh9-png/portfolio-island/blob/work/resume-v1.5-asset-first-visual-mobility/docs/RESUME_V1_5_COASTAL_ASSETS_R2.md)；同步更正工程 v1.5 Codex 启动、R1、STYLE_LOCK、旧 SOURCING 文件页首及 [Issue #2](https://github.com/xuejh9-png/portfolio-island/issues/2)。**状态是 SPEC_COMMITTED；本会话未下载资产、未完成 Blender 模型改造、未获得视觉批准。**
+- **覆盖：** 与 D-PORT-015 / R1 的「松树/只能先做 Gate A」冲突部分以本条为准，其他全岛连续地形、WASD 快跑、紫帽 Mage、未来 2D 简历方案等既定功能保持。
+
+---
+
 ## D-PORT-015｜2026-11-20｜纠正 PORT-004 / Resume v1.5 造景方法：整岛裸地形先行
 
 - **负责人最新裁决：** PORT-004 任务包原先指出的视觉和移动缺陷都真实存在、优先级继续最高；但“先把栈桥→经历01局部做精致，再扩岛”的 Codex 方案不正确，容易造成不自然的局部硬拼、尺度不一致、素材风格不统一。应**先做完整裸岛山体（只有自然地形、路、阶梯/栈桥和站点预留），再将树、石、展台等素材独立建模/挑选/微调，统一风格后放入同一座岛**；不必逐像素照抄参考概念图。
