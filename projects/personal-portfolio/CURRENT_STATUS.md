@@ -1,3 +1,7 @@
+> **2026-11-20 最新 PORT-004 / D-PORT-015：Resume v1.5 任务方案已改为整座裸山+道路先行→独立素材风格统一→同一全岛布景。** 已更新 [工程 Issue #2](https://github.com/xuejh9-png/portfolio-island/issues/2)、[唯一 Codex 启动指令](https://github.com/xuejh9-png/portfolio-island/blob/work/resume-v1.5-asset-first-visual-mobility/docs/CODEX_RESUME_V1_5_START.md) 和 [R1 完整规范](https://github.com/xuejh9-png/portfolio-island/blob/work/resume-v1.5-asset-first-visual-mobility/docs/RESUME_V1_5_TERRAIN_FIRST_R1.md)。**当前仅文档/Issue 已修改，Gate A 裸岛尚未执行，未进行 Blender/浏览器实机新验收，更未发布 v1.5。** 本文件以下 v1.4 内容保留作为旧阶段历史，并非当前施工入口。
+
+---
+
 # 个人履历小岛 · 当前状态
 
 **2026-11-20 · PORT-003 · 最新 D-PORT-014：基于已发布 Resume v1.3，建零按钮、可自由探索的 v1.4 完整小岛。**
