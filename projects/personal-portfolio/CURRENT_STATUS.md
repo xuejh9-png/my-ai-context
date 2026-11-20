@@ -1,16 +1,21 @@
 # 个人履历小岛 · 当前状态
 
-2026-11-20 · PORT-003 · **D-PORT-012 / G2-A：改选官方免费 KayKit Mage 紫帽法师，先验收真实模型，确认后再继续。**
+**2026-11-20 · PORT-003 · 最新 D-PORT-014：基于已发布 Resume v1.3，建零按钮、可自由探索的 v1.4 完整小岛。**
 
-| 项目 | 状态与证据 |
+| 模块 | 当前状态（证据与待办分开） |
 |---|---|
-| 最新选择 | **VERIFIED（用户决定）**：FREE 五人图最左紫帽 Mage，取代此前 DeepSeek-chan 鲸鱼娘。现阶段不重新生成角色。 |
-| 模型来源 | **VERIFIED（公开官网页面）**：Adventurers Free 2.0、5 个免费角色、FBX/glTF、CC0；免费动作 Free 1.1。并非已下载验证 ZIP 内文件。 |
-| G2-A 当前工作 | **待实施 / NOT VERIFIED**：下载真实 Mage → Blender 导入 → 360°旋转缩放网页查看器 → 正侧背/近脸检阅；实际骨架/动作/眨眼待核。 |
-| 人工验收 | **WAITING_FOR_MODEL_PREVIEW**：人物已选但未见到可运行真实预览，不能标记外观已验收。预览交付后 READY_FOR_REVIEW / WAITING_FOR_OWNER。 |
-| G1 第一段 | **历史报告已认可**：真实 Blender、GLB、网页、记录存在；本轮不重跑、不重建海岸。 |
-| G2-B / G3 | **WAITING_FOR_OWNER**：导游/第三人称讲解/海水和第一段集成、扩岛均在人物确认之后。 |
-| 部署 | 本轮 **NOT_DEPLOYED**；线上 SHA 未验证，不做实况保证。 |
+| 已发布产品 | **GITHUB VERIFIED**：`resume-v1.3` 及工程 `release/resume-v1.3` 分支存在；SHA `fd03c402cb81d4bf5dd6ade3ecd979dc2ceda7a1`。发布包含离线网页、Blender、视频/预览、资产说明。 |
+| 用户美术反馈 | **APPROVED_DIRECTION**：现有岸线小岛效果可以，紫帽法师站着效果可以；允许扩建整岛，但自由行走效果尚未验收。 |
+| 控制缺陷 | **SOURCE VERIFIED**：v1.3 中 W/S 只是 `scrub(progress±.035)`，A/D 未实现；角色位置由导览曲线覆盖。需要真正的可持续按键位移 + 转向 + Walk/Idle + 地形碰撞 + 镜头跟随。 |
+| 简化 UI | **LATEST DECISION**：取消自动「登岛漫游」、底部切换摄影机的六按钮栏、可见「署名」入口及多余复位/标题控件。打开页面就可走，首次短暂提示，移动端低存在感摇杆。近站内容自动浮现、无需点击。 |
+| 全岛开发 | **SPEC_READY / NOT_IMPLEMENTED**：完整可走路径为栈桥 → 经历 01 → 02 → 03 → 04 临海平台 → 山顶红邮筒；先 P0 可控角色，后 P1 场景骨架/美术，最后 P2 性能及交付。 |
+| 权利与合规 | 可见署名 UI 可删除；KayKit/Poly Haven 来源仍须留在仓库；Ultra-Water MIT notice 仍随实际分发的代码/交付物保留。 |
+| v1.4 状态 | **NOT IMPLEMENTED / NOT TESTED / NOT RELEASED**：本次只提交任务、分支、上下文决策；无已测试的新版自由漫游作品。**v1.3 不覆盖。** |
 
-## 入口
-[Free 2.0 官方模型](https://kaylousberg.itch.io/kaykit-adventurers) · [官方免费动画](https://kaylousberg.itch.io/kaykit-character-animations) · [Astra 完整操作指南](https://github.com/xuejh9-png/portfolio-island/blob/rebuild/asset-first-v3/docs/KAYKIT_MAGE_FREE2_MODEL_WORKFLOW.md) · [工程 #1](https://github.com/xuejh9-png/portfolio-island/issues/1) · [PORT-003 #19](https://github.com/xuejh9-png/my-ai-context/issues/19) · [详细阶段规范](https://github.com/xuejh9-png/portfolio-island/blob/rebuild/asset-first-v3/docs/NEXT_STAGE_CHARACTERS_WATER.md)。
+## 工程入口
+
+- [v1.4 最新施工指令](https://github.com/xuejh9-png/portfolio-island/blob/work/resume-v1.4-full-island-controls/docs/RESUME_V1_4_EXECUTION_BRIEF.md) · [工程施工 Issue #1](https://github.com/xuejh9-png/portfolio-island/issues/1)
+- [PORT-003 总任务 #19](https://github.com/xuejh9-png/my-ai-context/issues/19) · [当前决策 D-PORT-014](DECISIONS.md)
+- 已发布 [Resume 1.3](https://github.com/xuejh9-png/portfolio-island/releases/tag/resume-v1.3) · 源码工作基线 `release/resume-v1.3` · v1.4 工作分支 `work/resume-v1.4-full-island-controls`
+
+> 历史 G2-A / G2-B「先人物、后海水、再导览」任务已经被 1.3 发布和 D-PORT-013/014 替代，不再作为最新工作指导。
