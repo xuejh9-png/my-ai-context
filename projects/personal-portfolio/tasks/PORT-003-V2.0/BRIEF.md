@@ -1,3 +1,7 @@
+> ⚠️ **历史 Brief / 不得继续按此执行。** 该文件记录旧 D-PORT-012「仅模型预览」阶段，已被实际发布的 Resume v1.3 及 **D-PORT-014** 所取代。最新任务是 **[v1.4 零按钮自主探索 + 完整岛屿](https://github.com/xuejh9-png/portfolio-island/blob/work/resume-v1.4-full-island-controls/docs/RESUME_V1_4_EXECUTION_BRIEF.md)**。**取消「登岛漫游」、六个摄影机按钮栏和可见署名**；先修可连续 WASD 人物控制再扩建全岛。旧正文仅用于历史溯源。
+
+---
+
 # PORT-003 / V3 G2-A｜免费 KayKit Mage 法师：先交真实 3D 查看版
 
 2026-11-20 · [当前决策 D-PORT-012](../../DECISIONS.md) · 旧 V2.0 目录名只作沿用
