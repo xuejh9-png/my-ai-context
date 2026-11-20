@@ -1,3 +1,14 @@
+## D-PORT-015｜2026-11-20｜纠正 PORT-004 / Resume v1.5 造景方法：整岛裸地形先行
+
+- **负责人最新裁决：** PORT-004 任务包原先指出的视觉和移动缺陷都真实存在、优先级继续最高；但“先把栈桥→经历01局部做精致，再扩岛”的 Codex 方案不正确，容易造成不自然的局部硬拼、尺度不一致、素材风格不统一。应**先做完整裸岛山体（只有自然地形、路、阶梯/栈桥和站点预留），再将树、石、展台等素材独立建模/挑选/微调，统一风格后放入同一座岛**；不必逐像素照抄参考概念图。
+- **技术与美术纠偏：** 检查 PORT-004 的实际 build_headland.py，旧版 SECTIONS/hill/surface 数学生成主体、promenade 路面和 landscape 随机散布；旧版仅两棵实际树实例。最新 Gate A 改为**全岛裸地形 + 整体路网**，且要在 Blender 与浏览器真实查看轮廓/高差/可通行性；旧“局部样板 Gate A”失效。后续按 Stage B 统一风格素材库→Stage C 同岛布景→Stage D 全岛 QA。
+- **不牺牲产品目标：** 保留已有紫帽 KayKit Mage、无按钮自由探索、海浪、四个经历节点和山顶邮筒、未来方案 B（雕像发光→法杖动作→同形象 2D 简历页）；旧 .76m/s 漫游太慢必须用真实 Run 动画及速度优化。撤销“整岛主线路径必须强压缩到 25–35m”的硬约束，按自然地形、实际路程与行走时间优化。
+- **当前只授权制作 Gate A 裸山，不授权自动扩到景观/2D、发布或采购。** 用户决定每次美术是否通过；Codex 技术测试通过不等于负责人视觉批准。**旧 v1.3/v1.4 不覆盖。**
+- **已更新 GitHub（文档/任务，不是运行代码）：** [最新施工 R1](https://github.com/xuejh9-png/portfolio-island/blob/work/resume-v1.5-asset-first-visual-mobility/docs/RESUME_V1_5_TERRAIN_FIRST_R1.md) · [风格与独立资产 QA](https://github.com/xuejh9-png/portfolio-island/blob/work/resume-v1.5-asset-first-visual-mobility/docs/RESUME_V1_5_STYLE_LOCK_AND_ASSET_QA.md) · [Codex 启动文档](https://github.com/xuejh9-png/portfolio-island/blob/work/resume-v1.5-asset-first-visual-mobility/docs/CODEX_RESUME_V1_5_START.md) · [PORT-004 工程 Issue #2](https://github.com/xuejh9-png/portfolio-island/issues/2)。
+- **覆盖关系：** 此条为当前 v1.5 美术工作法最高优先级，覆盖 D-PORT-014 / v1.4 以及旧 v1.5 Gate A 的冲突施工顺序；D-PORT-014 的**极简自由探索**等不冲突产品功能仍有效。状态：SPEC_VERIFIED_ON_GITHUB / CODE_NOT_IMPLEMENTED / NOT_VISUALLY_APPROVED / NOT_DEPLOYED。
+
+---
+
 # Personal Portfolio — Decisions
 
 ## 当前有效决策
