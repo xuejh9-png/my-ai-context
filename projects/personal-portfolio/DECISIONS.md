@@ -1,3 +1,13 @@
+## D-PORT-017｜2026-11-20｜V1.5 已发布；批准 V1.6 环境美术精修（最高优先级）
+
+- **发布事实更新**：通过正式 Release 核对，`resume-v1.5` 已发布，源码 SHA `bac24862becb70f38a7ac22c4ddf3d38b8b7d0ff`，含可编辑 Blender 工程、离线漫游页及实测录像；覆盖此前文档将 V1.5 标为未实施的历史记录。
+- **负责人本轮审美批准**：V1.5 骨架/路径/人物探索可保留，但第一眼缺完成度；山体要有棱角、断层、岩石体积；道路偏陶土红/赭红、边缘混少量砂石；山顶欢迎联系我使用局部低矮弧形石栏。附加改进包括结构性石组、有限临崖扶手、植被疏密重排和首屏英雄镜头。岩石样式遵循已批准 Rock A；不使用松树/针叶林；避免童话塑料感。
+- **执行策略**：V1.6 是保留 V1.5 已发布骨架的环境美术精修，不是重新裸岛建模/全场景随机撒素材。首先岩壁和红土路，其次石栏/植被/首屏，最后 Blender+网页兼容与性能/路线回归。必须提供 V1.5/V1.6 同机位 A/B，供负责人独立视觉验收。不得自行上线或替换 v1.5。
+- **已完成 GitHub 动作**：新工作分支 `work/resume-v1.6-environment-art`，工程[施工规范](https://github.com/xuejh9-png/portfolio-island/blob/work/resume-v1.6-environment-art/docs/RESUME_V1_6_ENVIRONMENT_ART_BRIEF.md)、[Codex 唯一启动](https://github.com/xuejh9-png/portfolio-island/blob/work/resume-v1.6-environment-art/docs/CODEX_RESUME_V1_6_START.md) 和 [PORT-005 工程 Issue #3](https://github.com/xuejh9-png/portfolio-island/issues/3)。**状态：SPEC_COMMITTED / IMPLEMENTATION_NOT_STARTED / NOT_VISUALLY_APPROVED / NOT_RELEASED**。
+- **覆盖关系**：此前 D-PORT-016 的 Rock A / 不要松树、美术单件风格一致继续有效；D-PORT-015 裸地形 Gate A 是 V1.5 开工历史策略，不作为 V1.6 重建理由；旧 D-PORT-014 的极简自由探索与产品功能继续有效。
+
+---
+
 ## D-PORT-016｜2026-11-20｜海岛资产风格 R2：去松树，冻结风蚀岩石 A，独立模型验收
 
 - **负责人明确否决：** 单独模组截图中的两棵松树、过度圆润的玩具石阶、叠层蛋糕式经历站台与海岛不统一；唯一认可的自然材质方向是岩石 A「风蚀原岩」。当前岛**不使用松树/伞冠松/针叶林**，也不自动替换为椰树/棕榈。目标是自然风化海岸、受海风塑形的阔叶海岸树、低矮灌木、岩缝草、明快但不过度卡通的场景，与已定版紫帽 Mage 共存。
