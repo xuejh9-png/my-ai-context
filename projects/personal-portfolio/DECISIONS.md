@@ -2,6 +2,18 @@
 
 ## 当前有效决策
 
+### D-PORT-013｜2026-11-20｜认可 1.3 视觉基线，批准扩整座岛，要求真实 WASD 角色移动
+
+- **用户最新产品反馈（批准方向）：** 看过已发布的 Resume v1.3，认为现有小岛整体效果不错、紫帽小法师站立外观可以，**同意直接扩建完整小岛**；明确指出 WASD 不能自然操控人物、现有效果仿佛平移且很差。视觉认可**不等于**自由移动或全岛已验收。
+- **经实读源码确认：** `release/resume-v1.3`（`fd03c402cb81d4bf5dd6ade3ecd979dc2ceda7a1`）的 `web/viewer.js:162-169` 仅把 W/S 或上/下方向键转换为导览进度 `±0.035`，A/D 没有对应控制；`web/mage-guide.js` 通过固定曲线路径每帧更新人物，现有 Idle/Walk 为自动导览片段，不能视为真正的玩家行走。此为**代码证据**，本会话未实际打开其离线 HTML 操作。
+- **新阶段划分：** P0 首先交可按住 WASD 的真实第三人称移动：连续世界位移、镜头水平相对方向、转向、速度和动画同步、坡面/石阶落脚、碰撞、镜头跟随、自动导览与手动接管无瞬移、移动端操作；P0 通过可操作回归后再继续 P1 扩岛，最后 P2 性能/交付。
+- **已确认的整岛动线：** 木栈桥 → 经历 01 → 经历 02 → 经历 03 → 经历 04（临海平台）→ 山顶红邮筒「欢迎联系我」；保留现有 G1 的海岸/海浪/植物质感，先补完整可走地形和路径，再做场景细节。仍不虚构履历，AI 第三人称导览/内容留接口，不承诺已连接实时模型。
+- **工程基线不可错：** `xuejh9-png/portfolio-island` 新工作分支 `work/resume-v1.4-full-island-controls` **以已发布 `release/resume-v1.3` 为起点**；不可从旧 `rebuild/asset-first-v3` 再开工，不覆盖 `resume-v1.3`。
+- **已实际上传：** [完整 v1.4 施工要求](https://github.com/xuejh9-png/portfolio-island/blob/work/resume-v1.4-full-island-controls/docs/RESUME_V1_4_EXECUTION_BRIEF.md)、[工程 #1](https://github.com/xuejh9-png/portfolio-island/issues/1)、[总任务 #19](https://github.com/xuejh9-png/my-ai-context/issues/19)。这是**SPEC_COMMITTED**，没有修改 v1.4 运行代码、未实测 WASD、未建完整岛、未发布 1.4。
+- **与 D-PORT-012 的关系：** 延续其 KayKit Mage 角色选择、CC0 归因、第三人称讲述方向及旧失败归档；**取代旧“停在 G2-A 只预览人物、禁止扩岛”的阶段限制**，因用户已看过 v1.3 并批准后续开发。旧决策保留供溯源。
+
+## 旧阶段与历史决策
+
 ### D-PORT-012｜2026-11-20｜改选 KayKit FREE 最左紫帽法师 Mage，免费模型导入 Blender 后先看人物
 
 - **负责人明确选择：** 已在 KayKit Adventurers **FREE 五人**截图中选定**最左边紫帽法师 Mage**，要求把官方地址及具体操作步骤上传到 GitHub。**本决策替代 D-PORT-011 选择 DeepSeek-chan / 长裙鲸鱼娘的要求**；历史不删除，后续不得把鲸鱼娘列作本阶段待做模型。
