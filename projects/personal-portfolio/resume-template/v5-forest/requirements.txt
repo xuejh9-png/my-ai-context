@@ -1,0 +1,4 @@
+weasyprint
+numpy
+opencv-python-headless
+Pillow
