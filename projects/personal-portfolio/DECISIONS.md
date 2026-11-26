@@ -1,3 +1,11 @@
+## D-PORT-018｜2026-11-27｜固定潮汐观测岛 v2.5 精修版
+
+- **负责人决定** 固定当前潮汐观测岛精修版作为小岛后续工作的基线。此次正式发布使用标签 [`v2.5-refined`](https://github.com/xuejh9-png/portfolio-island/releases/tag/v2.5-refined)。
+- **版本核对** 后续 AI 和访客先查 [GitHub 最新正式发布](https://github.com/xuejh9-png/portfolio-island/releases/latest)，用该页的标签、附件和对应源码确定当前实际交付。项目记录入口是 [当前状态](CURRENT_STATUS.md)。
+- **适用范围** 本次固定的小岛包含 Miti 的逐句操作指引、日夜切换、自由漫游和经历阅读。此前阶段记录继续保留，施工版本以此次裁决及后续获批发布为准。
+
+---
+
 ## D-PORT-017｜2026-11-20｜V1.5 已发布；批准 V1.6 环境美术精修（最高优先级）
 
 - **发布事实更新**：通过正式 Release 核对，`resume-v1.5` 已发布，源码 SHA `bac24862becb70f38a7ac22c4ddf3d38b8b7d0ff`，含可编辑 Blender 工程、离线漫游页及实测录像；覆盖此前文档将 V1.5 标为未实施的历史记录。

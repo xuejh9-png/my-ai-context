@@ -1,3 +1,16 @@
+# 个人 3D 交互作品集
+
+这个项目用一座可自由漫游的海岛展示负责人的工作经历及作品。访客控制紫帽小法师 Miti 从栈桥出发，走到各处地标阅读经历。
+
+继续工作时，先打开 [GitHub 最新正式发布](https://github.com/xuejh9-png/portfolio-island/releases/latest) 核对当前标签和可下载文件，再读 [当前状态](CURRENT_STATUS.md) 与 [负责人决策](DECISIONS.md)。源码和构建说明在 [工程仓库](https://github.com/xuejh9-png/portfolio-island)，按已核实的发布标签检出。
+
+2026-11-27 固定潮汐观测岛 v2.5 精修版。旧版任务、指南和审核记录供历史追溯。后续处理角色、地形和网页时，沿用工程中的资产来源及许可证记录。
+
+## 历史实施方向
+
+<details>
+<summary>查看 2026-11-20 的实施说明与约束</summary>
+
 > **最新实际项目任务（2026-11-20，D-PORT-015 / PORT-004）：** 已纠正 Resume v1.5 的原 Gate A 局部精修方案，**先制作整岛裸山和完整路网供负责人验收，再独立挑选/微调树/石/台阶/站点，先统一画风后拼装到同一座岛**。概念图仅作风格与空间关系参考，不逐像素复制；原视觉缺陷与 Mage 漫游过慢仍为 P0。最新完整文档 [R1](https://github.com/xuejh9-png/portfolio-island/blob/work/resume-v1.5-asset-first-visual-mobility/docs/RESUME_V1_5_TERRAIN_FIRST_R1.md)、[Codex 启动](https://github.com/xuejh9-png/portfolio-island/blob/work/resume-v1.5-asset-first-visual-mobility/docs/CODEX_RESUME_V1_5_START.md)、[PORT-004 Issue #2](https://github.com/xuejh9-png/portfolio-island/issues/2)。v1.4 以下说明为历史基线，执行优先级以 D-PORT-015 和 R1 为准。**仅任务文档已上传，工程未开工、未验收、未上线。**
 
 ---
@@ -30,3 +43,5 @@
 - **「删署名」仅指移除页面上可见的 `<details id=credits>`**。用于海浪的 Humpalumps/Ultra-Water 使用 MIT 许可，须在实际分发源码或包内保留其版权和许可文本，不能以 UI 简化为理由删除。
 - D-PORT-012 的「先看 Mage 模型、禁止其他工作」暂停门槛被 v1.3 实际发布及 D-PORT-013/014 所取代；历史记录保留在 [DECISIONS](DECISIONS.md)。不要回到 DeepSeek-chan 鲸鱼娘、自己重建三人或旧的模仿手工建模方案。
 - **当前 GitHub 已发布 v1.3，v1.4 仅完成规范、分支和 Issue，尚未有新代码或实测成果**；执行人需提交浏览器实机视频/测试及负责人验收，不可自行称完成或公开上线。
+
+</details>

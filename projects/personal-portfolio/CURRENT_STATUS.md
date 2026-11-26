@@ -1,3 +1,17 @@
+# 个人履历小岛 · 当前状态
+
+2026-11-27，负责人确认固定**潮汐观测岛 v2.5 精修版**，决定见 [D-PORT-018](DECISIONS.md)。
+
+- **当前发布入口**以 [GitHub 最新正式发布](https://github.com/xuejh9-png/portfolio-island/releases/latest) 为准。本次固定的发布标签为 [`v2.5-refined`](https://github.com/xuejh9-png/portfolio-island/releases/tag/v2.5-refined)。从同一个发布页获取离线网页、Blender 工程和对应的校验文件。
+- **后续施工入口**先核对 Release 的标签，再从 [工程仓库](https://github.com/xuejh9-png/portfolio-island) 的对应标签检出。需要打开文件验收时优先使用 Release 附件，修改源码时以对应标签和仓库构建说明为基线。
+- **本版体验**保留潮汐观测岛的西向夕阳与月牙、全岛漫游和四个经历读点。Miti 用撕纸气泡和独立角色动作为访客介绍操作，也可以跳过指引直接探索。
+- **离线网页校验**本次固定网页的 SHA-256 为 `1cf3053fc997e28677ffdeba7a53ef4a415dce0c56c9712a2307ca7195befe53`。台词角色和动图已经在桌面 Chrome 与触屏尺寸模拟下复验。真机触屏体验未验证。
+
+## 历史状态记录
+
+<details>
+<summary>查看 2026-11-19 至 11-20 的阶段状态</summary>
+
 > **2026-11-20 最新：D-PORT-017 / PORT-005 / Resume V1.6**：经 GitHub Release 核对，**Resume V1.5 已实际正式发布**（`resume-v1.5`，`bac24862becb70f38a7ac22c4ddf3d38b8b7d0ff`），包含 Blender 可编辑工程、离线网页、视频与验证数据。负责人看到 V1.5 实机后，明确批准下一版 **V1.6 环境美术精修**：山体有棱角/断层/岩石体积，路面陶土红/赭红＋少量砂砾边缘，山顶局部低矮弧形石栏，并改进植被、首屏构图。已在工程仓库分支 `work/resume-v1.6-environment-art` 上传 [完整规范](https://github.com/xuejh9-png/portfolio-island/blob/work/resume-v1.6-environment-art/docs/RESUME_V1_6_ENVIRONMENT_ART_BRIEF.md)、[Codex 指令](https://github.com/xuejh9-png/portfolio-island/blob/work/resume-v1.6-environment-art/docs/CODEX_RESUME_V1_6_START.md)、[Issue #3](https://github.com/xuejh9-png/portfolio-island/issues/3)。**仅 V1.6 任务已上传，代码尚未实施、视觉尚未验收、未发布 V1.6。** 下方 V1.5 R1/R2 的“未施工”表述是此前时间点的历史状态，不代表已发布 V1.5 当前状态。以本段为准。
 
 ---
@@ -29,3 +43,5 @@
 - 已发布 [Resume 1.3](https://github.com/xuejh9-png/portfolio-island/releases/tag/resume-v1.3) · 源码工作基线 `release/resume-v1.3` · v1.4 工作分支 `work/resume-v1.4-full-island-controls`
 
 > 历史 G2-A / G2-B「先人物、后海水、再导览」任务已经被 1.3 发布和 D-PORT-013/014 替代，不再作为最新工作指导。
+
+</details>
