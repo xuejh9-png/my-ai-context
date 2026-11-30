@@ -1,3 +1,11 @@
+## D-PORT-020｜2026-11-30｜固定潮汐观测岛 v2.8
+
+- **负责人决定** 将已认可的英国站创业手记装进第三站青铜鲸像，并将整座简历小岛固定为 v2.8。[v2.8 正式发布](https://github.com/xuejh9-png/portfolio-island/releases/tag/v2.8)
+- **案例口径** 以店内一款记忆棉枕讲述个人创业。按负责人回顾介绍该单品的领星流水，同时展示所选 45 天的销售额与结算毛利润。英国站另两个品牌的商品页用于对照。
+- **读点顺序** 潮汐石书读校园经历，潮汐航图石台体验高考志愿智能体，青铜鲸像读英国站创业手记。[源码与读点](https://github.com/xuejh9-png/portfolio-island/blob/v2.8/tide-observatory/work/tide_model/STAGE.md)
+
+---
+
 ## D-PORT-019｜2026-11-30｜固定潮汐观测岛 v2.7
 
 - **负责人决定** 将已确认的校园经历与高考志愿智能体整合版固定为 v2.7，作为下一步小岛施工的基线。[v2.7 正式发布](https://github.com/xuejh9-png/portfolio-island/releases/tag/v2.7)
