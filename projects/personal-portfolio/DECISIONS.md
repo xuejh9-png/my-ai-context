@@ -1,3 +1,11 @@
+## D-PORT-019｜2026-11-30｜固定潮汐观测岛 v2.7
+
+- **负责人决定** 将已确认的校园经历与高考志愿智能体整合版固定为 v2.7，作为下一步小岛施工的基线。[v2.7 正式发布](https://github.com/xuejh9-png/portfolio-island/releases/tag/v2.7)
+- **读点顺序** 潮汐石书是校园经历，潮汐航图石台是高考志愿智能体，青铜鲸像是英国跨境电商。
+- **版本核对** 延续 D-PORT-018 的核对方式。接手时先从 GitHub Latest 读取标签，再到对应的源码和附件。[GitHub 最新正式发布](https://github.com/xuejh9-png/portfolio-island/releases/latest) · [当前状态](CURRENT_STATUS.md)
+
+---
+
 ## D-PORT-018｜2026-11-27｜固定潮汐观测岛 v2.5 精修版
 
 - **负责人决定** 固定当前潮汐观测岛精修版作为小岛后续工作的基线。此次正式发布使用标签 [`v2.5-refined`](https://github.com/xuejh9-png/portfolio-island/releases/tag/v2.5-refined)。

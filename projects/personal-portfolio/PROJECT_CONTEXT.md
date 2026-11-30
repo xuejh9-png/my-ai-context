@@ -4,7 +4,7 @@
 
 继续工作时，先打开 [GitHub 最新正式发布](https://github.com/xuejh9-png/portfolio-island/releases/latest) 核对当前标签和可下载文件，再读 [当前状态](CURRENT_STATUS.md) 与 [负责人决策](DECISIONS.md)。源码和构建说明在 [工程仓库](https://github.com/xuejh9-png/portfolio-island)，按已核实的发布标签检出。
 
-2026-11-27 固定潮汐观测岛 v2.5 精修版。旧版任务、指南和审核记录供历史追溯。后续处理角色、地形和网页时，沿用工程中的资产来源及许可证记录。
+2026-11-30 固定潮汐观测岛 v2.7。校园经历和高考志愿智能体分别装入潮汐石书和潮汐航图石台。两个原型可随离线网页体验，单独的项目页与打包输入也随标签归档。[v2.7 发布](https://github.com/xuejh9-png/portfolio-island/releases/tag/v2.7) · [源码说明](https://github.com/xuejh9-png/portfolio-island/blob/v2.7/tide-observatory/work/tide_model/STAGE.md)
 
 ## 历史实施方向
 

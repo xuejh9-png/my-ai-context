@@ -1,13 +1,15 @@
 # 个人履历小岛 · 当前状态
 
-2026-11-27，负责人确认固定**潮汐观测岛 v2.5 精修版**，决定见 [D-PORT-018](DECISIONS.md)。
+2026-11-30，负责人固定**潮汐观测岛 v2.7**。[D-PORT-019](DECISIONS.md)
 
-- **当前发布入口**以 [GitHub 最新正式发布](https://github.com/xuejh9-png/portfolio-island/releases/latest) 为准。本次固定的发布标签为 [`v2.5-refined`](https://github.com/xuejh9-png/portfolio-island/releases/tag/v2.5-refined)。从同一个发布页获取离线网页、Blender 工程和对应的校验文件。
-- **后续施工入口**先核对 Release 的标签，再从 [工程仓库](https://github.com/xuejh9-png/portfolio-island) 的对应标签检出。需要打开文件验收时优先使用 Release 附件，修改源码时以对应标签和仓库构建说明为基线。
-- **本版体验**保留潮汐观测岛的西向夕阳与月牙、全岛漫游和四个经历读点。Miti 用撕纸气泡和独立角色动作为访客介绍操作，也可以跳过指引直接探索。
-- **离线网页校验**本次固定网页的 SHA-256 为 `1cf3053fc997e28677ffdeba7a53ef4a415dce0c56c9712a2307ca7195befe53`。台词角色和动图已经在桌面 Chrome 与触屏尺寸模拟下复验。真机触屏体验未验证。
+- **发布** GitHub Latest 为 `v2.7`。离线网页、Blender 工程和校验清单从同一处下载。[GitHub 最新发布](https://github.com/xuejh9-png/portfolio-island/releases/latest) · [v2.7 固定发布页](https://github.com/xuejh9-png/portfolio-island/releases/tag/v2.7)
+- **接手** 开工时核对 Latest 的标签，再从对应标签继续。v2.7 标签和发布时的 `main` 均指向 `6c43da4e0720bba83d02aff26efb537d473a7866`。校园经历和志愿智能体的网页随源码归档。[构建与读点说明](https://github.com/xuejh9-png/portfolio-island/blob/v2.7/tide-observatory/work/tide_model/STAGE.md)
+- **本版体验** 潮汐石书内可翻两张学历卡、体验乡村旅游手机原型。潮汐航图石台内由 Miti 陪访客走完志愿智能体案例。青铜鲸像展示英国跨境电商。
+- **离线验证** 桌面 Chrome 与模拟触屏走通读点，打开高考志愿案例、输入位次、查看六所学校、返回小岛并重新进入。网页 SHA-256 为 `d2f9cb6f6268b5c1b0ac9ed61ccd6535e654b5fdb400d55b46d12c7a3acfe0da`。
 
 ## 历史状态记录
+
+v2.5 精修版于 2026-11-27 定版，包含 Miti 的分步操作指引和场景漫游。[v2.5 精修版历史发布](https://github.com/xuejh9-png/portfolio-island/releases/tag/v2.5-refined)
 
 <details>
 <summary>查看 2026-11-19 至 11-20 的阶段状态</summary>
