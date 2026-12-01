@@ -1,13 +1,16 @@
 # 个人履历小岛 · 当前状态
 
-2026-12-01，负责人固定**潮汐观测岛 v3.0**。[D-PORT-021](DECISIONS.md)
+2026-12-01，潮汐观测岛的当前修订版为 **v3.0.1**。[D-PORT-022](DECISIONS.md)
 
-- **对外展示** 面试官可以打开托管网址，从右上角直达五个站点或进入 3D 场景漫游。[在线访问](https://xuejh-tide-island.kevin-haooo.chatgpt.site)
-- **项目归档** GitHub Latest 为 `v3.0`，标签与本次发布的源码提交为 `8f727a1ff10676c8d2985d645a821f4340d2b468`。附件包括离线网页、可编辑 Blender 工程和校验清单。[正式发布](https://github.com/xuejh9-png/portfolio-island/releases/tag/v3.0) · [打包说明](https://github.com/xuejh9-png/portfolio-island/blob/v3.0/tide-observatory/work/tide_model/STAGE.md)
-- **本版体验** 第四站的天鹅座星图展示 公司项目 增长系统，第五站展示墨绿双页简历和联系方式。高考志愿演示会在选择选科、地区时检查样本是否能给出有依据的推荐。
-- **接手** ChatGPT Sites 现有项目为 `appgprj_6b0eba3880888191b768201019def045`，后续更新复用该项目和网址。[定版记录](handoffs/20261201_codex_tide_island_v3_0.md)
+- **体验** 延续 v3.0 的五站内容，调整地面行走的镜头跟随，并优化三维资源就绪前的首屏与直达体验。[在线访问](https://xuejh-tide-island.kevin-haooo.chatgpt.site)
+- **大陆直连测试** 2026 年 12 月 1 日，北京移动独立 Chrome 浏览器直连返回 HTTP 403；覆盖北京、上海、广州、成都、武汉和三家运营商的 8 个自动 HTTP 探针也返回 403。访问受限时，由发送者直接提供离线 HTML，面试官可用 Chrome 打开。[HTTP 探针记录](https://api.globalping.io/v1/measurements/2GTqBh1cYmS16e4uj00021ba4)
+- **项目归档** GitHub Latest 为 `v3.0.1`，源码提交 `dbfc2d8b6150dfe69ab2871a3be2c5308e2781d6`。附件包含离线 HTML、模型工程和校验清单。[v3.0.1 固定发布](https://github.com/xuejh9-png/portfolio-island/releases/tag/v3.0.1)
+- **接手** ChatGPT Sites 项目仍为 `appgprj_6b0eba3880888191b768201019def045`。[本版交接](handoffs/20261201_codex_tide_island_v3_0_1.md)
 
 ## 历史状态记录
+
+v3.0 于 2026-12-01 定版，完成五站直达、增长系统和双页联系简历。[历史交接](handoffs/20261201_codex_tide_island_v3_0.md)
+
 
 v2.8 于 2026-11-30 定版，新增英国站创业手记。[v2.8 历史交接](handoffs/20261130_codex_tide_island_v2_8.md)
 

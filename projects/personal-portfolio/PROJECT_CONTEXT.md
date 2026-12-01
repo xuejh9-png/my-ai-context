@@ -4,7 +4,7 @@
 
 继续工作时，先打开 [GitHub 最新正式发布](https://github.com/xuejh9-png/portfolio-island/releases/latest) 核对当前标签和可下载文件，再读 [当前状态](CURRENT_STATUS.md) 与 [负责人决策](DECISIONS.md)。源码和构建说明在 [工程仓库](https://github.com/xuejh9-png/portfolio-island)，按已核实的发布标签检出。
 
-2026-12-01 固定潮汐观测岛 v3.0。面试官可漫游或从右上角直达校园、志愿、英国创业、公司项目 与联系五站，最后可翻阅双页简历。[在线访问](https://xuejh-tide-island.kevin-haooo.chatgpt.site) · [v3.0 正式发布](https://github.com/xuejh9-png/portfolio-island/releases/tag/v3.0) · [源码说明](https://github.com/xuejh9-png/portfolio-island/blob/v3.0/tide-observatory/work/tide_model/STAGE.md)
+2026-12-01 固定的 v3.0 五站简历现已更新为 v3.0.1 修订版，包含步行与首屏等待改进。大陆直连测试与离线交付说明见[当前状态](CURRENT_STATUS.md)。[在线访问](https://xuejh-tide-island.kevin-haooo.chatgpt.site) · [v3.0.1 固定发布](https://github.com/xuejh9-png/portfolio-island/releases/tag/v3.0.1)
 
 ## 历史实施方向
 

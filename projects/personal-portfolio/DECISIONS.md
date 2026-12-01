@@ -1,3 +1,10 @@
+## D-PORT-022｜2026-12-01｜修订版 v3.0.1
+
+- **项目范围** 改进步行颠簸与首屏等待，继续交付同源的在线和离线版本。历史 v3.0 标签及附件可独立下载。[v3.0.1 固定发布](https://github.com/xuejh9-png/portfolio-island/releases/tag/v3.0.1)
+- **交付方式** 继续使用原站点网址，也可将离线 HTML 直接发给面试官。大陆运营商的实测覆盖范围记录在[本版交接](handoffs/20261201_codex_tide_island_v3_0_1.md)。
+
+---
+
 ## D-PORT-021｜2026-12-01｜固定并托管潮汐观测岛 v3.0
 
 - **负责人决定** 以确认的五站版本作为 v3.0，优化整岛访问与漫游流畅度，同步 GitHub 并开放网址。[在线访问](https://xuejh-tide-island.kevin-haooo.chatgpt.site) · [v3.0 正式发布](https://github.com/xuejh9-png/portfolio-island/releases/tag/v3.0)
