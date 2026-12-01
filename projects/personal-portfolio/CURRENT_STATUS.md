@@ -1,13 +1,15 @@
 # 个人履历小岛 · 当前状态
 
-2026-11-30，负责人固定**潮汐观测岛 v2.8**。[D-PORT-020](DECISIONS.md)
+2026-12-01，负责人固定**潮汐观测岛 v3.0**。[D-PORT-021](DECISIONS.md)
 
-- **发布** GitHub Latest 为 `v2.8`。离线网页、Blender 工程和校验清单可在同一处下载。[GitHub 最新发布](https://github.com/xuejh9-png/portfolio-island/releases/latest) · [v2.8 固定发布页](https://github.com/xuejh9-png/portfolio-island/releases/tag/v2.8)
-- **接手** v2.8 标签与发布时的 `main` 均指向 `9d76f7205b04ccf1ccac53d6b94e5597f9391ddc`。源码中归档了三个独立项目页和打包输入。[构建与读点说明](https://github.com/xuejh9-png/portfolio-island/blob/v2.8/tide-observatory/work/tide_model/STAGE.md)
-- **本版体验** 石书打开校园经历，航图石台打开高考志愿智能体，青铜鲸像打开英国站电商创业手记，望远镜展示 公司项目。第三站可放大具名领星截图，展开英国站商品对照和五个经营环节。
-- **离线验证** 桌面 Chrome 和模拟触屏从栈桥走到鲸像，核对单品销售额和结算毛利润，操作截图、商品对照，再返回原地。重新进入保留已展开的内容。网页 SHA-256 为 `20b66153bedb42543f778338b04904650a0ef8617b802a0eb7890c30d9384147`。[定版交接](handoffs/20261130_codex_tide_island_v2_8.md)
+- **对外展示** 面试官可以打开托管网址，从右上角直达五个站点或进入 3D 场景漫游。[在线访问](https://xuejh-tide-island.kevin-haooo.chatgpt.site)
+- **项目归档** GitHub Latest 为 `v3.0`，标签与本次发布的源码提交为 `8f727a1ff10676c8d2985d645a821f4340d2b468`。附件包括离线网页、可编辑 Blender 工程和校验清单。[正式发布](https://github.com/xuejh9-png/portfolio-island/releases/tag/v3.0) · [打包说明](https://github.com/xuejh9-png/portfolio-island/blob/v3.0/tide-observatory/work/tide_model/STAGE.md)
+- **本版体验** 第四站的天鹅座星图展示 公司项目 增长系统，第五站展示墨绿双页简历和联系方式。高考志愿演示会在选择选科、地区时检查样本是否能给出有依据的推荐。
+- **接手** ChatGPT Sites 现有项目为 `appgprj_6b0eba3880888191b768201019def045`，后续更新复用该项目和网址。[定版记录](handoffs/20261201_codex_tide_island_v3_0.md)
 
 ## 历史状态记录
+
+v2.8 于 2026-11-30 定版，新增英国站创业手记。[v2.8 历史交接](handoffs/20261130_codex_tide_island_v2_8.md)
 
 v2.7 于 2026-11-30 定版，收录校园经历和高考志愿智能体的交互页。[v2.7 历史发布](https://github.com/xuejh9-png/portfolio-island/releases/tag/v2.7)
 

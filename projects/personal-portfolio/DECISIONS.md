@@ -1,3 +1,11 @@
+## D-PORT-021｜2026-12-01｜固定并托管潮汐观测岛 v3.0
+
+- **负责人决定** 以确认的五站版本作为 v3.0，优化整岛访问与漫游流畅度，同步 GitHub 并开放网址。[在线访问](https://xuejh-tide-island.kevin-haooo.chatgpt.site) · [v3.0 正式发布](https://github.com/xuejh9-png/portfolio-island/releases/tag/v3.0)
+- **履历口径** 第五站采用 GitHub 存档的 V5.4 墨绿双页，展示负责人指定的联系方式。[正式简历存档](resume-template/official-v5.4/)
+- **后续维护** 从 v3.0 的项目源码生成线上与离线版本，复用现有 ChatGPT Sites 项目。[本版交接](handoffs/20261201_codex_tide_island_v3_0.md)
+
+---
+
 ## D-PORT-020｜2026-11-30｜固定潮汐观测岛 v2.8
 
 - **负责人决定** 将已认可的英国站创业手记装进第三站青铜鲸像，并将整座简历小岛固定为 v2.8。[v2.8 正式发布](https://github.com/xuejh9-png/portfolio-island/releases/tag/v2.8)

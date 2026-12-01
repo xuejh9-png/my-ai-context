@@ -4,7 +4,7 @@
 
 继续工作时，先打开 [GitHub 最新正式发布](https://github.com/xuejh9-png/portfolio-island/releases/latest) 核对当前标签和可下载文件，再读 [当前状态](CURRENT_STATUS.md) 与 [负责人决策](DECISIONS.md)。源码和构建说明在 [工程仓库](https://github.com/xuejh9-png/portfolio-island)，按已核实的发布标签检出。
 
-2026-11-30 固定潮汐观测岛 v2.8。潮汐石书、航图石台、青铜鲸像分别打开校园经历、高考志愿智能体和英国站创业手记。第三站从记忆棉枕这个单品讲个人创业，包含领星流水原图和英国站公开商品对照。访客可返回鲸像继续走向 公司项目 望远镜。[v2.8 发布](https://github.com/xuejh9-png/portfolio-island/releases/tag/v2.8) · [源码说明](https://github.com/xuejh9-png/portfolio-island/blob/v2.8/tide-observatory/work/tide_model/STAGE.md)
+2026-12-01 固定潮汐观测岛 v3.0。面试官可漫游或从右上角直达校园、志愿、英国创业、公司项目 与联系五站，最后可翻阅双页简历。[在线访问](https://xuejh-tide-island.kevin-haooo.chatgpt.site) · [v3.0 正式发布](https://github.com/xuejh9-png/portfolio-island/releases/tag/v3.0) · [源码说明](https://github.com/xuejh9-png/portfolio-island/blob/v3.0/tide-observatory/work/tide_model/STAGE.md)
 
 ## 历史实施方向
 
