@@ -1,13 +1,16 @@
 # 个人履历小岛 · 当前状态
 
-2026-12-01，潮汐观测岛的当前修订版为 **v3.0.1**。[D-PORT-022](DECISIONS.md)
+2026-12-01，潮汐观测岛的当前修订版为 **v3.0.2**。[D-PORT-023](DECISIONS.md)
 
-- **体验** 延续 v3.0 的五站内容，调整地面行走的镜头跟随，并优化三维资源就绪前的首屏与直达体验。[在线访问](https://xuejh-tide-island.kevin-haooo.chatgpt.site)
+- **体验** 手机上从岛面可以直达五站，阅读时点「换站」打开项目目录。第二站名称为「升学择校助手」。五个项目页都调整了手机排版。[在线访问](https://xuejh-tide-island.kevin-haooo.chatgpt.site)
 - **大陆直连测试** 2026 年 12 月 1 日，北京移动独立 Chrome 浏览器直连返回 HTTP 403；覆盖北京、上海、广州、成都、武汉和三家运营商的 8 个自动 HTTP 探针也返回 403。访问受限时，由发送者直接提供离线 HTML，面试官可用 Chrome 打开。[HTTP 探针记录](https://api.globalping.io/v1/measurements/2GTqBh1cYmS16e4uj00021ba4)
-- **项目归档** GitHub Latest 为 `v3.0.1`，源码提交 `dbfc2d8b6150dfe69ab2871a3be2c5308e2781d6`。附件包含离线 HTML、模型工程和校验清单。[v3.0.1 固定发布](https://github.com/xuejh9-png/portfolio-island/releases/tag/v3.0.1)
-- **接手** ChatGPT Sites 项目仍为 `appgprj_6b0eba3880888191b768201019def045`。[本版交接](handoffs/20261201_codex_tide_island_v3_0_1.md)
+- **项目归档** GitHub Latest 为 `v3.0.2`，源码提交 `cbd4848e06030a5ff2e2bbdbf2558fd888985b7f`。[v3.0.2 正式发布](https://github.com/xuejh9-png/portfolio-island/releases/tag/v3.0.2)
+- **接手** 线上部署复用 ChatGPT Sites 项目 `appgprj_6b0eba3880888191b768201019def045`。[本版交接](handoffs/20261201_codex_tide_island_v3_0_2.md)
 
 ## 历史状态记录
+
+v3.0.1 于 2026-12-01 发布，改善角色步行与首屏等待。[历史交接](handoffs/20261201_codex_tide_island_v3_0_1.md)
+
 
 v3.0 于 2026-12-01 定版，完成五站直达、增长系统和双页联系简历。[历史交接](handoffs/20261201_codex_tide_island_v3_0.md)
 

@@ -1,3 +1,10 @@
+## D-PORT-023｜2026-12-01｜修订版 v3.0.2
+
+- 手机上进入项目后，通过「换站」查看完整五站目录。岛面可直接进入各项目，第二站使用「升学择校助手」名称。[v3.0.2 正式发布](https://github.com/xuejh9-png/portfolio-island/releases/tag/v3.0.2)
+- 修订与手机阅读验收范围记录在[本版交接](handoffs/20261201_codex_tide_island_v3_0_2.md)。
+
+---
+
 ## D-PORT-022｜2026-12-01｜修订版 v3.0.1
 
 - **项目范围** 改进步行颠簸与首屏等待，继续交付同源的在线和离线版本。历史 v3.0 标签及附件可独立下载。[v3.0.1 固定发布](https://github.com/xuejh9-png/portfolio-island/releases/tag/v3.0.1)

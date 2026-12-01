@@ -4,7 +4,7 @@
 
 继续工作时，先打开 [GitHub 最新正式发布](https://github.com/xuejh9-png/portfolio-island/releases/latest) 核对当前标签和可下载文件，再读 [当前状态](CURRENT_STATUS.md) 与 [负责人决策](DECISIONS.md)。源码和构建说明在 [工程仓库](https://github.com/xuejh9-png/portfolio-island)，按已核实的发布标签检出。
 
-2026-12-01 固定的 v3.0 五站简历现已更新为 v3.0.1 修订版，包含步行与首屏等待改进。大陆直连测试与离线交付说明见[当前状态](CURRENT_STATUS.md)。[在线访问](https://xuejh-tide-island.kevin-haooo.chatgpt.site) · [v3.0.1 固定发布](https://github.com/xuejh9-png/portfolio-island/releases/tag/v3.0.1)
+2026-12-01 的 v3.0.2 修订了手机端五站阅读与换站，第二站名为「升学择校助手」。大陆网络访问情况及离线交付见[当前状态](CURRENT_STATUS.md)。[在线访问](https://xuejh-tide-island.kevin-haooo.chatgpt.site) · [v3.0.2 正式发布](https://github.com/xuejh9-png/portfolio-island/releases/tag/v3.0.2)
 
 ## 历史实施方向
 
