@@ -4,7 +4,7 @@
 
 继续工作时，先打开 [GitHub 最新正式发布](https://github.com/xuejh9-png/portfolio-island/releases/latest) 核对当前标签和可下载文件，再读 [当前状态](CURRENT_STATUS.md) 与 [负责人决策](DECISIONS.md)。源码和构建说明在 [工程仓库](https://github.com/xuejh9-png/portfolio-island)，按已核实的发布标签检出。
 
-2026-12-02 的 v3.0.3 恢复原跑姿，并修订石阶、镜头遮挡和跑动闪动。手机仍可在五站间切换，第二站名为「升学择校助手」。大陆网络访问情况及离线交付见[当前状态](CURRENT_STATUS.md)。[在线访问](https://xuejh-tide-island.kevin-haooo.chatgpt.site) · [v3.0.3 正式发布](https://github.com/xuejh9-png/portfolio-island/releases/tag/v3.0.3)
+2026-12-02 的 v3.0.4 更新校园大创项目介绍及五站顶栏。大陆网络访问情况及离线交付见[当前状态](CURRENT_STATUS.md)。[在线访问](https://xuejh-tide-island.kevin-haooo.chatgpt.site) · [v3.0.4 正式发布](https://github.com/xuejh9-png/portfolio-island/releases/tag/v3.0.4)
 
 ## 历史实施方向
 
