@@ -1,3 +1,9 @@
+## D-PORT-028｜2026-12-02｜改善乡村旅游原型入口及五站阅读体验
+
+从第一站「校园」的首屏可以直接打开乡村旅游小程序。手机翻页时立即响应点按，可继续探索采茶体验、农产品和回购清单。其他阅读页调整了择校结果呈现、原图查看、工作台加载及简历翻页。[本版交接](handoffs/20261202_codex_tide_island_v3_0_7.md) · [v3.0.7 正式发布](https://github.com/xuejh9-png/portfolio-island/releases/tag/v3.0.7)
+
+---
+
 ## D-PORT-027｜2026-12-02｜改善 Miti 手机对话框和漫游触控
 
 手机端重新安排了 Miti 对话框的阅读空间，全景与时段现在也能从触屏入口操作。[本版交接](handoffs/20261202_codex_tide_island_v3_0_6.md) · [v3.0.6 正式发布](https://github.com/xuejh9-png/portfolio-island/releases/tag/v3.0.6)
