@@ -1,3 +1,10 @@
+## D-PORT-024｜2026-12-02｜恢复原跑姿，修订移动显示
+
+- **动作** 普通移动采用原本的 `Running_A`，常速每秒 2.30 个场景单位。按住 Shift 加速到 3.12。
+- **发布** 以 v3.0.3 保存修订。工程验证和联网测试范围见[本版交接](handoffs/20261202_codex_tide_island_v3_0_3.md)。[v3.0.3 正式发布](https://github.com/xuejh9-png/portfolio-island/releases/tag/v3.0.3)
+
+---
+
 ## D-PORT-023｜2026-12-01｜修订版 v3.0.2
 
 - 手机上进入项目后，通过「换站」查看完整五站目录。岛面可直接进入各项目，第二站使用「升学择校助手」名称。[v3.0.2 正式发布](https://github.com/xuejh9-png/portfolio-island/releases/tag/v3.0.2)
