@@ -1,3 +1,9 @@
+## D-PORT-027｜2026-12-02｜改善 Miti 手机对话框和漫游触控
+
+手机端重新安排了 Miti 对话框的阅读空间，全景与时段现在也能从触屏入口操作。[本版交接](handoffs/20261202_codex_tide_island_v3_0_6.md) · [v3.0.6 正式发布](https://github.com/xuejh9-png/portfolio-island/releases/tag/v3.0.6)
+
+---
+
 ## D-PORT-026｜2026-12-02｜按指导老师反馈补充乡村项目盈利设计
 
 校园站根据指导老师的反馈解释盈利设计。平价的特色体验吸引游客到村里了解产品，离开后可以复购。先购买农产品、认可品牌的顾客也会对产地体验产生兴趣。读者可以打开项目原型。[本版交接](handoffs/20261202_codex_tide_island_v3_0_5.md) · [v3.0.5 正式发布](https://github.com/xuejh9-png/portfolio-island/releases/tag/v3.0.5)

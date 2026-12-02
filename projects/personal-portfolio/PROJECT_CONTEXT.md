@@ -4,7 +4,7 @@
 
 继续工作时，先打开 [GitHub 最新正式发布](https://github.com/xuejh9-png/portfolio-island/releases/latest) 核对当前标签和可下载文件，再读 [当前状态](CURRENT_STATUS.md) 与 [负责人决策](DECISIONS.md)。源码和构建说明在 [工程仓库](https://github.com/xuejh9-png/portfolio-island)，按已核实的发布标签检出。
 
-2026-12-02 的 v3.0.5 补充了指导老师反馈和特色体验与农产品复购的商业设计。大陆网络访问情况及离线交付见[当前状态](CURRENT_STATUS.md)。[在线访问](https://xuejh-tide-island.kevin-haooo.chatgpt.site) · [v3.0.5 正式发布](https://github.com/xuejh9-png/portfolio-island/releases/tag/v3.0.5)
+2026-12-02 的 v3.0.6 更新了 Miti 在手机上的对话框和全景、时段触控入口。大陆网络访问情况及离线交付见[当前状态](CURRENT_STATUS.md)。[在线访问](https://xuejh-tide-island.kevin-haooo.chatgpt.site) · [v3.0.6 正式发布](https://github.com/xuejh9-png/portfolio-island/releases/tag/v3.0.6)
 
 ## 历史实施方向
 
