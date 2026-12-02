@@ -1,3 +1,9 @@
+## D-PORT-026｜2026-12-02｜按指导老师反馈补充乡村项目盈利设计
+
+校园站根据指导老师的反馈解释盈利设计。平价的特色体验吸引游客到村里了解产品，离开后可以复购。先购买农产品、认可品牌的顾客也会对产地体验产生兴趣。读者可以打开项目原型。[本版交接](handoffs/20261202_codex_tide_island_v3_0_5.md) · [v3.0.5 正式发布](https://github.com/xuejh9-png/portfolio-island/releases/tag/v3.0.5)
+
+---
+
 ## D-PORT-025｜2026-12-02｜校园项目的商业叙述与第五站致谢
 
 校园站先写大创比赛三等奖，再说明游客体验、回城复购和平台的盈利设计，随后提供原型体验入口。仅第五站的顶栏保留致谢语。[本版交接](handoffs/20261202_codex_tide_island_v3_0_4.md) · [v3.0.4 正式发布](https://github.com/xuejh9-png/portfolio-island/releases/tag/v3.0.4)
