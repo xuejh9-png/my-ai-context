@@ -1,0 +1,12 @@
+# 2026-12-04 ChatGPT → Codex｜ECHO 任务书 V1.0
+- Context revision pinned（远端初始快照）：3bb1715f0d490bfdad85747f97df0c727a402e03；通过 GitHub API 读取 README/AGENTS/SYNC_PROTOCOL，规则文件在初始 SHA 再读取核对。此次是远程文档操作，无本地工作树，未执行 git pull；Codex 接手必须按根协议实际拉取。
+- 文档仓库：xuejh9-png/my-ai-context，main，规格提交快照 5dfaa337f904d24eb5937dc0f81939c3dc3aac9c；产品源码 repo/branch/SHA：UNKNOWN（未建/未核验）；没有修改任何产品源码。
+- 用户授权：写详细任务书到私有 GitHub，由 Codex 实施；已认可前端优先、复用 ChatLab 与三模式方向。品牌、技术栈、具体排期、量化目标保持 PROPOSED。
+- 已交付：PROJECT_CONTEXT.md / DECISIONS.md / CURRENT_STATUS.md / FRONTEND_TASKBOOK_V1.0.md / ANNUAL_REPORT_SPEC_V1.0.md / ACCEPTANCE_AND_INTEGRATION_V1.0.md。
+- 真实验证：GitHub create_file 返回六次成功提交；在规格 SHA 5dfaa337f904d24eb5937dc0f81939c3dc3aac9c 调用 fetch_file 逐份读回，全部返回正文与 blob SHA。字符数（含空白与 Markdown，JS string length）：1449 / 900 / 524 / 7167 / 5712 / 6059。文档标题与路径一致。没有执行本机代码测试、浏览器渲染、CI、数据导入、API 实测；全部 NOT VERIFIED。公开 ChatLab 官网、仓库、API 文档已读，未运行源码。
+- 未验证：代码工作区、上游具体 commit 与接口性能、实际导出格式、视觉原型、真实报告、安装包、用户测试、许可与安全审查。
+- 待确认：视觉方案最终选择、真实数据授权、源码仓库/公开发布授权；暂定名称与日期不作已批准结论。
+- 已知缺陷：无可运行产品，设计是实施规格而非实物；数据准备是最大业务风险，单独门禁。初次执行只需合成数据，不依赖用户隐私数据。
+- 风险/审查：文档为 ROUTINE；产品安全/真实数据/发布为 HIGH，独立审查待执行。状态 NOT_DEPLOYED。
+- 下一步：Codex 先读上述六份文档，按 Gate A 执行三套四页可交互原型和上游无敏感数据验证，交本地运行入口、浏览器截图、竞选评分、测试与真实限制。不要停留在新的方案书，不要提前接入私人记录。
+- 回滚：若负责人决定撤销本轮文档，只针对本项目六个新增文件及本 handoff，以普通 Git revert 或新增删除提交撤销；核对其他同时提交，保留共享历史，不强推。
